@@ -64,7 +64,8 @@ jobs:
 
       - name: Generate dubbed Roblox Short (Part 1 / 2 / 3)
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
           PART_OVERRIDE: ${{ inputs.part || 'auto' }}
         run: |
           set +e
@@ -115,6 +116,7 @@ jobs:
             build/metadata.json
 
       - name: Commit updated posted_history.json
+        if: ${{ inputs.dry_run != true }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
