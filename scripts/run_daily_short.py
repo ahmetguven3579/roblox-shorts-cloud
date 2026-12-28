@@ -8,8 +8,8 @@ Runs in GitHub Actions at 18:00, 20:00, and 22:00 Europe/Istanbul:
   atmospheric winter/horror BGM + SFX (numpy), opaque dark caption mask covering
   burned-in English words, yellow-highlighted Montserrat ASS karaoke captions,
   cinematic color grade + vignette, and renders:
-    * build/out_youtube.mp4 (1080x1920, 30fps, -14 LUFS)
-    * build/out_tiktok.mp4  (720x1280,  30fps, <35 MB for Zapier/Buffer)
+    * build/out_youtube.mp4 (1080x1920, 60fps, High@L4.2, BT.709, 48kHz stereo -14 LUFS)
+    * build/out_tiktok.mp4  (1080x1920, 60fps, High@L4.2, BT.709, 6 Mbps HD for TikTok/Buffer)
     * build/metadata.json
 """
 
@@ -590,7 +590,7 @@ def render_outputs(
     out_tt: Path,
     caption_y: int = 1620,
 ) -> None:
-    """Render cinematic 1080x1920 YouTube MP4 + lightweight 720x1280 TikTok MP4."""
+    """Render max-quality Full HD 1080x1920 60fps masters for YouTube Shorts & TikTok."""
     ass_escaped = str(ass_path).replace("\\", "/").replace(":", "\\:")
     box_y = max(900, min(1640, caption_y - 135))
     clip_raw_dur = max(1.0, raw_end - raw_start)
@@ -598,8 +598,10 @@ def render_outputs(
     vf = (
         f"setpts=(PTS-STARTPTS)/{eff_speed:.4f},"
         f"crop=min(iw\\,ih*9/16):ih,"
-        f"scale=1080:1920:flags=lanczos,"
-        f"fps=30,"
+        f"hqdn3d=1.2:1.2:2:2,"
+        f"scale=1080:1920:flags=lanczos+accurate_rnd+full_chroma_int,"
+        f"unsharp=5:5:0.75:3:3:0.0,"
+        f"fps=60,"
         f"eq=contrast=1.08:saturation=1.18:brightness=0.01,"
         f"vignette=PI/5,"
         f"tpad=stop_mode=clone:stop_duration=5,"
@@ -630,16 +632,34 @@ def render_outputs(
             "loudnorm=I=-14:TP=-1.5:LRA=11",
             "-c:v",
             "libx264",
+            "-profile:v",
+            "high",
+            "-level",
+            "4.2",
             "-preset",
-            "medium",
+            "fast",
             "-crf",
-            "21",
+            "17",
+            "-maxrate",
+            "8500k",
+            "-bufsize",
+            "17000k",
             "-pix_fmt",
             "yuv420p",
+            "-color_primaries",
+            "bt709",
+            "-color_trc",
+            "bt709",
+            "-colorspace",
+            "bt709",
             "-c:a",
             "aac",
+            "-ar",
+            "48000",
+            "-ac",
+            "2",
             "-b:a",
-            "192k",
+            "256k",
             "-t",
             f"{actual_dur:.3f}",
             "-movflags",
@@ -653,24 +673,30 @@ def render_outputs(
             "-y",
             "-i",
             str(out_yt),
-            "-vf",
-            "scale=720:1280:flags=lanczos",
             "-c:v",
             "libx264",
+            "-profile:v",
+            "high",
+            "-level",
+            "4.2",
             "-preset",
             "fast",
             "-crf",
-            "26",
+            "19",
             "-maxrate",
-            "1800k",
+            "6000k",
             "-bufsize",
-            "3600k",
+            "12000k",
             "-pix_fmt",
             "yuv420p",
+            "-color_primaries",
+            "bt709",
+            "-color_trc",
+            "bt709",
+            "-colorspace",
+            "bt709",
             "-c:a",
-            "aac",
-            "-b:a",
-            "128k",
+            "copy",
             "-movflags",
             "+faststart",
             str(out_tt),
