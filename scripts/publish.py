@@ -123,12 +123,18 @@ def main() -> None:
         else:
             print("WARNING: No ZAPIER_TIKTOK_WEBHOOK_URL configured; skipping TikTok.", flush=True)
 
-    # Record progress in posted_history.json
+    # Record progress in posted_history.json & advance queue once all parts are posted
     story = state.get("current_story")
     if story and story.get("video_id") == meta["video_id"]:
         posted = set(story.get("posted_parts", []))
         posted.add(int(meta["part"]))
         story["posted_parts"] = sorted(posted)
+        if len(story["posted_parts"]) >= 3:
+            used_stories = set(state.get("used_story_ids", []))
+            if story.get("story_id"):
+                used_stories.add(story["story_id"])
+            state["used_story_ids"] = sorted(used_stories)
+            state["current_story"] = None
     state.setdefault("history", []).append(
         {
             "date": meta["date"],
