@@ -67,6 +67,7 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           DRY_RUN: ${{ inputs.dry_run || false }}
           PART_OVERRIDE: ${{ inputs.part || 'auto' }}
+          GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
         run: |
           set +e
           python scripts/run_daily_short.py 2>&1 | tee /tmp/run_short.log
@@ -123,5 +124,6 @@ jobs:
           git add state/posted_history.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: update posted_history.json [skip ci]"
+            git pull --rebase origin main
             git push
           fi
