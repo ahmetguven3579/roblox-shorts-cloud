@@ -1,0 +1,117 @@
+name: Daily Roblox Shorts (TR Dub)
+
+on:
+  schedule:
+    # Europe/Istanbul is UTC+3 year-round (no DST)
+    - cron: '0 15 * * *' # 18:00 TR -> Part 1
+    - cron: '0 17 * * *' # 20:00 TR -> Part 2
+    - cron: '0 19 * * *' # 22:00 TR -> Part 3 (FİNAL)
+  workflow_dispatch:
+    inputs:
+      part:
+        description: 'Part to build & publish (auto, 1, 2, or 3)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - '1'
+          - '2'
+          - '3'
+      dry_run:
+        description: 'Skip uploading to YouTube/TikTok (build only)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-roblox-shorts
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install ffmpeg and Montserrat font
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fontconfig curl
+          mkdir -p ~/.local/share/fonts
+          curl -fsSL -o ~/.local/share/fonts/Montserrat-Black.ttf \
+            "https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf" || true
+          fc-cache -f ~/.local/share/fonts || true
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate dubbed Roblox Short (Part 1 / 2 / 3)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PART_OVERRIDE: ${{ inputs.part || 'auto' }}
+        run: python scripts/run_daily_short.py
+
+      - name: Upload temporary release media for Zapier / Buffer
+        if: ${{ inputs.dry_run != true }}
+        id: release_media
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="latest-short-media"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "Latest Short Media" --notes "Rolling release used by Zapier/Buffer automation." --latest=false
+          fi
+          gh release upload "$TAG" build/out_tiktok.mp4 build/out_youtube.mp4 --clobber
+          REPO="${{ github.repository }}"
+          echo "tiktok_url=https://github.com/${REPO}/releases/download/${TAG}/out_tiktok.mp4" >> "$GITHUB_OUTPUT"
+          echo "youtube_url=https://github.com/${REPO}/releases/download/${TAG}/out_youtube.mp4" >> "$GITHUB_OUTPUT"
+
+      - name: Publish to YouTube & TikTok (Buffer)
+        if: ${{ inputs.dry_run != true }}
+        env:
+          ZAPIER_PUBLISH_WEBHOOK_URL: ${{ secrets.ZAPIER_PUBLISH_WEBHOOK_URL }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          ZAPIER_YOUTUBE_WEBHOOK_URL: ${{ secrets.ZAPIER_YOUTUBE_WEBHOOK_URL }}
+          ZAPIER_TIKTOK_WEBHOOK_URL: ${{ secrets.ZAPIER_TIKTOK_WEBHOOK_URL }}
+          TIKTOK_VIDEO_URL: ${{ steps.release_media.outputs.tiktok_url }}
+          YOUTUBE_VIDEO_URL: ${{ steps.release_media.outputs.youtube_url }}
+        run: python scripts/publish.py
+
+      - name: Upload rendered artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: roblox-short-${{ github.run_number }}
+          retention-days: 3
+          path: |
+            build/out_youtube.mp4
+            build/out_tiktok.mp4
+            build/metadata.json
+
+      - name: Commit updated posted_history.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/posted_history.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update posted_history.json [skip ci]"
+            git push
+          fi
