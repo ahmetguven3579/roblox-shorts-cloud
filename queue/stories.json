@@ -10,6 +10,7 @@
       "parts": [
         {
           "part": 1,
+          "source_file": "source/tuckaway_p1.mp4",
           "raw_start": 0.0,
           "raw_end": 108.0,
           "badge_text": "PART 1 | BU KASABADA DIŞARI ÇIKMAK YASAK!",
@@ -34,6 +35,7 @@
         },
         {
           "part": 2,
+          "source_file": "source/tuckaway_p2.mp4",
           "raw_start": 108.0,
           "raw_end": 212.0,
           "badge_text": "PART 2 | KAPIYI ÇALAN ŞEY NEYDİ?!",
@@ -58,6 +60,7 @@
         },
         {
           "part": 3,
+          "source_file": "source/tuckaway_p3.mp4",
           "raw_start": 212.0,
           "raw_end": 300.0,
           "badge_text": "PART 3 - FİNAL | GÖKYÜZÜ GERÇEKMİŞ!",
