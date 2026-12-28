@@ -88,10 +88,17 @@ jobs:
           if ! gh release view "$TAG" >/dev/null 2>&1; then
             gh release create "$TAG" --title "Latest Short Media" --notes "Rolling release used by Zapier/Buffer automation." --latest=false
           fi
-          gh release upload "$TAG" build/out_tiktok.mp4 build/out_youtube.mp4 --clobber
+          for old in $(gh release view "$TAG" --json assets --jq '.assets[].name' 2>/dev/null || true); do
+            gh release delete-asset "$TAG" "$old" -y || true
+          done
+          TT_NAME="out_tiktok_${GITHUB_RUN_ID}.mp4"
+          YT_NAME="out_youtube_${GITHUB_RUN_ID}.mp4"
+          cp build/out_tiktok.mp4 "build/${TT_NAME}"
+          cp build/out_youtube.mp4 "build/${YT_NAME}"
+          gh release upload "$TAG" "build/${TT_NAME}" "build/${YT_NAME}" --clobber
           REPO="${{ github.repository }}"
-          echo "tiktok_url=https://github.com/${REPO}/releases/download/${TAG}/out_tiktok.mp4" >> "$GITHUB_OUTPUT"
-          echo "youtube_url=https://github.com/${REPO}/releases/download/${TAG}/out_youtube.mp4" >> "$GITHUB_OUTPUT"
+          echo "tiktok_url=https://github.com/${REPO}/releases/download/${TAG}/${TT_NAME}" >> "$GITHUB_OUTPUT"
+          echo "youtube_url=https://github.com/${REPO}/releases/download/${TAG}/${YT_NAME}" >> "$GITHUB_OUTPUT"
 
       - name: Publish to YouTube & TikTok (Buffer)
         if: ${{ inputs.dry_run != true }}
