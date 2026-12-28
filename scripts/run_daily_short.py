@@ -444,8 +444,18 @@ def main() -> None:
 
     with tempfile.TemporaryDirectory() as tmp:
         work_dir = Path(tmp)
-        src_vid = work_dir / story["asset_name"]
-        download_release_asset(story["asset_name"], src_vid)
+        source_rel = part_plan.get("source_file", "")
+        if source_rel:
+            src_vid = ROOT / source_rel
+            if not src_vid.exists():
+                raise RuntimeError(f"Pre-staged source clip missing: {src_vid}")
+            clip_start = 0.0
+            clip_end = max(10.0, float(part_plan["raw_end"]) - float(part_plan["raw_start"]))
+        else:
+            src_vid = work_dir / story["asset_name"]
+            download_release_asset(story["asset_name"], src_vid)
+            clip_start = float(part_plan["raw_start"])
+            clip_end = float(part_plan["raw_end"])
 
         raw_start = float(part_plan["raw_start"])
         raw_end = float(part_plan["raw_end"])
@@ -457,7 +467,7 @@ def main() -> None:
 
         out_yt = BUILD_DIR / "out_youtube.mp4"
         out_tt = BUILD_DIR / "out_tiktok.mp4"
-        render_outputs(src_vid, raw_start, raw_end, mix_wav, ass_path, out_yt, out_tt)
+        render_outputs(src_vid, clip_start, clip_end, mix_wav, ass_path, out_yt, out_tt)
 
         meta = {
             "date": dt.datetime.now(ZoneInfo("Europe/Istanbul")).strftime("%Y-%m-%d"),
