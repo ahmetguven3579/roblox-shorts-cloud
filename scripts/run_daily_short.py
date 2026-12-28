@@ -61,6 +61,14 @@ def determine_part() -> int:
     override = os.environ.get("PART_OVERRIDE", "auto").strip().lower()
     if override in {"1", "2", "3"}:
         return int(override)
+    sched = os.environ.get("GITHUB_EVENT_SCHEDULE", "").strip()
+    sched_map = {
+        "0 15 * * *": 1,
+        "0 17 * * *": 2,
+        "0 19 * * *": 3,
+    }
+    if sched in sched_map:
+        return sched_map[sched]
     now_tr = dt.datetime.now(ZoneInfo("Europe/Istanbul"))
     if now_tr.hour < 19:
         return 1
@@ -73,6 +81,18 @@ def pick_story_and_part(queue: dict, state: dict, part_num: int) -> tuple[dict, 
     stories = queue.get("stories", [])
     if not stories:
         raise RuntimeError("queue/stories.json has no staged stories.")
+
+    story_override = os.environ.get("STORY_ID_OVERRIDE", "").strip()
+    part_override = os.environ.get("PART_OVERRIDE", "auto").strip().lower()
+    if story_override:
+        active = next((s for s in stories if s["story_id"] == story_override), None)
+        if active is None:
+            raise RuntimeError(f"STORY_ID_OVERRIDE '{story_override}' not found in queue.")
+        part_plan = next(
+            (p for p in active["parts"] if int(p["part"]) == part_num),
+            active["parts"][0],
+        )
+        return active, part_plan
 
     used_ids = set(state.get("used_story_ids", []))
     # Prefer current_story if it still has unposted parts
@@ -88,8 +108,19 @@ def pick_story_and_part(queue: dict, state: dict, part_num: int) -> tuple[dict, 
     if active is None:
         raise RuntimeError(
             "All staged stories in queue/stories.json have been published. "
-            "Stage a fresh story pack from PC into Release 'source-queue'."
+            "Stage a fresh story pack from PC into source/."
         )
+
+    # Guarantee sequential Part 1 -> 2 -> 3 order on auto runs even if GitHub cron delays >60m
+    if part_override not in {"1", "2", "3"}:
+        if cur and cur.get("story_id") == active["story_id"]:
+            posted = {int(x) for x in cur.get("posted_parts", [])}
+            all_parts = sorted(int(p["part"]) for p in active["parts"])
+            unposted = [p for p in all_parts if p not in posted]
+            if unposted and (part_num in posted or unposted[0] < part_num):
+                part_num = unposted[0]
+        else:
+            part_num = 1
 
     part_plan = next(
         (p for p in active["parts"] if int(p["part"]) == part_num),
@@ -287,6 +318,42 @@ def ass_escape(text: str) -> str:
     return text.replace("\\", " ").replace("{", "(").replace("}", ")")
 
 
+def split_chunks(words: list[str], max_chunk_chars: int = 44) -> list[list[str]]:
+    chunks: list[list[str]] = []
+    cur: list[str] = []
+    cur_len = 0
+    for w in words:
+        add = len(w) + (1 if cur else 0)
+        if cur and (cur_len + add > max_chunk_chars or len(cur) >= 7):
+            chunks.append(cur)
+            cur = [w]
+            cur_len = len(w)
+        else:
+            cur.append(w)
+            cur_len += add
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+def wrap_karaoke_lines(words: list[str], k_tokens: list[str], max_line_chars: int = 24) -> str:
+    lines: list[str] = []
+    cur_tokens: list[str] = []
+    cur_len = 0
+    for w, tok in zip(words, k_tokens):
+        add = len(w) + (1 if cur_tokens else 0)
+        if cur_tokens and cur_len + add > max_line_chars:
+            lines.append(" ".join(cur_tokens))
+            cur_tokens = [tok]
+            cur_len = len(w)
+        else:
+            cur_tokens.append(tok)
+            cur_len += add
+    if cur_tokens:
+        lines.append(" ".join(cur_tokens))
+    return "\\N".join(lines)
+
+
 def write_ass_subtitles(
     cues: list[dict], badge_text: str, total_dur: float, ass_path: Path, caption_y: int = 1620
 ) -> None:
@@ -301,24 +368,27 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Caption,Montserrat,46,&H0000E6FF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,2,5,80,80,0,1
-Style: Badge,Montserrat,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,2,5,60,60,0,1
+Style: Badge,Montserrat,32,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,2,5,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines = [header]
+    raw_badge = badge_text.upper()
+    if "|" in raw_badge:
+        b1, b2 = [p.strip() for p in raw_badge.split("|", 1)]
+        badge_formatted = f"{ass_escape(b1)}\\N{ass_escape(b2)}"
+    else:
+        badge_formatted = ass_escape(raw_badge)
     lines.append(
         f"Dialogue: 2,{fmt_ass_time(0.0)},{fmt_ass_time(min(7.5, total_dur))},Badge,,0,0,0,,"
-        f"{{\\pos(540,240)}}{ass_escape(badge_text.upper())}\n"
+        f"{{\\pos(540,242)}}{badge_formatted}\n"
     )
     for cue in cues:
         words = cue["text"].split()
         if not words:
             continue
-        chunks = [words]
-        if len(cue["text"]) > 64 and len(words) >= 6:
-            mid = len(words) // 2
-            chunks = [words[:mid], words[mid:]]
+        chunks = split_chunks(words, max_chunk_chars=44)
         total_chars = sum(len(" ".join(c)) for c in chunks) or 1
         cur_t = cue["start"]
         span = cue["end"] - cue["start"]
@@ -331,9 +401,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             for w in ch:
                 w_cs = max(8, int(round((ch_dur * (len(w) / w_chars)) * 100)))
                 k_parts.append(f"{{\\kf{w_cs}}}{ass_escape(w)}")
+            wrapped = wrap_karaoke_lines(ch, k_parts, max_line_chars=24)
             lines.append(
                 f"Dialogue: 1,{fmt_ass_time(cur_t)},{fmt_ass_time(ch_end)},Caption,,0,0,0,,"
-                f"{{\\pos(540,{caption_y})}}{' '.join(k_parts)}\n"
+                f"{{\\pos(540,{caption_y})}}{wrapped}\n"
             )
             cur_t = ch_end
 
@@ -352,7 +423,7 @@ def render_outputs(
 ) -> None:
     """Render cinematic 1080x1920 YouTube MP4 + lightweight 720x1280 TikTok MP4."""
     ass_escaped = str(ass_path).replace("\\", "/").replace(":", "\\:")
-    box_y = max(900, min(1600, caption_y - 140))
+    box_y = max(900, min(1650, caption_y - 105))
     vf = (
         f"setpts=(PTS-STARTPTS)/{SPEED},"
         f"crop=min(iw\\,ih*9/16):ih,"
@@ -360,8 +431,9 @@ def render_outputs(
         f"fps=30,"
         f"eq=contrast=1.08:saturation=1.18:brightness=0.01,"
         f"vignette=PI/5,"
-        f"drawbox=x=50:y={box_y}:w=980:h=280:color=0x0b0d14@1.0:t=fill,"
-        f"drawbox=x=40:y=182:w=1000:h=116:color=0xb91c1c@0.95:t=fill:enable='between(t,0,7.5)',"
+        f"drawbox=x=70:y={box_y}:w=940:h=210:color=0x0b0d14@1.0:t=fill,"
+        f"drawbox=x=70:y={box_y}:w=940:h=5:color=0xfacc15@0.95:t=fill,"
+        f"drawbox=x=40:y=176:w=1000:h=132:color=0xb91c1c@0.95:t=fill:enable='between(t,0,7.5)',"
         f"ass='{ass_escaped}'"
     )
     run_cmd(
