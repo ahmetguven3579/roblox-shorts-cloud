@@ -20,6 +20,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import subprocess
 import tempfile
 import wave
@@ -36,9 +37,110 @@ STATE_FILE = ROOT / "state" / "posted_history.json"
 BUILD_DIR = ROOT / "build"
 SR = 44100
 SPEED = 1.25
-VOICE = "tr-TR-AhmetNeural"
-VOICE_RATE = "+28%"
-VOICE_PITCH = "-2Hz"
+
+VOICE_PROFILES: dict[str, tuple[str, int, int, int]] = {
+    # role: (neural_voice, base_rate_pct, base_pitch_hz, base_vol_pct)
+    "male": ("tr-TR-AhmetNeural", 23, 0, 0),
+    "female_narrator": ("tr-TR-EmelNeural", 21, 3, 0),
+    "girl": ("tr-TR-EmelNeural", 21, 7, 3),
+    "woman": ("tr-TR-EmelNeural", 16, -2, 2),
+    "elder_female": ("tr-TR-EmelNeural", 11, -7, 2),
+    "elder_male": ("tr-TR-AhmetNeural", 12, -9, 3),
+    "villain": ("tr-TR-AhmetNeural", 15, -12, 8),
+    "boy_side": ("tr-TR-AhmetNeural", 26, 6, 4),
+}
+
+MOOD_DELTAS: dict[str, tuple[int, int, int]] = {
+    "hook": (5, 3, 6),
+    "shock": (6, 5, 8),
+    "shout": (7, 6, 10),
+    "suspense": (-6, -4, -2),
+    "whisper": (-8, -5, -3),
+    "emotional": (-7, -2, 0),
+    "tender": (-6, -1, 0),
+    "happy": (2, 4, 3),
+    "question": (-2, 4, 3),
+    "nar_a": (0, 0, 0),
+    "nar_b": (3, 2, 2),
+}
+
+
+def infer_mood(sentence: str, is_first: bool, sent_idx: int) -> str:
+    low = sentence.lower()
+    if is_first:
+        return "hook"
+    if (
+        "?!" in sentence
+        or any(w.isupper() and len(w) >= 3 for w in sentence.split())
+        or any(
+            k in low
+            for k in (
+                "patladı",
+                "çığlık",
+                "fırladı",
+                "kükredi",
+                "dehşet",
+                "bağırdı",
+                "tuzla buz",
+                "çıldırdı",
+                "koptu",
+                "alarm",
+                "ezeceğim",
+                "atın şunu",
+            )
+        )
+    ):
+        return "shock"
+    if "..." in sentence or any(
+        k in low
+        for k in (
+            "fısıldadı",
+            "fısıltı",
+            "gizlice",
+            "karanlık",
+            "nefesim kesildi",
+            "donup kaldı",
+            "gölge",
+            "sır",
+            "yasak",
+            "korkunç",
+            "bomboş",
+            "sessiz",
+        )
+    ):
+        return "suspense"
+    if any(
+        k in low
+        for k in (
+            "ağla",
+            "gözyaş",
+            "sarıldı",
+            "sevgi",
+            "özür",
+            "huzur",
+            "gülümsedi",
+            "fedakâr",
+            "kalbim",
+            "kıpkırmızı",
+            "kahkaha",
+            "mutlu",
+            "torunum",
+            "sevildiğini",
+        )
+    ):
+        return "emotional"
+    if "?" in sentence:
+        return "question"
+    return "nar_a" if sent_idx % 2 == 0 else "nar_b"
+
+
+def resolve_prosody(role: str, mood: str) -> tuple[str, str, str, str]:
+    voice, r0, p0, v0 = VOICE_PROFILES.get(role, VOICE_PROFILES["male"])
+    dr, dp, dv = MOOD_DELTAS.get(mood, (0, 0, 0))
+    r = max(-15, min(40, r0 + dr))
+    p = max(-20, min(18, p0 + dp))
+    v = max(-15, min(20, v0 + dv))
+    return voice, f"{r:+d}%", f"{p:+d}Hz", f"{v:+d}%"
 
 
 def run_cmd(cmd: list[str], check: bool = True) -> subprocess.CompletedProcess:
@@ -144,11 +246,18 @@ def download_release_asset(asset_name: str, dest: Path) -> None:
     print(f"Downloaded {dest.stat().st_size / (1024*1024):.2f} MB", flush=True)
 
 
-async def _tts_to_file(text: str, out_mp3: Path) -> None:
+async def _tts_to_file(
+    text: str,
+    out_mp3: Path,
+    voice: str = "tr-TR-AhmetNeural",
+    rate: str = "+23%",
+    pitch: str = "+0Hz",
+    volume: str = "+0%",
+) -> None:
     last_err: Exception | None = None
     for attempt in range(1, 5):
         try:
-            comm = edge_tts.Communicate(text, VOICE, rate=VOICE_RATE, pitch=VOICE_PITCH)
+            comm = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, volume=volume)
             await comm.save(str(out_mp3))
             if out_mp3.exists() and out_mp3.stat().st_size > 200:
                 return
@@ -242,28 +351,75 @@ def mix_at(dst: np.ndarray, src: np.ndarray, at_sec: float, gain: float) -> None
 
 
 def build_audio_and_cues(
-    part_plan: dict, base_target_dur: float, work_dir: Path
+    story: dict, part_plan: dict, base_target_dur: float, work_dir: Path
 ) -> tuple[Path, list[dict], float]:
     raw_start = float(part_plan["raw_start"])
-    prev_end = 0.0
-    placed: list[tuple[np.ndarray, float, float, str, str]] = []
+    narrator_role = story.get("narrator_voice", "male")
     sfx_bank = {k: make_sfx(k) for k in ("boom", "bell", "whoosh", "slam")}
 
-    for idx, seg in enumerate(part_plan["segments"], start=1):
-        text = seg["text"].strip()
-        if not text:
+    # Expand each segment into multi-voice, emotionally styled sub-utterances
+    seg_jobs: list[tuple[dict, list[tuple[Path, Path, str, str, str, str, str]]]] = []
+    flat_tasks: list[tuple[Path, str, str, str, str, str]] = []
+    for seg_idx, seg in enumerate(part_plan["segments"], start=1):
+        lines = seg.get("lines")
+        utts: list[tuple[str, str, str]] = []
+        if lines:
+            for u_idx, item in enumerate(lines):
+                u_text = item.get("text", "").strip()
+                if not u_text:
+                    continue
+                role = item.get("role") or narrator_role
+                mood = item.get("mood") or infer_mood(u_text, seg_idx == 1 and u_idx == 0, u_idx)
+                utts.append((role, mood, u_text))
+        else:
+            full_text = seg.get("text", "").strip()
+            if full_text:
+                sents = [s.strip() for s in re.split(r"(?<=[.!?…])\s+", full_text) if s.strip()]
+                for u_idx, s_text in enumerate(sents):
+                    mood = infer_mood(s_text, seg_idx == 1 and u_idx == 0, u_idx)
+                    utts.append((narrator_role, mood, s_text))
+        if not utts:
             continue
-        mp3 = work_dir / f"seg_{idx:02d}.mp3"
-        wav = work_dir / f"seg_{idx:02d}.wav"
-        asyncio.run(_tts_to_file(text, mp3))
-        samples = mp3_to_mono_pcm(mp3, wav)
-        seg_dur = samples.shape[0] / SR
+        cur_entries: list[tuple[Path, Path, str, str, str, str, str]] = []
+        for u_idx, (role, mood, u_text) in enumerate(utts, start=1):
+            mp3 = work_dir / f"seg_{seg_idx:02d}_{u_idx:02d}.mp3"
+            wav = work_dir / f"seg_{seg_idx:02d}_{u_idx:02d}.wav"
+            voice, rate, pitch, vol = resolve_prosody(role, mood)
+            cur_entries.append((mp3, wav, u_text, voice, rate, pitch, vol))
+            flat_tasks.append((mp3, u_text, voice, rate, pitch, vol))
+        seg_jobs.append((seg, cur_entries))
 
+    async def _synth_all() -> None:
+        sem = asyncio.Semaphore(3)
+
+        async def _one(mp3: Path, u_text: str, voice: str, rate: str, pitch: str, vol: str) -> None:
+            async with sem:
+                await _tts_to_file(u_text, mp3, voice=voice, rate=rate, pitch=pitch, volume=vol)
+
+        await asyncio.gather(*[_one(*t) for t in flat_tasks])
+
+    asyncio.run(_synth_all())
+
+    prev_end = 0.0
+    placed: list[tuple[np.ndarray, float, float, str, str]] = []
+    sfx_events: list[tuple[str, float]] = []
+
+    for seg, entries in seg_jobs:
         ideal_t = max(0.0, (float(seg.get("raw_t", raw_start)) - raw_start) / SPEED)
-        st = max(ideal_t, prev_end + 0.06)
-        en = st + seg_dur
-        prev_end = en
-        placed.append((samples, st, en, seg.get("sfx", ""), text))
+        seg_st = max(ideal_t, prev_end + 0.08)
+        sfx_key = seg.get("sfx", "")
+        if sfx_key in sfx_bank:
+            sfx_events.append((sfx_key, max(0.0, seg_st - 0.04)))
+
+        cur_t = seg_st
+        for idx_u, (mp3, wav, u_text, _v, _r, _p, _vol) in enumerate(entries):
+            samples = mp3_to_mono_pcm(mp3, wav)
+            u_dur = samples.shape[0] / SR
+            u_st = cur_t if idx_u == 0 else cur_t + 0.07
+            u_en = u_st + u_dur
+            placed.append((samples, u_st, u_en, "", u_text))
+            cur_t = u_en
+        prev_end = cur_t
 
     actual_dur = max(base_target_dur, prev_end + 0.45)
     total_n = int(math.ceil(actual_dur * SR))
@@ -271,10 +427,11 @@ def build_audio_and_cues(
     bgm = np.zeros(total_n, dtype=np.float64)
     cues: list[dict] = []
 
-    for samples, st, en, sfx_key, text in placed:
+    for sfx_key, at_t in sfx_events:
+        mix_at(bgm, sfx_bank[sfx_key], at_t, 0.52)
+
+    for samples, st, en, _sfx, text in placed:
         mix_at(vo, samples, st, 0.98)
-        if sfx_key in sfx_bank:
-            mix_at(bgm, sfx_bank[sfx_key], max(0.0, st - 0.04), 0.52)
         cues.append({"start": st, "end": en, "text": text})
 
     # Creepy minor music-box + subtle winter drone
@@ -435,7 +592,7 @@ def render_outputs(
 ) -> None:
     """Render cinematic 1080x1920 YouTube MP4 + lightweight 720x1280 TikTok MP4."""
     ass_escaped = str(ass_path).replace("\\", "/").replace(":", "\\:")
-    box_y = max(900, min(1650, caption_y - 105))
+    box_y = max(900, min(1640, caption_y - 135))
     clip_raw_dur = max(1.0, raw_end - raw_start)
     eff_speed = max(0.85, min(SPEED, clip_raw_dur / max(1.0, actual_dur)))
     vf = (
@@ -446,7 +603,7 @@ def render_outputs(
         f"eq=contrast=1.08:saturation=1.18:brightness=0.01,"
         f"vignette=PI/5,"
         f"tpad=stop_mode=clone:stop_duration=5,"
-        f"drawbox=x=70:y={box_y}:w=940:h=210:color=0x0b0d14@1.0:t=fill,"
+        f"drawbox=x=70:y={box_y}:w=940:h=260:color=0x0b0d14@1.0:t=fill,"
         f"drawbox=x=70:y={box_y}:w=940:h=5:color=0xfacc15@0.95:t=fill,"
         f"drawbox=x=40:y=176:w=1000:h=132:color=0xb91c1c@0.95:t=fill:enable='between(t,0,7.5)',"
         f"ass='{ass_escaped}'"
@@ -554,7 +711,7 @@ def main() -> None:
         target_dur = max(10.0, (raw_end - raw_start) / SPEED)
         caption_y = int(story.get("caption_y", 1620))
 
-        mix_wav, cues, actual_dur = build_audio_and_cues(part_plan, target_dur, work_dir)
+        mix_wav, cues, actual_dur = build_audio_and_cues(story, part_plan, target_dur, work_dir)
         ass_path = work_dir / "captions.ass"
         write_ass_subtitles(
             cues, part_plan.get("badge_text", f"PART {part_num}"), actual_dur, ass_path, caption_y
