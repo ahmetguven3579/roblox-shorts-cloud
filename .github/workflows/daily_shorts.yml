@@ -66,7 +66,15 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PART_OVERRIDE: ${{ inputs.part || 'auto' }}
-        run: python scripts/run_daily_short.py
+        run: |
+          set +e
+          python scripts/run_daily_short.py 2>&1 | tee /tmp/run_short.log
+          RC=${PIPESTATUS[0]}
+          if [ "$RC" -ne 0 ]; then
+            ERR=$(tail -n 30 /tmp/run_short.log | tr '\r\n' ' ' | sed 's/%/%25/g')
+            echo "::error title=run_daily_short_failed::$ERR"
+            exit "$RC"
+          fi
 
       - name: Upload temporary release media for Zapier / Buffer
         if: ${{ inputs.dry_run != true }}
