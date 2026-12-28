@@ -145,8 +145,19 @@ def download_release_asset(asset_name: str, dest: Path) -> None:
 
 
 async def _tts_to_file(text: str, out_mp3: Path) -> None:
-    comm = edge_tts.Communicate(text, VOICE, rate=VOICE_RATE, pitch=VOICE_PITCH)
-    await comm.save(str(out_mp3))
+    last_err: Exception | None = None
+    for attempt in range(1, 5):
+        try:
+            comm = edge_tts.Communicate(text, VOICE, rate=VOICE_RATE, pitch=VOICE_PITCH)
+            await comm.save(str(out_mp3))
+            if out_mp3.exists() and out_mp3.stat().st_size > 200:
+                return
+            raise RuntimeError("Empty TTS output file.")
+        except Exception as exc:
+            last_err = exc
+            if attempt < 4:
+                await asyncio.sleep(1.5 * (2 ** (attempt - 1)))
+    raise RuntimeError(f"TTS failed after 4 attempts: {last_err}")
 
 
 def mp3_to_mono_pcm(mp3_path: Path, wav_path: Path) -> np.ndarray:
@@ -231,15 +242,11 @@ def mix_at(dst: np.ndarray, src: np.ndarray, at_sec: float, gain: float) -> None
 
 
 def build_audio_and_cues(
-    part_plan: dict, target_dur: float, work_dir: Path
-) -> tuple[Path, list[dict]]:
-    total_n = int(math.ceil(target_dur * SR))
-    vo = np.zeros(total_n, dtype=np.float64)
-    bgm = np.zeros(total_n, dtype=np.float64)
-
+    part_plan: dict, base_target_dur: float, work_dir: Path
+) -> tuple[Path, list[dict], float]:
     raw_start = float(part_plan["raw_start"])
     prev_end = 0.0
-    cues: list[dict] = []
+    placed: list[tuple[np.ndarray, float, float, str, str]] = []
     sfx_bank = {k: make_sfx(k) for k in ("boom", "bell", "whoosh", "slam")}
 
     for idx, seg in enumerate(part_plan["segments"], start=1):
@@ -254,16 +261,20 @@ def build_audio_and_cues(
 
         ideal_t = max(0.0, (float(seg.get("raw_t", raw_start)) - raw_start) / SPEED)
         st = max(ideal_t, prev_end + 0.06)
-        if st + 0.4 > target_dur:
-            continue
-        mix_at(vo, samples, st, 0.98)
-        en = min(target_dur, st + seg_dur)
+        en = st + seg_dur
         prev_end = en
+        placed.append((samples, st, en, seg.get("sfx", ""), text))
 
-        sfx_key = seg.get("sfx", "")
+    actual_dur = max(base_target_dur, prev_end + 0.45)
+    total_n = int(math.ceil(actual_dur * SR))
+    vo = np.zeros(total_n, dtype=np.float64)
+    bgm = np.zeros(total_n, dtype=np.float64)
+    cues: list[dict] = []
+
+    for samples, st, en, sfx_key, text in placed:
+        mix_at(vo, samples, st, 0.98)
         if sfx_key in sfx_bank:
             mix_at(bgm, sfx_bank[sfx_key], max(0.0, st - 0.04), 0.52)
-
         cues.append({"start": st, "end": en, "text": text})
 
     # Creepy minor music-box + subtle winter drone
@@ -272,7 +283,7 @@ def build_audio_and_cues(
         523.25, 587.33, 659.25, 0, 493.88, 523.25, 440.0, 0,
     ]
     step = 0.42
-    for st_i in range(int(target_dur / step) + 1):
+    for st_i in range(int(actual_dur / step) + 1):
         f = motif[st_i % len(motif)]
         if f <= 0:
             continue
@@ -290,7 +301,7 @@ def build_audio_and_cues(
         bgm[idx0 : idx0 + ln] += mb * env * 0.12
 
     t_all = np.arange(total_n) / SR
-    fade = np.minimum(1.0, t_all / 0.3) * np.minimum(1.0, (target_dur - t_all) / 0.5)
+    fade = np.minimum(1.0, t_all / 0.3) * np.minimum(1.0, (actual_dur - t_all) / 0.5)
     drone = (
         np.sin(2 * np.pi * 55.0 * t_all) * 0.08
         + np.sin(2 * np.pi * 82.41 * t_all) * 0.05
@@ -300,7 +311,7 @@ def build_audio_and_cues(
     final_mix = vo + np.tanh(bgm) * 0.38
     mix_path = work_dir / "mixed_audio.wav"
     write_wav(mix_path, final_mix)
-    return mix_path, cues
+    return mix_path, cues, actual_dur
 
 
 def fmt_ass_time(sec: float) -> str:
@@ -415,6 +426,7 @@ def render_outputs(
     src_video: Path,
     raw_start: float,
     raw_end: float,
+    actual_dur: float,
     mixed_audio: Path,
     ass_path: Path,
     out_yt: Path,
@@ -424,13 +436,16 @@ def render_outputs(
     """Render cinematic 1080x1920 YouTube MP4 + lightweight 720x1280 TikTok MP4."""
     ass_escaped = str(ass_path).replace("\\", "/").replace(":", "\\:")
     box_y = max(900, min(1650, caption_y - 105))
+    clip_raw_dur = max(1.0, raw_end - raw_start)
+    eff_speed = max(0.85, min(SPEED, clip_raw_dur / max(1.0, actual_dur)))
     vf = (
-        f"setpts=(PTS-STARTPTS)/{SPEED},"
+        f"setpts=(PTS-STARTPTS)/{eff_speed:.4f},"
         f"crop=min(iw\\,ih*9/16):ih,"
         f"scale=1080:1920:flags=lanczos,"
         f"fps=30,"
         f"eq=contrast=1.08:saturation=1.18:brightness=0.01,"
         f"vignette=PI/5,"
+        f"tpad=stop_mode=clone:stop_duration=5,"
         f"drawbox=x=70:y={box_y}:w=940:h=210:color=0x0b0d14@1.0:t=fill,"
         f"drawbox=x=70:y={box_y}:w=940:h=5:color=0xfacc15@0.95:t=fill,"
         f"drawbox=x=40:y=176:w=1000:h=132:color=0xb91c1c@0.95:t=fill:enable='between(t,0,7.5)',"
@@ -468,7 +483,8 @@ def render_outputs(
             "aac",
             "-b:a",
             "192k",
-            "-shortest",
+            "-t",
+            f"{actual_dur:.3f}",
             "-movflags",
             "+faststart",
             str(out_yt),
@@ -538,15 +554,15 @@ def main() -> None:
         target_dur = max(10.0, (raw_end - raw_start) / SPEED)
         caption_y = int(story.get("caption_y", 1620))
 
-        mix_wav, cues = build_audio_and_cues(part_plan, target_dur, work_dir)
+        mix_wav, cues, actual_dur = build_audio_and_cues(part_plan, target_dur, work_dir)
         ass_path = work_dir / "captions.ass"
         write_ass_subtitles(
-            cues, part_plan.get("badge_text", f"PART {part_num}"), target_dur, ass_path, caption_y
+            cues, part_plan.get("badge_text", f"PART {part_num}"), actual_dur, ass_path, caption_y
         )
 
         out_yt = BUILD_DIR / "out_youtube.mp4"
         out_tt = BUILD_DIR / "out_tiktok.mp4"
-        render_outputs(src_vid, clip_start, clip_end, mix_wav, ass_path, out_yt, out_tt, caption_y)
+        render_outputs(src_vid, clip_start, clip_end, actual_dur, mix_wav, ass_path, out_yt, out_tt, caption_y)
 
         meta = {
             "date": dt.datetime.now(ZoneInfo("Europe/Istanbul")).strftime("%Y-%m-%d"),
