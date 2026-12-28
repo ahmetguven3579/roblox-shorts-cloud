@@ -287,7 +287,9 @@ def ass_escape(text: str) -> str:
     return text.replace("\\", " ").replace("{", "(").replace("}", ")")
 
 
-def write_ass_subtitles(cues: list[dict], badge_text: str, total_dur: float, ass_path: Path) -> None:
+def write_ass_subtitles(
+    cues: list[dict], badge_text: str, total_dur: float, ass_path: Path, caption_y: int = 1620
+) -> None:
     """Create 1080x1920 ASS subtitles with yellow karaoke highlight + top red badge."""
     header = """[Script Info]
 ScriptType: v4.00+
@@ -331,7 +333,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 k_parts.append(f"{{\\kf{w_cs}}}{ass_escape(w)}")
             lines.append(
                 f"Dialogue: 1,{fmt_ass_time(cur_t)},{fmt_ass_time(ch_end)},Caption,,0,0,0,,"
-                f"{{\\pos(540,1620)}}{' '.join(k_parts)}\n"
+                f"{{\\pos(540,{caption_y})}}{' '.join(k_parts)}\n"
             )
             cur_t = ch_end
 
@@ -346,9 +348,11 @@ def render_outputs(
     ass_path: Path,
     out_yt: Path,
     out_tt: Path,
+    caption_y: int = 1620,
 ) -> None:
     """Render cinematic 1080x1920 YouTube MP4 + lightweight 720x1280 TikTok MP4."""
     ass_escaped = str(ass_path).replace("\\", "/").replace(":", "\\:")
+    box_y = max(900, min(1600, caption_y - 140))
     vf = (
         f"setpts=(PTS-STARTPTS)/{SPEED},"
         f"crop=min(iw\\,ih*9/16):ih,"
@@ -356,7 +360,7 @@ def render_outputs(
         f"fps=30,"
         f"eq=contrast=1.08:saturation=1.18:brightness=0.01,"
         f"vignette=PI/5,"
-        f"drawbox=x=50:y=1480:w=980:h=280:color=0x0b0d14@1.0:t=fill,"
+        f"drawbox=x=50:y={box_y}:w=980:h=280:color=0x0b0d14@1.0:t=fill,"
         f"drawbox=x=40:y=182:w=1000:h=116:color=0xb91c1c@0.95:t=fill:enable='between(t,0,7.5)',"
         f"ass='{ass_escaped}'"
     )
@@ -460,14 +464,17 @@ def main() -> None:
         raw_start = float(part_plan["raw_start"])
         raw_end = float(part_plan["raw_end"])
         target_dur = max(10.0, (raw_end - raw_start) / SPEED)
+        caption_y = int(story.get("caption_y", 1620))
 
         mix_wav, cues = build_audio_and_cues(part_plan, target_dur, work_dir)
         ass_path = work_dir / "captions.ass"
-        write_ass_subtitles(cues, part_plan.get("badge_text", f"PART {part_num}"), target_dur, ass_path)
+        write_ass_subtitles(
+            cues, part_plan.get("badge_text", f"PART {part_num}"), target_dur, ass_path, caption_y
+        )
 
         out_yt = BUILD_DIR / "out_youtube.mp4"
         out_tt = BUILD_DIR / "out_tiktok.mp4"
-        render_outputs(src_vid, clip_start, clip_end, mix_wav, ass_path, out_yt, out_tt)
+        render_outputs(src_vid, clip_start, clip_end, mix_wav, ass_path, out_yt, out_tt, caption_y)
 
         meta = {
             "date": dt.datetime.now(ZoneInfo("Europe/Istanbul")).strftime("%Y-%m-%d"),
