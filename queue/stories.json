@@ -6,7 +6,7 @@
       "source_video_id": "xUeKw0O1MVk",
       "source_channel": "Ashyyy",
       "asset_name": "story_01_src.mp4",
-      "caption_y": 1620,
+      "caption_y": 1595,
       "story_title_tr": "Bu Kasabada Kimsenin Dışarı Çıkmasına İzin Yok",
       "parts": [
         {
@@ -17,21 +17,89 @@
           "badge_text": "PART 1 | BU KASABADA DIŞARI ÇIKMAK YASAK!",
           "yt_title": "Bu Kasabada Kimsenin Dışarı Çıkmasına İzin Yok! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Hava bile şişede satılıyor, bütün pencereler boyayla kapalı... Ama bir gün duvarımın köşesindeki çizikten dışarıyı gördüm!\nPart 2 saat 20:00'de yayında, kaçırmamak için abone ol!\n\nOrijinal hikâye: Ashyyy\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "korku hikayesi"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "korku hikayesi"
+          ],
           "tiktok_caption": "Bu kasabada kimsenin dışarı çıkmasına izin yok, havayı bile şişede satıyorlar! (Part 1) 😱🚪 Part 2 saat 20:00'de! Kaçırmamak için takip et! Kaynak: Ashyyy #roblox #hikaye #inthistown #part1 #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu kasabada kimsenin dışarı çıkmasına izin yok. Oynamak için, alışveriş için, hatta havaya bakmak için bile!" },
-            { "raw_t": 5.5, "sfx": "", "text": "Havayı bile şişede satın alıyoruz. Her pencere boyayla kapatılmış ve hepsinin üstünde aynı sahte güneş çizili." },
-            { "raw_t": 11.0, "sfx": "whoosh", "text": "Ama bu hafta odamda gerçek bir yaprak buldum. Belediye başkanının çizmelerinde çamur gördüm ve kimsenin satmadığı bir çilek yedim." },
-            { "raw_t": 17.5, "sfx": "slam", "text": "Bir kapı açtım ve arkasındaki şey bana kükredi! Cumartesi günü dokuz yüz kişi bağırırken kasabanın en büyük penceresinin boyasını kazıdım." },
-            { "raw_t": 31.0, "sfx": "", "text": "Her şey küçücük bir çizikle başladı. Kasabamızın adı Tuckaway ve her şey kapalı mekânda." },
-            { "raw_t": 37.0, "sfx": "", "text": "Bütün evler birbirine tünelle bağlı. Her sokağın tavanı ve halısı var. Hayatımda bir kez bile toprağa basmadım." },
-            { "raw_t": 45.0, "sfx": "", "text": "Ben Ozzie, on yaşındayım. Burada kimsenin ayakkabısı yok, herkes terlik giyiyor çünkü dışarısı yasak." },
-            { "raw_t": 51.5, "sfx": "", "text": "Parkımız yeşil halılı tek bir salıncaktan ibaret. Havuzumuz ise önünde çocukların sıra beklediği bir küvet." },
-            { "raw_t": 60.0, "sfx": "", "text": "Pencerelerdeki yeşil tepe, üç kuş ve on iki ışınlı sarı güneşe Güneşli Manzara diyoruz. Babam üç bin güneş boyadı ama hiç gerçek güneş görmedi." },
-            { "raw_t": 75.5, "sfx": "bell", "text": "Her sabah sekizde gardiyanlar zil çalıp tabelayı değiştirir: Bugün dışarısı kötü. Bazen de çok kötü." },
-            { "raw_t": 89.0, "sfx": "", "text": "Sadece uzun gri paltolu gardiyanlar dışarı çıkabiliyor. Hepsinin burnu kızarık ve soyulmuş; dışarıdaki korkunç soğuktan diyorlar." },
-            { "raw_t": 98.5, "sfx": "boom", "text": "İsimleri Bay Tomurcuk, Bayan Yosun, Bayan Eğrelti ve Bay Diken'di. O zaman fark etmedim... ama isimleri bana büyük bir yalanı işaret ediyordu!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu kasabada kimsenin dışarı çıkmasına izin yok. Oynamak için, alışveriş için, hatta havaya bakmak için bile!"
+            },
+            {
+              "raw_t": 5.5,
+              "sfx": "",
+              "text": "Havayı bile şişede satın alıyoruz. Her pencere boyayla kapatılmış ve hepsinin üstünde aynı sahte güneş çizili."
+            },
+            {
+              "raw_t": 11.0,
+              "sfx": "whoosh",
+              "text": "Ama bu hafta odamda gerçek bir yaprak buldum. Belediye başkanının çizmelerinde çamur gördüm ve kimsenin satmadığı bir çilek yedim."
+            },
+            {
+              "raw_t": 17.5,
+              "sfx": "slam",
+              "text": "Bir kapı açtım ve arkasındaki şey bana kükredi! Cumartesi günü dokuz yüz kişi bağırırken kasabanın en büyük penceresinin boyasını kazıdım."
+            },
+            {
+              "raw_t": 31.0,
+              "sfx": "",
+              "text": "Her şey küçücük bir çizikle başladı. Kasabamızın adı Tuckaway ve her şey kapalı mekânda."
+            },
+            {
+              "raw_t": 37.0,
+              "sfx": "",
+              "text": "Bütün evler birbirine tünelle bağlı. Her sokağın tavanı ve halısı var. Hayatımda bir kez bile toprağa basmadım."
+            },
+            {
+              "raw_t": 45.0,
+              "sfx": "",
+              "text": "Ben Ozzie, on yaşındayım. Burada kimsenin ayakkabısı yok, herkes terlik giyiyor çünkü dışarısı yasak."
+            },
+            {
+              "raw_t": 51.5,
+              "sfx": "",
+              "text": "Parkımız yeşil halılı tek bir salıncaktan ibaret. Havuzumuz ise önünde çocukların sıra beklediği bir küvet."
+            },
+            {
+              "raw_t": 60.0,
+              "sfx": "",
+              "text": "Pencerelerdeki yeşil tepe, üç kuş ve on iki ışınlı sarı güneşe Güneşli Manzara diyoruz. Babam üç bin güneş boyadı ama hiç gerçek güneş görmedi."
+            },
+            {
+              "raw_t": 75.5,
+              "sfx": "bell",
+              "text": "Her sabah sekizde gardiyanlar zil çalıp tabelayı değiştirir: Bugün dışarısı kötü. Bazen de çok kötü.",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Her sabah sekizde gardiyanlar zil çalıp tabelayı değiştirir:"
+                },
+                {
+                  "role": "villain",
+                  "mood": "suspense",
+                  "text": "Bugün dışarısı kötü. Bazen de çok kötü."
+                }
+              ]
+            },
+            {
+              "raw_t": 89.0,
+              "sfx": "",
+              "text": "Sadece uzun gri paltolu gardiyanlar dışarı çıkabiliyor. Hepsinin burnu kızarık ve soyulmuş; dışarıdaki korkunç soğuktan diyorlar."
+            },
+            {
+              "raw_t": 98.5,
+              "sfx": "boom",
+              "text": "İsimleri Bay Tomurcuk, Bayan Yosun, Bayan Eğrelti ve Bay Diken'di. O zaman fark etmedim... ama isimleri bana büyük bir yalanı işaret ediyordu!"
+            }
           ]
         },
         {
@@ -42,21 +110,89 @@
           "badge_text": "PART 2 | KAPIYI ÇALAN ŞEY NEYDİ?!",
           "yt_title": "Kapıyı 3 Kez Kibar Kibar Çalan Canavar! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Kural 1: Kimse dışarı çıkamaz. Her sabah saat 7'de duvarların ötesinden gelen o hırıltı ne? Peki ya senede iki kez kapıyı çalan şey?\nPart 1 profilde! Final saat 22:00'de yayında!\n\nOrijinal hikâye: Ashyyy\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "korku hikayesi"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "korku hikayesi"
+          ],
           "tiktok_caption": "Her sabah saat 7'de duvarların ötesinden gelen o korkunç ses... (Part 2) 😱👹 Part 1 profilde! Final saat 22:00'de! Kaynak: Ashyyy #roblox #hikaye #inthistown #part2 #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 108.0, "sfx": "boom", "text": "Her duvarda kurallar yazıyor. Kural 1: Kimse dışarı çıkamaz. Kural 2: Kural 1 asla değiştirilemez." },
-            { "raw_t": 115.0, "sfx": "", "text": "Kural 7 tünellerde koşmak yasak der; herkes bunu çiğner. Ama Kural 1'i kimse bozmaya cesaret edemez." },
-            { "raw_t": 120.0, "sfx": "", "text": "Dedem altmış yıl önce korkunç bir kış olduğunu söylüyor. Kar bacalara kadar çıkmış, rüzgâr fırının çatısını uçurmuş." },
-            { "raw_t": 128.0, "sfx": "slam", "text": "İlk başkan sokakları kapatıp bütün kapıları kilitlemiş. O günden beri kapılar bir daha hiç açılmadı... çünkü dışarıya o yerleşti." },
-            { "raw_t": 138.0, "sfx": "boom", "text": "Ona Hırıltıcı diyoruz. Kimse tamamını görmedi ama her sabah yedide duvarların arkasında homurdanmaya başlıyor." },
-            { "raw_t": 146.0, "sfx": "", "text": "Tam on ikide susuyor, bir saat öğle yemeği molası veriyor diyor dedem. Canavarlar bile yemek yermiş!" },
-            { "raw_t": 152.0, "sfx": "whoosh", "text": "Kapıların dışında yan yana beş uzun pençe izi bırakıyor. Bunu gardiyanların çizdiği resimlerden biliyoruz." },
-            { "raw_t": 160.0, "sfx": "slam", "text": "Ve yılda bir iki kez, dış kapılardan biri çalıyor. Üç nazik tıkırtı... Gardiyanlar canavarın bizi böyle kandırdığını söylüyor!" },
-            { "raw_t": 168.0, "sfx": "", "text": "İhtiyacımız olan her şeyi belediye başkanının ailesi satıyor. İki jetona şişede dağ, çayır ve deniz kokulu hava alıyoruz." },
-            { "raw_t": 179.0, "sfx": "", "text": "Işık bile sayaçlı; her jeton bir saat ışık veriyor. Akşam yemeğinde ışık sönünce babam Kural 11'e aykırı kelimeler söylüyor." },
-            { "raw_t": 188.0, "sfx": "", "text": "Bütün yiyecekler konservede geliyor. Şeftalilerin tenekede büyüdüğünü sanıyordum. Kimse bu düzene itiraz etmiyor." },
-            { "raw_t": 200.0, "sfx": "boom", "text": "Herkesin penceresi boyayla kapalıydı... benimki hariç! Yatağımın arkasındaki küçük çizikten kimsenin görmediği bir şey fark ettim!" }
+            {
+              "raw_t": 108.0,
+              "sfx": "boom",
+              "text": "Her duvarda kurallar yazıyor. Kural 1: Kimse dışarı çıkamaz. Kural 2: Kural 1 asla değiştirilemez.",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "hook",
+                  "text": "Her duvarda kurallar yazıyor."
+                },
+                {
+                  "role": "villain",
+                  "mood": "shock",
+                  "text": "Kural 1: Kimse dışarı çıkamaz. Kural 2: Kural 1 asla değiştirilemez."
+                }
+              ]
+            },
+            {
+              "raw_t": 115.0,
+              "sfx": "",
+              "text": "Kural 7 tünellerde koşmak yasak der; herkes bunu çiğner. Ama Kural 1'i kimse bozmaya cesaret edemez."
+            },
+            {
+              "raw_t": 120.0,
+              "sfx": "",
+              "text": "Dedem altmış yıl önce korkunç bir kış olduğunu söylüyor. Kar bacalara kadar çıkmış, rüzgâr fırının çatısını uçurmuş."
+            },
+            {
+              "raw_t": 128.0,
+              "sfx": "slam",
+              "text": "İlk başkan sokakları kapatıp bütün kapıları kilitlemiş. O günden beri kapılar bir daha hiç açılmadı... çünkü dışarıya o yerleşti."
+            },
+            {
+              "raw_t": 138.0,
+              "sfx": "boom",
+              "text": "Ona Hırıltıcı diyoruz. Kimse tamamını görmedi ama her sabah yedide duvarların arkasında homurdanmaya başlıyor."
+            },
+            {
+              "raw_t": 146.0,
+              "sfx": "",
+              "text": "Tam on ikide susuyor, bir saat öğle yemeği molası veriyor diyor dedem. Canavarlar bile yemek yermiş!"
+            },
+            {
+              "raw_t": 152.0,
+              "sfx": "whoosh",
+              "text": "Kapıların dışında yan yana beş uzun pençe izi bırakıyor. Bunu gardiyanların çizdiği resimlerden biliyoruz."
+            },
+            {
+              "raw_t": 160.0,
+              "sfx": "slam",
+              "text": "Ve yılda bir iki kez, dış kapılardan biri çalıyor. Üç nazik tıkırtı... Gardiyanlar canavarın bizi böyle kandırdığını söylüyor!"
+            },
+            {
+              "raw_t": 168.0,
+              "sfx": "",
+              "text": "İhtiyacımız olan her şeyi belediye başkanının ailesi satıyor. İki jetona şişede dağ, çayır ve deniz kokulu hava alıyoruz."
+            },
+            {
+              "raw_t": 179.0,
+              "sfx": "",
+              "text": "Işık bile sayaçlı; her jeton bir saat ışık veriyor. Akşam yemeğinde ışık sönünce babam Kural 11'e aykırı kelimeler söylüyor."
+            },
+            {
+              "raw_t": 188.0,
+              "sfx": "",
+              "text": "Bütün yiyecekler konservede geliyor. Şeftalilerin tenekede büyüdüğünü sanıyordum. Kimse bu düzene itiraz etmiyor."
+            },
+            {
+              "raw_t": 200.0,
+              "sfx": "boom",
+              "text": "Herkesin penceresi boyayla kapalıydı... benimki hariç! Yatağımın arkasındaki küçük çizikten kimsenin görmediği bir şey fark ettim!"
+            }
           ]
         },
         {
@@ -67,23 +203,98 @@
           "badge_text": "PART 3 - FİNAL | GÖKYÜZÜ GERÇEKMİŞ!",
           "yt_title": "Penceredeki Çizikten Gerçek Dünyayı Gördüm! (Part 3 - FİNAL) #roblox #hikaye #shorts",
           "yt_description": "Dört yıl boyunca yatağımın altındaki küçücük çizikten dışarıyı izledim... Sonra bir kuş uçtu ve havalandırmadan gerçek bir yaprak düştü!\nFinal seni de şok etti mi? Sen olsan ne yapardın? Yorumlara yaz!\n\nOrijinal hikâye: Ashyyy\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "korku hikayesi"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "korku hikayesi"
+          ],
           "tiktok_caption": "Penceredeki çizikten gerçek dünyayı ve uçan bir kuşu gördüm! (Part 3 - FİNAL) 😱🍃 Sen olsan ne yapardın? Yorumlara yaz! Kaynak: Ashyyy #roblox #hikaye #inthistown #part3 #final #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 212.0, "sfx": "whoosh", "text": "Çizik yatağımın arkasındaydı, pirinç tanesi kadardı. Altı yaşındayken bilyem yuvarlanınca buldum." },
-            { "raw_t": 219.0, "sfx": "", "text": "Gözümü yaklaştırınca mavi bir nokta görünüyordu. Boyalı gökyüzünden çok farklıydı; sonsuzmuş gibi çok uzaktaydı." },
-            { "raw_t": 227.0, "sfx": "", "text": "Dört yıl boyunca her gece baktım. Bazen maviydi, bazen gri, geceleri simsiyah ve içinde tek bir parlak ışık vardı." },
-            { "raw_t": 234.0, "sfx": "boom", "text": "Sonra pazartesi günü o noktanın önünden bir şey geçti: gerçek bir kuş! Kanatlarını çırptı!" },
-            { "raw_t": 241.0, "sfx": "", "text": "Penceredeki boyalı üç kuş hayatım boyunca hiç kıpırdamamıştı. Bu canlıydı! Anneme söyledim ama boya kıpırdamaz deyip susturdu." },
-            { "raw_t": 248.0, "sfx": "", "text": "Babama söyledim; taş gibi donup kaldı ve cumartesi üzerini boyayacağını söyledi. Dört yıldır her hafta aynı yalanı söylüyor." },
-            { "raw_t": 256.0, "sfx": "bell", "text": "Salı günü yatağımın üstündeki havalandırmadan bir tıkırtı geldi. Kaşıkla kapağı açıp elime düz, yeşil bir şey çektim!" },
-            { "raw_t": 265.0, "sfx": "", "text": "Kâğıt kadar inceydi ve çayır şişelerinden bile güzel kokuyordu. Koşup dedeme götürdüm." },
-            { "raw_t": 274.0, "sfx": "whoosh", "text": "Dedem uzun uzun baktı: Bu bir yaprak, ağaçlardan düşer dedi. Sonra Kural 1'e bakıp hızla geri verdi: Altmış yıldır boruda sıkışmıştır!" },
-            { "raw_t": 287.0, "sfx": "boom", "text": "Ama yaprak hâlâ yumuşak ve esnekti! Ertesi sabah çekmecede kahverengiye dönüp kıvrılmıştı. Tuckaway'de hiçbir şey kendi kendine değişmez..." },
-            { "raw_t": 295.0, "sfx": "slam", "text": "Yani dışarıdaki kış ve canavar bir yalandı! Ve hava sadece dışarı çıkmıyordu... içeri giriyordu! Sen olsan pencereyi kırar mıydın? Yorumlara yaz!" }
+            {
+              "raw_t": 212.0,
+              "sfx": "whoosh",
+              "text": "Çizik yatağımın arkasındaydı, pirinç tanesi kadardı. Altı yaşındayken bilyem yuvarlanınca buldum."
+            },
+            {
+              "raw_t": 219.0,
+              "sfx": "",
+              "text": "Gözümü yaklaştırınca mavi bir nokta görünüyordu. Boyalı gökyüzünden çok farklıydı; sonsuzmuş gibi çok uzaktaydı."
+            },
+            {
+              "raw_t": 227.0,
+              "sfx": "",
+              "text": "Dört yıl boyunca her gece baktım. Bazen maviydi, bazen gri, geceleri simsiyah ve içinde tek bir parlak ışık vardı."
+            },
+            {
+              "raw_t": 234.0,
+              "sfx": "boom",
+              "text": "Sonra pazartesi günü o noktanın önünden bir şey geçti: gerçek bir kuş! Kanatlarını çırptı!"
+            },
+            {
+              "raw_t": 241.0,
+              "sfx": "",
+              "text": "Penceredeki boyalı üç kuş hayatım boyunca hiç kıpırdamamıştı. Bu canlıydı! Anneme söyledim ama boya kıpırdamaz deyip susturdu."
+            },
+            {
+              "raw_t": 248.0,
+              "sfx": "",
+              "text": "Babama söyledim; taş gibi donup kaldı ve cumartesi üzerini boyayacağını söyledi. Dört yıldır her hafta aynı yalanı söylüyor."
+            },
+            {
+              "raw_t": 256.0,
+              "sfx": "bell",
+              "text": "Salı günü yatağımın üstündeki havalandırmadan bir tıkırtı geldi. Kaşıkla kapağı açıp elime düz, yeşil bir şey çektim!"
+            },
+            {
+              "raw_t": 265.0,
+              "sfx": "",
+              "text": "Kâğıt kadar inceydi ve çayır şişelerinden bile güzel kokuyordu. Koşup dedeme götürdüm."
+            },
+            {
+              "raw_t": 274.0,
+              "sfx": "whoosh",
+              "text": "Dedem uzun uzun baktı: Bu bir yaprak, ağaçlardan düşer. Sonra Kural 1 e bakıp hızla geri verdi: Altmış yıldır boruda sıkışmıştır!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Dedem uzun uzun baktı:"
+                },
+                {
+                  "role": "elder_male",
+                  "mood": "tender",
+                  "text": "Bu bir yaprak, ağaçlardan düşer."
+                },
+                {
+                  "role": "male",
+                  "mood": "nar_b",
+                  "text": "Sonra Kural 1 e bakıp hızla geri verdi:"
+                },
+                {
+                  "role": "elder_male",
+                  "mood": "suspense",
+                  "text": "Altmış yıldır boruda sıkışmıştır!"
+                }
+              ]
+            },
+            {
+              "raw_t": 287.0,
+              "sfx": "boom",
+              "text": "Ama yaprak hâlâ yumuşak ve esnekti! Ertesi sabah çekmecede kahverengiye dönüp kıvrılmıştı. Tuckaway'de hiçbir şey kendi kendine değişmez..."
+            },
+            {
+              "raw_t": 295.0,
+              "sfx": "slam",
+              "text": "Yani dışarıdaki kış ve canavar bir yalandı! Ve hava sadece dışarı çıkmıyordu... içeri giriyordu! Sen olsan pencereyi kırar mıydın? Yorumlara yaz!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "war-week-02",
@@ -101,16 +312,64 @@
           "badge_text": "PART 1 | 100 YILLIK BAYRAK SAVAŞI!",
           "yt_title": "Bu Kasabada Erkekler ve Kızlar 100 Yıldır Savaşta! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Kasabada yılda bir kez dev bir bayrak kapmaca oynanıyor. Kaybedenler bir yıl boyunca kazananların işlerini yapıyor! Peki en yavaş çocuk nasıl kaptan oldu?\nPart 2 saat 20:00'de yayında, kaçırmamak için abone ol!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "komik hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "komik hikaye"
+          ],
           "tiktok_caption": "Bu kasabada erkekler ve kızlar 100 yıldır savaşta! En yavaş çocuk kaptan oldu 😂🚩 (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu kasabada erkekler ve kızlar yüz yıldır savaşta ve bu yıl erkeklerin kaptanı benim!" },
-            { "raw_t": 7.0, "sfx": "", "text": "Yılda bir kez nehirle bölünmüş kasabada dev bir bayrak kapmaca oynuyoruz. Kaybedenler bir yıl boyunca kazananların ev işlerini yapıyor." },
-            { "raw_t": 15.0, "sfx": "", "text": "Erkekler üst üste dokuz yıl kaybetti. Doğduğumdan beri bulaşıkları babam yıkıyor!" },
-            { "raw_t": 22.0, "sfx": "whoosh", "text": "Savaş haftasında konuşmak bile yasak. Köprüde su tabancalı iki nine nöbet tutuyor!" },
-            { "raw_t": 31.0, "sfx": "", "text": "Tam oylama yapılırken tuvalet için elimi kaldırdım ve yanlışlıkla kaptan seçildim. Okulun en yavaş koşucusuyum." },
-            { "raw_t": 40.0, "sfx": "slam", "text": "Kızların kaptanı Maya son üç yılın mimarı. Yıl boyunca serviste yanıma oturup pudingini verir ama bu hafta gözüme bakıp seni ezeceğim dedi!" },
-            { "raw_t": 50.0, "sfx": "boom", "text": "Sonra da pudingini bizim en hızlı koşucumuz Tanner'a verdi! İşler çok fena karışıyor!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu kasabada erkekler ve kızlar yüz yıldır savaşta ve bu yıl erkeklerin kaptanı benim!"
+            },
+            {
+              "raw_t": 7.0,
+              "sfx": "",
+              "text": "Yılda bir kez nehirle bölünmüş kasabada dev bir bayrak kapmaca oynuyoruz. Kaybedenler bir yıl boyunca kazananların ev işlerini yapıyor."
+            },
+            {
+              "raw_t": 15.0,
+              "sfx": "",
+              "text": "Erkekler üst üste dokuz yıl kaybetti. Doğduğumdan beri bulaşıkları babam yıkıyor!"
+            },
+            {
+              "raw_t": 22.0,
+              "sfx": "whoosh",
+              "text": "Savaş haftasında konuşmak bile yasak. Köprüde su tabancalı iki nine nöbet tutuyor!"
+            },
+            {
+              "raw_t": 31.0,
+              "sfx": "",
+              "text": "Tam oylama yapılırken tuvalet için elimi kaldırdım ve yanlışlıkla kaptan seçildim. Okulun en yavaş koşucusuyum."
+            },
+            {
+              "raw_t": 40.0,
+              "sfx": "slam",
+              "text": "Kızların kaptanı Maya son üç yılın mimarı. Yıl boyunca serviste yanıma oturup pudingini verir ama bu hafta gözüme bakıp bağırdı: Seni ezeceğim!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Kızların kaptanı Maya son üç yılın mimarı. Yıl boyunca serviste yanıma oturup pudingini verir ama bu hafta gözüme bakıp bağırdı:"
+                },
+                {
+                  "role": "girl",
+                  "mood": "shock",
+                  "text": "Seni ezeceğim!"
+                }
+              ]
+            },
+            {
+              "raw_t": 50.0,
+              "sfx": "boom",
+              "text": "Sonra da pudingini bizim en hızlı koşucumuz Tanner'a verdi! İşler çok fena karışıyor!"
+            }
           ]
         },
         {
@@ -121,15 +380,47 @@
           "badge_text": "PART 2 | BAYRAKTAKİ GİZLİ CEP!",
           "yt_title": "Maya Bayrağa Gizli Bir Cep Dikiyordu! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Su balonu mancınığı geri tepti, bıyıklı casus yakalandı... Ama Maya'nın bayrağa diktiği o küçücük gizli cep ne içindi?\nPart 1 profilde! Final saat 22:00'de yayında!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "komik hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "komik hikaye"
+          ],
           "tiktok_caption": "Kızlar bayrağa gizli bir şey dikti! Peki çantamdaki o puding kimin?! 😱🚩 (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 58.0, "sfx": "whoosh", "text": "Pazartesi su balonu mancınığı yaptık ama geri tepti ve bütün takımı sırılsıklam etti." },
-            { "raw_t": 67.0, "sfx": "", "text": "Salı Ollie kız kardeşinin peruğunu takıp casusluk yapmaya gitti ama on bir yaşında bıyıklı olduğu için altı saniyede yakalandı!" },
-            { "raw_t": 79.0, "sfx": "boom", "text": "Geri atılmadan önce çok garip bir şey gördü: Maya ağaç evde bayrağın üstüne küçücük bir cep dikiyordu." },
-            { "raw_t": 88.0, "sfx": "", "text": "Perşembe gecesi uyuyamadım. Çarşamba günü çantamda üstüne gülen yüz çizilmiş bir puding bulmuştum." },
-            { "raw_t": 97.0, "sfx": "slam", "text": "Cuma sabahı savaş başladı! Kızlar çatıdan sim topları yağdırdı, öğlene kadar bütün fıskiyeleri açtılar." },
-            { "raw_t": 107.0, "sfx": "bell", "text": "Akşam altıda takımdan sadece ben, Ollie ve Tanner kaldık. Güneş batmadan bayrağı almak zorundayız!" }
+            {
+              "raw_t": 58.0,
+              "sfx": "whoosh",
+              "text": "Pazartesi su balonu mancınığı yaptık ama geri tepti ve bütün takımı sırılsıklam etti."
+            },
+            {
+              "raw_t": 67.0,
+              "sfx": "",
+              "text": "Salı Ollie kız kardeşinin peruğunu takıp casusluk yapmaya gitti ama on bir yaşında bıyıklı olduğu için altı saniyede yakalandı!"
+            },
+            {
+              "raw_t": 79.0,
+              "sfx": "boom",
+              "text": "Geri atılmadan önce çok garip bir şey gördü: Maya ağaç evde bayrağın üstüne küçücük bir cep dikiyordu."
+            },
+            {
+              "raw_t": 88.0,
+              "sfx": "",
+              "text": "Perşembe gecesi uyuyamadım. Çarşamba günü çantamda üstüne gülen yüz çizilmiş bir puding bulmuştum."
+            },
+            {
+              "raw_t": 97.0,
+              "sfx": "slam",
+              "text": "Cuma sabahı savaş başladı! Kızlar çatıdan sim topları yağdırdı, öğlene kadar bütün fıskiyeleri açtılar."
+            },
+            {
+              "raw_t": 107.0,
+              "sfx": "bell",
+              "text": "Akşam altıda takımdan sadece ben, Ollie ve Tanner kaldık. Güneş batmadan bayrağı almak zorundayız!"
+            }
           ]
         },
         {
@@ -140,19 +431,92 @@
           "badge_text": "PART 3 - FİNAL | GİZLİ NOT ORTAYA ÇIKTI!",
           "yt_title": "Bayraktaki Gizli Not Herkesi Şoke Etti! (Part 3 - FİNAL) #roblox #hikaye #shorts",
           "yt_description": "Maya bana göz kırpıp 'Al!' dedi... Ama Tanner halatla uçup bayrağı kaptı ve içindeki notu bütün kasabaya okudu!\nSonu seni de güldürdü mü? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "komik hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "komik hikaye"
+          ],
           "tiktok_caption": "Maya bayrağı bana bırakacaktı ama Tanner notu bütün kasabaya okudu! 😂❤️ (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 116.0, "sfx": "whoosh", "text": "Ollie peruğunu takıp caddede koştu, bütün kızları peşine taktı! Beni unutmayın diye bağırdı!" },
-            { "raw_t": 124.0, "sfx": "", "text": "Tanner vitrinde saçını düzeltirken merdiveni ilk ben çıktım. Yukarıda Maya beni bekliyordu." },
-            { "raw_t": 132.0, "sfx": "bell", "text": "Beni kolayca yakalayabilirdi ama kenara çekilip bayraktaki cebi gösterdi ve fısıldadı: Al!" },
-            { "raw_t": 140.0, "sfx": "slam", "text": "Tam uzanırken pencereden halatla Tanner daldı, bayrağı kapıp dışarı uçtu! On yıl sonra erkekler kazanmıştı!" },
-            { "raw_t": 149.0, "sfx": "", "text": "Dedem nenemin poşetlerini nehre fırlattı. Sonra Tanner gizli cebi açıp notu bütün kasabaya okudu:" },
-            { "raw_t": 157.0, "sfx": "boom", "text": "Bunu tutan kişiye: Senden hoşlanıyorum, serviste yanıma otur. Maya! Tanner çığlık attı, Maya kıpkırmızı olup beni gösterdi!" },
-            { "raw_t": 165.0, "sfx": "", "text": "O not kaptan içindi ama bayrağı Tanner kaptı. Hâlâ serviste benim koltuğumda oturuyor! Sen olsan ne yapardın?" }
+            {
+              "raw_t": 116.0,
+              "sfx": "whoosh",
+              "text": "Ollie peruğunu takıp caddede koştu, bütün kızları peşine taktı! Beni unutmayın!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "hook",
+                  "text": "Ollie peruğunu takıp caddede koştu, bütün kızları peşine taktı!"
+                },
+                {
+                  "role": "boy_side",
+                  "mood": "shout",
+                  "text": "Beni unutmayın!"
+                }
+              ]
+            },
+            {
+              "raw_t": 124.0,
+              "sfx": "",
+              "text": "Tanner vitrinde saçını düzeltirken merdiveni ilk ben çıktım. Yukarıda Maya beni bekliyordu."
+            },
+            {
+              "raw_t": 132.0,
+              "sfx": "bell",
+              "text": "Beni kolayca yakalayabilirdi ama kenara çekilip bayraktaki cebi gösterdi ve fısıldadı: Al!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Beni kolayca yakalayabilirdi ama kenara çekilip bayraktaki cebi gösterdi ve fısıldadı:"
+                },
+                {
+                  "role": "girl",
+                  "mood": "whisper",
+                  "text": "Al!"
+                }
+              ]
+            },
+            {
+              "raw_t": 140.0,
+              "sfx": "slam",
+              "text": "Tam uzanırken pencereden halatla Tanner daldı, bayrağı kapıp dışarı uçtu! On yıl sonra erkekler kazanmıştı!"
+            },
+            {
+              "raw_t": 149.0,
+              "sfx": "",
+              "text": "Dedem nenemin poşetlerini nehre fırlattı. Sonra Tanner gizli cebi açıp notu bütün kasabaya okudu:"
+            },
+            {
+              "raw_t": 157.0,
+              "sfx": "boom",
+              "text": "Bunu tutan kişiye: Senden hoşlanıyorum, serviste yanıma otur. Maya! Tanner çığlık attı, Maya kıpkırmızı olup beni gösterdi!",
+              "lines": [
+                {
+                  "role": "boy_side",
+                  "mood": "shock",
+                  "text": "Bunu tutan kişiye: Senden hoşlanıyorum, serviste yanıma otur. Maya!"
+                },
+                {
+                  "role": "male",
+                  "mood": "happy",
+                  "text": "Tanner çığlık attı, Maya kıpkırmızı olup beni gösterdi!"
+                }
+              ]
+            },
+            {
+              "raw_t": 165.0,
+              "sfx": "",
+              "text": "O not kaptan içindi ama bayrağı Tanner kaptı. Hâlâ serviste benim koltuğumda oturuyor! Sen olsan ne yapardın?"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "spin-town-03",
@@ -170,15 +534,76 @@
           "badge_text": "PART 1 | SAYAÇ GERİYE SAYMAYA BAŞLADI!",
           "yt_title": "Bu Kasabada Herkes 30 Saniyede Bir Dönmek Zorunda! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Her 30 saniyede bir dev bir bip sesi çalıyor ve bütün kasaba kendi etrafında dönüyor! Ama bu sabah bilekliğim geriye saymaya başladı...\nPart 2 saat 20:00'de yayında, abone olmayı unutma!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "gizem"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "gizem"
+          ],
           "tiktok_caption": "Her 30 saniyede bir herkes dönmek zorunda... ama sayacım geriye sayıyor! 😱⏳ (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu kasabada herkes her otuz saniyede bir kendi etrafında dönmek zorunda. Ve bu sabah sayacım geriye saymaya başladı!" },
-            { "raw_t": 8.0, "sfx": "", "text": "Kasabamız hiç durmadan dönen bir şeyin üstünde. Bip sesinde dönmezsen yer altından kayar ve uçarsın." },
-            { "raw_t": 17.0, "sfx": "whoosh", "text": "İnsanlar kahvaltıda dönüyor, özel yataklarda uyuyor. Herkesin bileğinde kaç kez döndüğünü sayan gümüş bir bileklik var." },
-            { "raw_t": 27.0, "sfx": "", "text": "En yakın arkadaşımınki dört milyon. Ama bu sabah benimki bin gösterdi ve her dönüşte düştü: dokuz yüz doksan dokuz, dokuz yüz doksan sekiz!" },
-            { "raw_t": 40.0, "sfx": "slam", "text": "Koşup anneme gösterdim. Yüzü bembeyaz oldu, kolumu hemen örttü ve kimseye gösterme dedi!" },
-            { "raw_t": 50.0, "sfx": "bell", "text": "Ne anlama geldiğini sordum. Sadece henüz değil deyip odadan çıktı!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu kasabada herkes her otuz saniyede bir kendi etrafında dönmek zorunda. Ve bu sabah sayacım geriye saymaya başladı!"
+            },
+            {
+              "raw_t": 8.0,
+              "sfx": "",
+              "text": "Kasabamız hiç durmadan dönen bir şeyin üstünde. Bip sesinde dönmezsen yer altından kayar ve uçarsın."
+            },
+            {
+              "raw_t": 17.0,
+              "sfx": "whoosh",
+              "text": "İnsanlar kahvaltıda dönüyor, özel yataklarda uyuyor. Herkesin bileğinde kaç kez döndüğünü sayan gümüş bir bileklik var."
+            },
+            {
+              "raw_t": 27.0,
+              "sfx": "",
+              "text": "En yakın arkadaşımınki dört milyon. Ama bu sabah benimki bin gösterdi ve her dönüşte düştü: dokuz yüz doksan dokuz, dokuz yüz doksan sekiz!"
+            },
+            {
+              "raw_t": 40.0,
+              "sfx": "slam",
+              "text": "Koşup anneme gösterdim. Yüzü bembeyaz oldu, kolumu hemen örttü: Sakın kimseye gösterme!",
+              "lines": [
+                {
+                  "role": "female_narrator",
+                  "mood": "nar_a",
+                  "text": "Koşup anneme gösterdim. Yüzü bembeyaz oldu, kolumu hemen örttü:"
+                },
+                {
+                  "role": "woman",
+                  "mood": "whisper",
+                  "text": "Sakın kimseye gösterme!"
+                }
+              ]
+            },
+            {
+              "raw_t": 50.0,
+              "sfx": "bell",
+              "text": "Ne anlama geldiğini sordum. Henüz değil... deyip odadan çıktı!",
+              "lines": [
+                {
+                  "role": "female_narrator",
+                  "mood": "question",
+                  "text": "Ne anlama geldiğini sordum."
+                },
+                {
+                  "role": "woman",
+                  "mood": "suspense",
+                  "text": "Henüz değil..."
+                },
+                {
+                  "role": "female_narrator",
+                  "mood": "suspense",
+                  "text": "deyip odadan çıktı!"
+                }
+              ]
+            }
           ]
         },
         {
@@ -189,15 +614,59 @@
           "badge_text": "PART 2 | KASABANIN ALTINDAKİ DEV GERÇEK!",
           "yt_title": "Duvarın Üstünden Kasabanın Sırrını Gördüm! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Sayaç düştükçe bütün kasaba yavaşlamaya başladı! Gece annemi yasak metal duvara tırmanırken takip ettim ve şok oldum!\nPart 1 profilde! Final saat 22:00'de yayında!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "gizem"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "gizem"
+          ],
           "tiktok_caption": "Kasaba aslında bir plakın üstünde duruyormuş! 😱🎶 (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 60.0, "sfx": "bell", "text": "Okulda korkunç bir şey fark ettim: sayacım her düştüğünde bip sesi daha geç çalıyordu. Otuz saniye, otuz beş, kırk!" },
-            { "raw_t": 70.0, "sfx": "boom", "text": "Haberlerde bilim insanları kasabanın yavaşladığını ve nedenini kimsenin bilmediğini duyurdu. Bileğimde altı yüz kalmıştı!" },
-            { "raw_t": 81.0, "sfx": "whoosh", "text": "O gece annem gizlice evden çıktı. Kasabanın ucundaki yasak metal duvara merdiven dayayıp tırmandı!" },
-            { "raw_t": 90.0, "sfx": "slam", "text": "Peşinden çıktığımda nefesim kesildi. Kasabamız toprağın değil, gökyüzünden geniş siyah bir diskin üstündeydi!" },
-            { "raw_t": 100.0, "sfx": "", "text": "Bu dev bir plaktı! Yanında gökdelen kadar uzun gümüş bir iğne vardı ve yavaşça ortaya, kasabamıza doğru kayıyordu!" },
-            { "raw_t": 109.0, "sfx": "boom", "text": "Annem ağlayarak gerçeği söyledi: Şarkı biterse her şey sonsuza kadar donacak! Bunu sadece bir kişi yeniden başlatabilir!" }
+            {
+              "raw_t": 60.0,
+              "sfx": "bell",
+              "text": "Okulda korkunç bir şey fark ettim: sayacım her düştüğünde bip sesi daha geç çalıyordu. Otuz saniye, otuz beş, kırk!"
+            },
+            {
+              "raw_t": 70.0,
+              "sfx": "boom",
+              "text": "Haberlerde bilim insanları kasabanın yavaşladığını ve nedenini kimsenin bilmediğini duyurdu. Bileğimde altı yüz kalmıştı!"
+            },
+            {
+              "raw_t": 81.0,
+              "sfx": "whoosh",
+              "text": "O gece annem gizlice evden çıktı. Kasabanın ucundaki yasak metal duvara merdiven dayayıp tırmandı!"
+            },
+            {
+              "raw_t": 90.0,
+              "sfx": "slam",
+              "text": "Peşinden çıktığımda nefesim kesildi. Kasabamız toprağın değil, gökyüzünden geniş siyah bir diskin üstündeydi!"
+            },
+            {
+              "raw_t": 100.0,
+              "sfx": "",
+              "text": "Bu dev bir plaktı! Yanında gökdelen kadar uzun gümüş bir iğne vardı ve yavaşça ortaya, kasabamıza doğru kayıyordu!"
+            },
+            {
+              "raw_t": 109.0,
+              "sfx": "boom",
+              "text": "Annem ağlayarak gerçeği söyledi: Şarkı biterse her şey sonsuza kadar donacak! Bunu sadece bir kişi yeniden başlatabilir!",
+              "lines": [
+                {
+                  "role": "female_narrator",
+                  "mood": "nar_a",
+                  "text": "Annem ağlayarak gerçeği söyledi:"
+                },
+                {
+                  "role": "woman",
+                  "mood": "emotional",
+                  "text": "Şarkı biterse her şey sonsuza kadar donacak! Bunu sadece bir kişi yeniden başlatabilir!"
+                }
+              ]
+            }
           ]
         },
         {
@@ -208,18 +677,51 @@
           "badge_text": "PART 3 - FİNAL | B YÜZÜNE GEÇTİK!",
           "yt_title": "Herkes Dondu, Plağı Tek Başıma Çevirdim! (Part 3 - FİNAL) #roblox #hikaye #shorts",
           "yt_description": "Sayaç sıfıra indi ve bütün kasaba dondu! Sadece ben hareket edebiliyordum... Eve döndüğümde bilekliğimde yeni bir yazı vardı: B YÜZÜ!\nFinali beğendin mi? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "gizem"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "gizem"
+          ],
           "tiktok_caption": "Herkes dondu, dev iğneyi tek başıma kaldırdım! Sonra bileğimde 'B YÜZÜ' yazdı! 🤯💿 (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 118.0, "sfx": "bell", "text": "Annem kolunu sıyırdı. Eski bilekliğinde sıfır yazıyordu. Benim yaşımdayken kasabayı o kurtarmıştı!" },
-            { "raw_t": 127.0, "sfx": "boom", "text": "Birden sayacım sıfıra indi: üç, iki, bir, sıfır! Bütün kasaba dönüşün ortasında taş gibi dondu!" },
-            { "raw_t": 137.0, "sfx": "whoosh", "text": "Hareket edebilen tek kişi bendim. Plağın dev oluklarından atlayıp gümüş iğneye koştum!" },
-            { "raw_t": 146.0, "sfx": "slam", "text": "Dibindeki parlayan kolu tüm gücümle çektim. İğne yükselip plağın en başına geri kaydı!" },
-            { "raw_t": 155.0, "sfx": "", "text": "Gökyüzünde büyük bir çıtırtı koptu ve müzik tekrar başladı! Kasabadaki herkes uyanıp dönmeye devam etti." },
-            { "raw_t": 164.0, "sfx": "boom", "text": "Eve döndüğümde bilekliğim tekrar açıldı ama artık sayı yoktu: B Yüzü yazıyordu! Ve gökyüzünden kimsenin duymadığı yeni bir şarkı çalıyordu!" }
+            {
+              "raw_t": 118.0,
+              "sfx": "bell",
+              "text": "Annem kolunu sıyırdı. Eski bilekliğinde sıfır yazıyordu. Benim yaşımdayken kasabayı o kurtarmıştı!"
+            },
+            {
+              "raw_t": 127.0,
+              "sfx": "boom",
+              "text": "Birden sayacım sıfıra indi: üç, iki, bir, sıfır! Bütün kasaba dönüşün ortasında taş gibi dondu!"
+            },
+            {
+              "raw_t": 137.0,
+              "sfx": "whoosh",
+              "text": "Hareket edebilen tek kişi bendim. Plağın dev oluklarından atlayıp gümüş iğneye koştum!"
+            },
+            {
+              "raw_t": 146.0,
+              "sfx": "slam",
+              "text": "Dibindeki parlayan kolu tüm gücümle çektim. İğne yükselip plağın en başına geri kaydı!"
+            },
+            {
+              "raw_t": 155.0,
+              "sfx": "",
+              "text": "Gökyüzünde büyük bir çıtırtı koptu ve müzik tekrar başladı! Kasabadaki herkes uyanıp dönmeye devam etti."
+            },
+            {
+              "raw_t": 164.0,
+              "sfx": "boom",
+              "text": "Eve döndüğümde bilekliğim tekrar açıldı ama artık sayı yoktu: B Yüzü yazıyordu! Ve gökyüzünden kimsenin duymadığı yeni bir şarkı çalıyordu!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "female_narrator"
     },
     {
       "story_id": "summer-winter-04",
@@ -237,15 +739,47 @@
           "badge_text": "PART 1 | SARI ÇİZGİYİ GEÇMEK YASAK!",
           "yt_title": "Bu Kasabada Erkeklerde Hep Yaz, Kızlarda Hep Kış! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Ana caddeden geçen sarı çizginin bir tarafı hep sıcak yaz, diğer tarafı hep dondurucu kış! 100 yıldır kimse çizgiyi geçemedi...\nPart 2 saat 20:00'de yayında, takip etmeyi unutma!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "hikaye"
+          ],
           "tiktok_caption": "Erkeklerin tarafı hep yaz, kızların tarafı hep kış! Fırındaki ekmeğin yarısı donuk çıkıyor 😂❄️☀️ (Part 1) Part 2 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu kasabada erkeklerde hep yaz, kızlarda hep kış yaşanıyor! Ana caddenin ortasında sarı bir çizgi var." },
-            { "raw_t": 8.0, "sfx": "", "text": "Erkeklerin tarafı her gün kavurucu güneşli, kızların tarafı ise buz gibi kar! Yüz yıldır kimse çizgiyi geçemiyor." },
-            { "raw_t": 17.0, "sfx": "whoosh", "text": "Fırın tam çizginin üstünde olduğu için ekmeğin yarısı kızarmış, diğer yarısı donmuş çıkıyor!" },
-            { "raw_t": 26.0, "sfx": "", "text": "Dedem yılbaşında bile şort giyiyor. Bay Grub'ın yüzünün yarısı güneş yanığı, diğer yarısı donuk." },
-            { "raw_t": 35.0, "sfx": "bell", "text": "On iki yaşındayım ve hiç kara dokunmadım. Ama yedi yaşındayken plaj topum çizginin öbür tarafına kaçtı." },
-            { "raw_t": 45.0, "sfx": "slam", "text": "Ertesi sabah buz tutmuş ve üstünde gülen yüz çizili olarak geri yuvarlandı! Karşıda mor montlu Maya bana el sallıyordu!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu kasabada erkeklerde hep yaz, kızlarda hep kış yaşanıyor! Ana caddenin ortasında sarı bir çizgi var."
+            },
+            {
+              "raw_t": 8.0,
+              "sfx": "",
+              "text": "Erkeklerin tarafı her gün kavurucu güneşli, kızların tarafı ise buz gibi kar! Yüz yıldır kimse çizgiyi geçemiyor."
+            },
+            {
+              "raw_t": 17.0,
+              "sfx": "whoosh",
+              "text": "Fırın tam çizginin üstünde olduğu için ekmeğin yarısı kızarmış, diğer yarısı donmuş çıkıyor!"
+            },
+            {
+              "raw_t": 26.0,
+              "sfx": "",
+              "text": "Dedem yılbaşında bile şort giyiyor. Bay Grub'ın yüzünün yarısı güneş yanığı, diğer yarısı donuk."
+            },
+            {
+              "raw_t": 35.0,
+              "sfx": "bell",
+              "text": "On iki yaşındayım ve hiç kara dokunmadım. Ama yedi yaşındayken plaj topum çizginin öbür tarafına kaçtı."
+            },
+            {
+              "raw_t": 45.0,
+              "sfx": "slam",
+              "text": "Ertesi sabah buz tutmuş ve üstünde gülen yüz çizili olarak geri yuvarlandı! Karşıda mor montlu Maya bana el sallıyordu!"
+            }
           ]
         },
         {
@@ -256,15 +790,71 @@
           "badge_text": "PART 2 | 15 METRELİK DUVAR ÖRÜLÜYOR!",
           "yt_title": "Sarı Çizginin Yerine Dev Bir Duvar Örülüyor! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Maya her gün çizgiye kadar gelip güneş gözlüğü takıyor, sonra bana bakmadan dönüyor! Ve cuma günü araya dev bir duvar örülecek!\nPart 1 profilde! Final saat 22:00'de!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "hikaye"
+          ],
           "tiktok_caption": "Cuma günü dev bir duvar örülecek ve Maya'yı bir daha hiç göremeyeceğim! 😢🧱 (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet",
           "segments": [
-            { "raw_t": 58.0, "sfx": "", "text": "Maya her gün okuldan sonra çizgiye geliyor ama ben yaklaşınca arkasını dönüp gidiyor. Üstelik karda güneş gözlüğü takıyor!" },
-            { "raw_t": 67.0, "sfx": "boom", "text": "Pazartesi belediye başkanı korkunç bir haber verdi: Cuma günü sarı çizginin yerine on beş metrelik duvar örülecek!" },
-            { "raw_t": 77.0, "sfx": "", "text": "Maya'yı bir daha hiç göremeyeceğim! Ona hislerimi söylemek için sadece dört günüm vardı." },
-            { "raw_t": 85.0, "sfx": "whoosh", "text": "Pazartesi mektup attım, kar küreme aracı gömdü. Salı bağırdım ama böcekler ve rüzgâr yüzünden kimse duymadı." },
-            { "raw_t": 95.0, "sfx": "", "text": "Çarşamba dev pankart açtım: Maya senden hoşlanıyorum! Tanner yanımda daha büyük pankart açtı: Ben daha uzunum!" },
-            { "raw_t": 105.0, "sfx": "slam", "text": "Perşembe çizgiyi geçmeyi denedim ama bekçi beni kapüşonumdan yakalayıp eve götürdü. Artık her şey bitmişti." }
+            {
+              "raw_t": 58.0,
+              "sfx": "",
+              "text": "Maya her gün okuldan sonra çizgiye geliyor ama ben yaklaşınca arkasını dönüp gidiyor. Üstelik karda güneş gözlüğü takıyor!"
+            },
+            {
+              "raw_t": 67.0,
+              "sfx": "boom",
+              "text": "Pazartesi belediye başkanı korkunç bir haber verdi: Cuma günü sarı çizginin yerine on beş metrelik duvar örülecek!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Pazartesi belediye başkanı korkunç bir haber verdi:"
+                },
+                {
+                  "role": "villain",
+                  "mood": "shock",
+                  "text": "Cuma günü sarı çizginin yerine on beş metrelik duvar örülecek!"
+                }
+              ]
+            },
+            {
+              "raw_t": 77.0,
+              "sfx": "",
+              "text": "Maya'yı bir daha hiç göremeyeceğim! Ona hislerimi söylemek için sadece dört günüm vardı."
+            },
+            {
+              "raw_t": 85.0,
+              "sfx": "whoosh",
+              "text": "Pazartesi mektup attım, kar küreme aracı gömdü. Salı bağırdım ama böcekler ve rüzgâr yüzünden kimse duymadı."
+            },
+            {
+              "raw_t": 95.0,
+              "sfx": "",
+              "text": "Çarşamba dev pankart açtım: Maya senden hoşlanıyorum! Tanner yanımda daha büyük pankart açtı: Ben daha uzunum!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Çarşamba dev pankart açtım: Maya senden hoşlanıyorum! Tanner yanımda daha büyük pankart açtı:"
+                },
+                {
+                  "role": "boy_side",
+                  "mood": "happy",
+                  "text": "Ben daha uzunum!"
+                }
+              ]
+            },
+            {
+              "raw_t": 105.0,
+              "sfx": "slam",
+              "text": "Perşembe çizgiyi geçmeyi denedim ama bekçi beni kapüşonumdan yakalayıp eve götürdü. Artık her şey bitmişti."
+            }
           ]
         },
         {
@@ -275,18 +865,51 @@
           "badge_text": "PART 3 - FİNAL | İLK KEZ BAHAR GELDİ!",
           "yt_title": "Çizgiye Aynı Anda Bastık ve İlkbahar Doğdu! (Part 3 - FİNAL) #roblox #hikaye #shorts",
           "yt_description": "Vinç duvarı indirirken Maya ve ben sarı çizgiye aynı anda koştuk... ve kasabada 100 yıl sonra ilk kez bir mucize oldu!\nBu finali beğendin mi? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "hikaye"
+          ],
           "tiktok_caption": "İkimiz çizgiye aynı anda bastık ve kasabaya ilk kez bahar geldi! 🌸🥹 (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 116.0, "sfx": "bell", "text": "Cuma günü bütün kasaba duvarı izlemeye geldi. Dev vinç ilk beton bloğu havaya kaldırdı!" },
-            { "raw_t": 124.0, "sfx": "whoosh", "text": "Tam o an karşıda mor montu gördüm: Maya çizgiye doğru koşuyordu! Ben de var gücümle koştum!" },
-            { "raw_t": 133.0, "sfx": "slam", "text": "Başkan megafonla bağırsa da ikimiz de durmadık ve sarı çizgiye aynı anda bastık!" },
-            { "raw_t": 141.0, "sfx": "boom", "text": "O saniye yüz yıldır olmayan bir şey oldu! Kar eridi, çimler serinledi, çiçekler açıp kuşlar ötmeye başladı! İlkbahar doğmuştu!" },
-            { "raw_t": 153.0, "sfx": "", "text": "Yakından bakınca Maya'nın burnunun güneşten yandığını gördüm! Meğer beş yıldır çizgiye eğilip beni izliyormuş!" },
-            { "raw_t": 162.0, "sfx": "", "text": "Gözlüğü de kızardığını saklamak için takıyormuş! Duvar hiç örülmedi. Şimdi kasabada hep bahar olan bir bank var!" }
+            {
+              "raw_t": 116.0,
+              "sfx": "bell",
+              "text": "Cuma günü bütün kasaba duvarı izlemeye geldi. Dev vinç ilk beton bloğu havaya kaldırdı!"
+            },
+            {
+              "raw_t": 124.0,
+              "sfx": "whoosh",
+              "text": "Tam o an karşıda mor montu gördüm: Maya çizgiye doğru koşuyordu! Ben de var gücümle koştum!"
+            },
+            {
+              "raw_t": 133.0,
+              "sfx": "slam",
+              "text": "Başkan megafonla bağırsa da ikimiz de durmadık ve sarı çizgiye aynı anda bastık!"
+            },
+            {
+              "raw_t": 141.0,
+              "sfx": "boom",
+              "text": "O saniye yüz yıldır olmayan bir şey oldu! Kar eridi, çimler serinledi, çiçekler açıp kuşlar ötmeye başladı! İlkbahar doğmuştu!"
+            },
+            {
+              "raw_t": 153.0,
+              "sfx": "",
+              "text": "Yakından bakınca Maya'nın burnunun güneşten yandığını gördüm! Meğer beş yıldır çizgiye eğilip beni izliyormuş!"
+            },
+            {
+              "raw_t": 162.0,
+              "sfx": "",
+              "text": "Gözlüğü de kızardığını saklamak için takıyormuş! Duvar hiç örülmedi. Şimdi kasabada hep bahar olan bir bank var!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "gravity-crush-05",
@@ -304,15 +927,47 @@
           "badge_text": "PART 1 | KİM BENİ SOLA ÇEKİYOR?!",
           "yt_title": "Bu Dünyada Seni Seven Kişiye Doğru Düşersin! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Yerçekimi seni, senden hoşlanan kişiye doğru çekiyor! Üç yıldır sola eğiliyorum ve kimin benden hoşlandığını bulmak için dedektif oldum!\nPart 2 saat 20:00'de yayında, abone ol!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "komik hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "komik hikaye"
+          ],
           "tiktok_caption": "Yerçekimi seni senden hoşlanan kişiye çekiyor! Chad stres çarkı gibi dönüyor 😂🧲 (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu dünyada senden hoşlanan kişiye doğru gerçekten düşüyorsun! Ve üç yıldır bir şey beni sola doğru çekiyor." },
-            { "raw_t": 8.0, "sfx": "", "text": "Küçük hoşlanmada biraz eğilirsin, büyük aşkta havada uçarsın! Düğünlerde gelinle damat birbirine yapışıyor." },
-            { "raw_t": 18.0, "sfx": "", "text": "Bu yüzden sıralarda emniyet kemeri var, sevgililer gününde herkes kask takıyor!" },
-            { "raw_t": 26.0, "sfx": "whoosh", "text": "Bir de Chad var: altmış kız ondan hoşlandığı için stres çarkı gibi dönüyor, dördüncü sınıftan beri düz yürüyemedi!" },
-            { "raw_t": 36.0, "sfx": "", "text": "Benimse sadece sol ayakkabım aşınmış. Yani biri benden gizlice hoşlanıyor ama kim?" },
-            { "raw_t": 45.0, "sfx": "slam", "text": "Büyüteç alıp dedektif oldum. Pazartesi sıraya bilye koydum ve doğrudan yemekhane ablasına yuvarlandı! O an göz kırptı!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu dünyada senden hoşlanan kişiye doğru gerçekten düşüyorsun! Ve üç yıldır bir şey beni sola doğru çekiyor."
+            },
+            {
+              "raw_t": 8.0,
+              "sfx": "",
+              "text": "Küçük hoşlanmada biraz eğilirsin, büyük aşkta havada uçarsın! Düğünlerde gelinle damat birbirine yapışıyor."
+            },
+            {
+              "raw_t": 18.0,
+              "sfx": "",
+              "text": "Bu yüzden sıralarda emniyet kemeri var, sevgililer gününde herkes kask takıyor!"
+            },
+            {
+              "raw_t": 26.0,
+              "sfx": "whoosh",
+              "text": "Bir de Chad var: altmış kız ondan hoşlandığı için stres çarkı gibi dönüyor, dördüncü sınıftan beri düz yürüyemedi!"
+            },
+            {
+              "raw_t": 36.0,
+              "sfx": "",
+              "text": "Benimse sadece sol ayakkabım aşınmış. Yani biri benden gizlice hoşlanıyor ama kim?"
+            },
+            {
+              "raw_t": 45.0,
+              "sfx": "slam",
+              "text": "Büyüteç alıp dedektif oldum. Pazartesi sıraya bilye koydum ve doğrudan yemekhane ablasına yuvarlandı! O an göz kırptı!"
+            }
           ]
         },
         {
@@ -323,15 +978,64 @@
           "badge_text": "PART 2 | LILY NEDEN HER ŞEYE TUTUNUYOR?!",
           "yt_title": "Lily Neden Bütün Gün Demirlere Tutunuyor?! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Yemekhane ablası çıkmadı, rahatladım! Ama sınıfımızın en soğuk kızı Lily bütün gün tırabzanlara sıkı sıkı tutunuyor... Neden?\nPart 1 profilde! Final saat 22:00'de!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "hikaye"
+          ],
           "tiktok_caption": "Lily bir saniye bıraktı ve kumda bir metre kaydım! 😱🧲 (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet",
           "segments": [
-            { "raw_t": 58.0, "sfx": "", "text": "Duvardan seke seke kaçtım! Neyse ki sıra eğikmiş, yemekhane ablası değilmiş. Hayatımın en mutlu günüydü!" },
-            { "raw_t": 65.0, "sfx": "whoosh", "text": "Salı teneffüste eğilimi takip ettim. Beni anaokulundan beri sevdiğim Lily'e götürdü!" },
-            { "raw_t": 72.0, "sfx": "", "text": "Lily demirlere canı pahasına tutunuyordu. Bir saniye bıraktı ve kumda tam bir metre ona kaydım!" },
-            { "raw_t": 81.0, "sfx": "slam", "text": "Hemen tekrar tutunup beni takip etme diye bağırdı! Bütün gün tırabzana, dolaba, sandalyesine yapışık geziyordu." },
-            { "raw_t": 91.0, "sfx": "", "text": "Çarşamba bilyem Chad'e yuvarlandı; ne olur Chad olmasın dedim!" },
-            { "raw_t": 100.0, "sfx": "boom", "text": "Perşembe timsah kanyonu üstündeki dev zipline gezisine gittik. Chad ortada altmış yöne dönüp sıkıştı ve herkes bana baktı!" }
+            {
+              "raw_t": 58.0,
+              "sfx": "",
+              "text": "Duvardan seke seke kaçtım! Neyse ki sıra eğikmiş, yemekhane ablası değilmiş. Hayatımın en mutlu günüydü!"
+            },
+            {
+              "raw_t": 65.0,
+              "sfx": "whoosh",
+              "text": "Salı teneffüste eğilimi takip ettim. Beni anaokulundan beri sevdiğim Lily'e götürdü!"
+            },
+            {
+              "raw_t": 72.0,
+              "sfx": "",
+              "text": "Lily demirlere canı pahasına tutunuyordu. Bir saniye bıraktı ve kumda tam bir metre ona kaydım!"
+            },
+            {
+              "raw_t": 81.0,
+              "sfx": "slam",
+              "text": "Hemen tekrar tutunup bağırdı: Beni takip etme! Bütün gün tırabzana, dolaba, sandalyesine yapışık geziyordu.",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Hemen tekrar tutunup bağırdı:"
+                },
+                {
+                  "role": "girl",
+                  "mood": "shock",
+                  "text": "Beni takip etme!"
+                },
+                {
+                  "role": "male",
+                  "mood": "nar_b",
+                  "text": "Bütün gün tırabzana, dolaba, sandalyesine yapışık geziyordu."
+                }
+              ]
+            },
+            {
+              "raw_t": 91.0,
+              "sfx": "",
+              "text": "Çarşamba bilyem Chad'e yuvarlandı; ne olur Chad olmasın dedim!"
+            },
+            {
+              "raw_t": 100.0,
+              "sfx": "boom",
+              "text": "Perşembe timsah kanyonu üstündeki dev zipline gezisine gittik. Chad ortada altmış yöne dönüp sıkıştı ve herkes bana baktı!"
+            }
           ]
         },
         {
@@ -342,18 +1046,63 @@
           "badge_text": "PART 3 - FİNAL | TİMSAH KANYONUNDA MUCİZE!",
           "yt_title": "Kanyonun Ortasında Halat Koptu ve O Kız Bıraktı! (Part 3 - FİNAL) #roblox #hikaye #shorts",
           "yt_description": "Zipline klipsim kırıldı, 90 metreden timsahların üstüne düşerken bir anda yana doğru uçtum... Çünkü Lily demirleri bırakmıştı!\nBeğendiysen abone ol ve yorum bırak!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "hikaye"
+          ],
           "tiktok_caption": "Timsahlara düşerken Lily demirleri bıraktı ve ona uçtum! 🥹❤️ (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 116.0, "sfx": "whoosh", "text": "En hafif ben olduğum için halata çıkıp Chad'i kurtardım. Herkes alkışladı!" },
-            { "raw_t": 124.0, "sfx": "slam", "text": "Tam o an çıt diye bir ses geldi: klipsim koptu! Doksan metreden timsahların ağzına düşüyordum!" },
-            { "raw_t": 132.0, "sfx": "boom", "text": "Ama yarı yolda aşağı düşmeyi bıraktım ve hızla yana, uçurumun kenarına doğru uçtum!" },
-            { "raw_t": 140.0, "sfx": "", "text": "Orada Lily duruyordu. Demiri, çantasını, her şeyi bırakmıştı! Çimlere yuvarlandık, ikimiz de kıpkırmızı olduk." },
-            { "raw_t": 150.0, "sfx": "", "text": "Meğer benden nefret ettiği için değil, herkesin önünde içine uçmayayım diye tutunuyormuş! Anaokulundan beri kollarım çok yoruldu dedi." },
-            { "raw_t": 159.0, "sfx": "bell", "text": "Artık hiç bırakmıyor. İki gündür birbirimizden bir adım bile ayrılamıyoruz ve sol ayakkabım sonunda kurtuldu!" }
+            {
+              "raw_t": 116.0,
+              "sfx": "whoosh",
+              "text": "En hafif ben olduğum için halata çıkıp Chad'i kurtardım. Herkes alkışladı!"
+            },
+            {
+              "raw_t": 124.0,
+              "sfx": "slam",
+              "text": "Tam o an çıt diye bir ses geldi: klipsim koptu! Doksan metreden timsahların ağzına düşüyordum!"
+            },
+            {
+              "raw_t": 132.0,
+              "sfx": "boom",
+              "text": "Ama yarı yolda aşağı düşmeyi bıraktım ve hızla yana, uçurumun kenarına doğru uçtum!"
+            },
+            {
+              "raw_t": 140.0,
+              "sfx": "",
+              "text": "Orada Lily duruyordu. Demiri, çantasını, her şeyi bırakmıştı! Çimlere yuvarlandık, ikimiz de kıpkırmızı olduk."
+            },
+            {
+              "raw_t": 150.0,
+              "sfx": "",
+              "text": "Meğer benden nefret ettiği için değil, herkesin önünde içine uçmayayım diye tutunuyormuş! Anaokulundan beri kollarım çok yoruldu...",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Meğer benden nefret ettiği için değil, herkesin önünde içine uçmayayım diye tutunuyormuş!"
+                },
+                {
+                  "role": "girl",
+                  "mood": "tender",
+                  "text": "Anaokulundan beri kollarım çok yoruldu..."
+                }
+              ]
+            },
+            {
+              "raw_t": 159.0,
+              "sfx": "bell",
+              "text": "Artık hiç bırakmıyor. İki gündür birbirimizden bir adım bile ayrılamıyoruz ve sol ayakkabım sonunda kurtuldu!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "secret-map-06",
@@ -371,15 +1120,47 @@
           "badge_text": "PART 1 | HARİTAM TAMAMEN BOŞ ÇIKTI!",
           "yt_title": "18 Yaşında Gizli Haritam Tamamen Boş Çıktı! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "18. yaş gününde herkes ailesinin en büyük sırrını gösteren bir harita alır. Benimki tamamen boştu... ta ki arkasını çevirene kadar!\nPart 2 saat 20:00'de yayında, abone ol!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "korku hikayesi"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "korku hikayesi"
+          ],
           "tiktok_caption": "Haritam boş çıktı ama arkasındaki ok bodrumu gösteriyordu! 😱🗺️ (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 178.0, "sfx": "boom", "text": "Bu dünyada on sekiz yaşında ailenin en büyük sırrını gösteren bir harita alırsın. Benimki tamamen boştu!" },
-            { "raw_t": 186.0, "sfx": "", "text": "Kimi babasının şeker zulasına, kimi büyükannenin hazinesine ulaşıyor. Benim kâğıtta tek bir çizgi bile yoktu." },
-            { "raw_t": 195.0, "sfx": "", "text": "Işığa tuttum, su döktüm, hiçbir şey çıkmadı. Ama ters çevirince küçücük bir ev çizimi ve bodrumu gösteren bir ok gördüm!" },
-            { "raw_t": 207.0, "sfx": "whoosh", "text": "Aşağı indim. Eski rafın arkasında metal bir kol vardı! Çekince gizli bir kapı açıldı!" },
-            { "raw_t": 216.0, "sfx": "slam", "text": "El feneriyle yer altındaki merdivenlerden inip ikinci kapıyı açtım... ama kendimi tekrar dışarıda buldum!" },
-            { "raw_t": 225.0, "sfx": "boom", "text": "Burası birebir bizim kasabamızdı: aynı evler, aynı okul... ama tek bir insan bile yoktu!" }
+            {
+              "raw_t": 178.0,
+              "sfx": "boom",
+              "text": "Bu dünyada on sekiz yaşında ailenin en büyük sırrını gösteren bir harita alırsın. Benimki tamamen boştu!"
+            },
+            {
+              "raw_t": 186.0,
+              "sfx": "",
+              "text": "Kimi babasının şeker zulasına, kimi büyükannenin hazinesine ulaşıyor. Benim kâğıtta tek bir çizgi bile yoktu."
+            },
+            {
+              "raw_t": 195.0,
+              "sfx": "",
+              "text": "Işığa tuttum, su döktüm, hiçbir şey çıkmadı. Ama ters çevirince küçücük bir ev çizimi ve bodrumu gösteren bir ok gördüm!"
+            },
+            {
+              "raw_t": 207.0,
+              "sfx": "whoosh",
+              "text": "Aşağı indim. Eski rafın arkasında metal bir kol vardı! Çekince gizli bir kapı açıldı!"
+            },
+            {
+              "raw_t": 216.0,
+              "sfx": "slam",
+              "text": "El feneriyle yer altındaki merdivenlerden inip ikinci kapıyı açtım... ama kendimi tekrar dışarıda buldum!"
+            },
+            {
+              "raw_t": 225.0,
+              "sfx": "boom",
+              "text": "Burası birebir bizim kasabamızdı: aynı evler, aynı okul... ama tek bir insan bile yoktu!"
+            }
           ]
         },
         {
@@ -390,15 +1171,59 @@
           "badge_text": "PART 2 | BİZİM KASABAMIZ SAHTEYMİŞ!",
           "yt_title": "Gizli Kapının Ardında Gerçek Annemi Buldum! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Bomboş kasabadaki evimin takviminde her gün çarpılanmış ve bugün için tek bir not var: Bugün 18 yaşına giriyor! Sonra annem indi...\nPart 1 profilde! Final saat 22:00'de!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "korku hikayesi"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "korku hikayesi"
+          ],
           "tiktok_caption": "Yıllardır yaşadığımız kasaba meğer bir kopyaymış! 😱🚪 (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet #türkçedublaj",
           "segments": [
-            { "raw_t": 235.0, "sfx": "", "text": "Evimin kapısı açıktı. Her şey toz içindeydi ve bütün saatler durmuştu." },
-            { "raw_t": 243.0, "sfx": "bell", "text": "Mutfaktaki takvimde annemin yazısıyla yıllardır her gün çizilmişti. Bugünün kutusunda şöyle yazıyordu: Bugün on sekiz oluyor!" },
-            { "raw_t": 252.0, "sfx": "slam", "text": "Üst kattan ayak sesi geldi! Tezgâhın arkasına saklandım. Aşağı inen kişi annemdi ama çok daha yaşlı ve yorgun görünüyordu." },
-            { "raw_t": 261.0, "sfx": "", "text": "Tarihi çizip bir gün daha diye fısıldadı. Ortaya çıkınca donup kaldı ve sarsılarak gerçeği anlattı:" },
-            { "raw_t": 270.0, "sfx": "boom", "text": "Burası gerçek kasabamız! Yıllar önce hepimizi kusursuz bir kopyaya taşıyıp unutturdular. Bir tek annem kurtulmuştu!" },
-            { "raw_t": 281.0, "sfx": "whoosh", "text": "Eski bir fotoğraf gösterdi: evimizin arkasında dev, siyah bir bina vardı! Kopyaları oradan kontrol ediyorlar!" }
+            {
+              "raw_t": 235.0,
+              "sfx": "",
+              "text": "Evimin kapısı açıktı. Her şey toz içindeydi ve bütün saatler durmuştu."
+            },
+            {
+              "raw_t": 243.0,
+              "sfx": "bell",
+              "text": "Mutfaktaki takvimde annemin yazısıyla yıllardır her gün çizilmişti. Bugünün kutusunda şöyle yazıyordu: Bugün on sekiz oluyor!"
+            },
+            {
+              "raw_t": 252.0,
+              "sfx": "slam",
+              "text": "Üst kattan ayak sesi geldi! Tezgâhın arkasına saklandım. Aşağı inen kişi annemdi ama çok daha yaşlı ve yorgun görünüyordu."
+            },
+            {
+              "raw_t": 261.0,
+              "sfx": "",
+              "text": "Bir gün daha... diye fısıldadı. Ortaya çıkınca donup kaldı ve sarsılarak gerçeği anlattı:",
+              "lines": [
+                {
+                  "role": "woman",
+                  "mood": "whisper",
+                  "text": "Bir gün daha..."
+                },
+                {
+                  "role": "male",
+                  "mood": "suspense",
+                  "text": "diye fısıldadı. Ortaya çıkınca donup kaldı ve sarsılarak gerçeği anlattı:"
+                }
+              ]
+            },
+            {
+              "raw_t": 270.0,
+              "sfx": "boom",
+              "text": "Burası gerçek kasabamız! Yıllar önce hepimizi kusursuz bir kopyaya taşıyıp unutturdular. Bir tek annem kurtulmuştu!"
+            },
+            {
+              "raw_t": 281.0,
+              "sfx": "whoosh",
+              "text": "Eski bir fotoğraf gösterdi: evimizin arkasında dev, siyah bir bina vardı! Kopyaları oradan kontrol ediyorlar!"
+            }
           ]
         },
         {
@@ -409,18 +1234,80 @@
           "badge_text": "PART 3 - FİNAL | EVE DÖNÜYORUZ!",
           "yt_title": "Bütün Kopyalar Bize Döndü ve Siyah Binaya Koştuk! (Part 3 - FİNAL) #roblox #hikaye #shorts",
           "yt_description": "Alarm çaldı ve yüzlerce donuk komşu aynı anda başını bize çevirdi! Ama haritam parlamaya başladı ve gerçeği açtı!\nBu hikâyeyi beğendin mi? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "korku hikayesi"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "korku hikayesi"
+          ],
           "tiktok_caption": "Yüzlerce komşu aynı anda bize döndü! Haritam siyah binanın kapısını açtı! 😱🔥 (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 292.0, "sfx": "boom", "text": "Sadece on sekizine yeni giren biri o siyah binaya girip makineyi kapatabilir ve herkesi uyandırabilirmiş!" },
-            { "raw_t": 302.0, "sfx": "bell", "text": "Birden sokakta ışıklar yanıp söndü, korkunç bir alarm çaldı! Burada olduğunu biliyorlar diye bağırdı annem!" },
-            { "raw_t": 311.0, "sfx": "slam", "text": "Dışarı koştuğumuzda yüzlerce komşumuz caddede kıpırdamadan duruyordu. Ve hepsi aynı anda başını bize çevirdi!" },
-            { "raw_t": 321.0, "sfx": "whoosh", "text": "Siyah binaya doğru var gücümüzle koştuk! Girişteki küçük yuvanın önünde haritam parlamaya başladı." },
-            { "raw_t": 330.0, "sfx": "boom", "text": "Haritayı sokunca kapılar açıldı! Ekranda yazdı: Orijinal aile bulundu. Hafıza geri yükleme hazır!" },
-            { "raw_t": 339.0, "sfx": "", "text": "Annem ağlayarak gülümsedi: Sonunda eve dönüyoruz! Sen olsan gerçek dünyayı mı kopyayı mı seçerdin? Yorumlara yaz!" }
+            {
+              "raw_t": 292.0,
+              "sfx": "boom",
+              "text": "Sadece on sekizine yeni giren biri o siyah binaya girip makineyi kapatabilir ve herkesi uyandırabilirmiş!"
+            },
+            {
+              "raw_t": 302.0,
+              "sfx": "bell",
+              "text": "Birden sokakta ışıklar yanıp söndü, korkunç bir alarm çaldı! Annem bağırdı: Burada olduğunu biliyorlar!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "shock",
+                  "text": "Birden sokakta ışıklar yanıp söndü, korkunç bir alarm çaldı! Annem bağırdı:"
+                },
+                {
+                  "role": "woman",
+                  "mood": "shout",
+                  "text": "Burada olduğunu biliyorlar!"
+                }
+              ]
+            },
+            {
+              "raw_t": 311.0,
+              "sfx": "slam",
+              "text": "Dışarı koştuğumuzda yüzlerce komşumuz caddede kıpırdamadan duruyordu. Ve hepsi aynı anda başını bize çevirdi!"
+            },
+            {
+              "raw_t": 321.0,
+              "sfx": "whoosh",
+              "text": "Siyah binaya doğru var gücümüzle koştuk! Girişteki küçük yuvanın önünde haritam parlamaya başladı."
+            },
+            {
+              "raw_t": 330.0,
+              "sfx": "boom",
+              "text": "Haritayı sokunca kapılar açıldı! Ekranda yazdı: Orijinal aile bulundu. Hafıza geri yükleme hazır!"
+            },
+            {
+              "raw_t": 339.0,
+              "sfx": "",
+              "text": "Annem ağlayarak gülümsedi: Sonunda eve dönüyoruz! Sen olsan gerçek dünyayı mı kopyayı mı seçerdin? Yorumlara yaz!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "emotional",
+                  "text": "Annem ağlayarak gülümsedi:"
+                },
+                {
+                  "role": "woman",
+                  "mood": "emotional",
+                  "text": "Sonunda eve dönüyoruz!"
+                },
+                {
+                  "role": "male",
+                  "mood": "question",
+                  "text": "Sen olsan gerçek dünyayı mı kopyayı mı seçerdin? Yorumlara yaz!"
+                }
+              ]
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "fear-power-07",
@@ -438,17 +1325,57 @@
           "badge_text": "PART 1 | KORKUSU OLMAYAN ÇOCUK!",
           "yt_title": "Bu Kasabada En Büyük Korkun Süper Gücün Oluyor! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Ateşten korkan ateş, karanlıktan korkan gölge kontrol ediyor! Ama makine beni taradığında tek bir şey yazdı: KORKU YOK! Sonra küçük kardeşim kayboldu...\nPart 2 saat 20:00'de yayında!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "süper güç"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "süper güç"
+          ],
           "tiktok_caption": "En büyük korkun gücün oluyor ama bende korku yok! Sonra kardeşimin gölgesi beni çağırdı... 😱🌑 (Part 1) Part 2 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet",
           "segments": [
-            { "raw_t": 173.0, "sfx": "boom", "text": "Bu kasabada herkes en çok korktuğu şeye göre süper güç kazanıyor! Ateşten korkan ateşi, yükseklikten korkan uçuşu, karanlıktan korkan gölgeleri kontrol ediyor." },
-            { "raw_t": 185.0, "sfx": "", "text": "Ne kadar korkarsan gücün o kadar büyüyor! Ama ben hiçbir şeyden korkmuyordum." },
-            { "raw_t": 193.0, "sfx": "slam", "text": "On yaşında makine beni taradığında ekranda tek bir şey yazdı: Korku Yok! Herkes güldü ve bana güçsüz çocuk dediler." },
-            { "raw_t": 203.0, "sfx": "", "text": "Bana hiç gülmeyen tek kişi yedi yaşındaki kardeşim Oliver'dı. Her şeyden korktuğu için kasabanın en güçlü gölge kontrolcüsüydü." },
-            { "raw_t": 216.0, "sfx": "whoosh", "text": "Ama bir salı eve dönmedi! Polis her yeri aradı ama iz yoktu." },
-            { "raw_t": 227.0, "sfx": "boom", "text": "Sonra odasında korkunç bir şey bulduk: Oliver yoktu ama gölgesi hâlâ duvarda duruyordu!" },
-            { "raw_t": 239.0, "sfx": "bell", "text": "Odasına girdiğimde gölge yavaşça elini kaldırıp dolabı işaret etti!" },
-            { "raw_t": 250.0, "sfx": "slam", "text": "Dolabı açtığımda duvarın içinde karanlıktan yapılmış siyah bir delik vardı!" }
+            {
+              "raw_t": 173.0,
+              "sfx": "boom",
+              "text": "Bu kasabada herkes en çok korktuğu şeye göre süper güç kazanıyor! Ateşten korkan ateşi, yükseklikten korkan uçuşu, karanlıktan korkan gölgeleri kontrol ediyor."
+            },
+            {
+              "raw_t": 185.0,
+              "sfx": "",
+              "text": "Ne kadar korkarsan gücün o kadar büyüyor! Ama ben hiçbir şeyden korkmuyordum."
+            },
+            {
+              "raw_t": 193.0,
+              "sfx": "slam",
+              "text": "On yaşında makine beni taradığında ekranda tek bir şey yazdı: Korku Yok! Herkes güldü ve bana güçsüz çocuk dediler."
+            },
+            {
+              "raw_t": 203.0,
+              "sfx": "",
+              "text": "Bana hiç gülmeyen tek kişi yedi yaşındaki kardeşim Oliver'dı. Her şeyden korktuğu için kasabanın en güçlü gölge kontrolcüsüydü."
+            },
+            {
+              "raw_t": 216.0,
+              "sfx": "whoosh",
+              "text": "Ama bir salı eve dönmedi! Polis her yeri aradı ama iz yoktu."
+            },
+            {
+              "raw_t": 227.0,
+              "sfx": "boom",
+              "text": "Sonra odasında korkunç bir şey bulduk: Oliver yoktu ama gölgesi hâlâ duvarda duruyordu!"
+            },
+            {
+              "raw_t": 239.0,
+              "sfx": "bell",
+              "text": "Odasına girdiğimde gölge yavaşça elini kaldırıp dolabı işaret etti!"
+            },
+            {
+              "raw_t": 250.0,
+              "sfx": "slam",
+              "text": "Dolabı açtığımda duvarın içinde karanlıktan yapılmış siyah bir delik vardı!"
+            }
           ]
         },
         {
@@ -459,17 +1386,74 @@
           "badge_text": "PART 2 | KORKU KOLEKSİYONCUSU!",
           "yt_title": "Siyah Deliğin Ardında Kardeşimi Çalan Canavar! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Delikten Oliver'ın yardım çığlığı geldi! İçeri çekildiğimde bütün çocukların kâbuslarından güç emen Korku Koleksiyoncusu'yla karşılaştım!\nPart 1 profilde! Final saat 22:00'de!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "süper güç"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "süper güç"
+          ],
           "tiktok_caption": "İçeride çocukların korkularını çalan yüzsüz bir canavar vardı! 😱👤 (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet",
           "segments": [
-            { "raw_t": 260.0, "sfx": "whoosh", "text": "Delikten kardeşimin sesini duydum: Yardım et! Elimi uzatınca içeri çekildim!" },
-            { "raw_t": 268.0, "sfx": "boom", "text": "Kasabamızın karanlık, yıldızsız bir kopyasındaydım. Herkes başının üstünde güç sembolüyle dev bir binaya yürüyordu." },
-            { "raw_t": 280.0, "sfx": "", "text": "İçeride yüzlerce çocuk makinelerde en büyük korkularını yaşıyor, güçleri emiliyordu!" },
-            { "raw_t": 292.0, "sfx": "slam", "text": "Oliver'a koştuğumda önümde uzun siyah paltolu, yüzsüz bir figür belirdi: Korku Koleksiyoncusu!" },
-            { "raw_t": 304.0, "sfx": "", "text": "Kasabadakiler cesurlaştıkça dünyası zayıflıyormuş; bu yüzden en korkak çocukları kaçırıyormuş!" },
-            { "raw_t": 315.0, "sfx": "whoosh", "text": "Benim gücüm olmadığını duyunca güldü ve arkamdaki kapıyı açtı. Ailem oradaydı ama birden hepsi kayboldu!" },
-            { "raw_t": 327.0, "sfx": "boom", "text": "Hayatımda ilk kez korktum: kardeşimi kaybetmekten! Ve o an elimin üstünde simsiyah bir sembol belirdi!" },
-            { "raw_t": 337.0, "sfx": "", "text": "Benim gücüm tek bir korkuya değil, sevdiğim birini kaybetme korkusuna bağlıymış!" }
+            {
+              "raw_t": 260.0,
+              "sfx": "whoosh",
+              "text": "Delikten kardeşimin sesini duydum: Yardım et! Elimi uzatınca içeri çekildim!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "hook",
+                  "text": "Delikten kardeşimin sesini duydum:"
+                },
+                {
+                  "role": "boy_side",
+                  "mood": "shout",
+                  "text": "Yardım et!"
+                },
+                {
+                  "role": "male",
+                  "mood": "shock",
+                  "text": "Elimi uzatınca içeri çekildim!"
+                }
+              ]
+            },
+            {
+              "raw_t": 268.0,
+              "sfx": "boom",
+              "text": "Kasabamızın karanlık, yıldızsız bir kopyasındaydım. Herkes başının üstünde güç sembolüyle dev bir binaya yürüyordu."
+            },
+            {
+              "raw_t": 280.0,
+              "sfx": "",
+              "text": "İçeride yüzlerce çocuk makinelerde en büyük korkularını yaşıyor, güçleri emiliyordu!"
+            },
+            {
+              "raw_t": 292.0,
+              "sfx": "slam",
+              "text": "Oliver'a koştuğumda önümde uzun siyah paltolu, yüzsüz bir figür belirdi: Korku Koleksiyoncusu!"
+            },
+            {
+              "raw_t": 304.0,
+              "sfx": "",
+              "text": "Kasabadakiler cesurlaştıkça dünyası zayıflıyormuş; bu yüzden en korkak çocukları kaçırıyormuş!"
+            },
+            {
+              "raw_t": 315.0,
+              "sfx": "whoosh",
+              "text": "Benim gücüm olmadığını duyunca güldü ve arkamdaki kapıyı açtı. Ailem oradaydı ama birden hepsi kayboldu!"
+            },
+            {
+              "raw_t": 327.0,
+              "sfx": "boom",
+              "text": "Hayatımda ilk kez korktum: kardeşimi kaybetmekten! Ve o an elimin üstünde simsiyah bir sembol belirdi!"
+            },
+            {
+              "raw_t": 337.0,
+              "sfx": "",
+              "text": "Benim gücüm tek bir korkuya değil, sevdiğim birini kaybetme korkusuna bağlıymış!"
+            }
           ]
         },
         {
@@ -480,19 +1464,56 @@
           "badge_text": "PART 3 - FİNAL | GÖLGEM KENDİ KENDİNE OYNADI!",
           "yt_title": "Korku Koleksiyoncusunu Yendim Ama İçimde Kaldı! (Part 3 - FİNAL) #roblox #hikaye #shorts",
           "yt_description": "Bütün gölgeleri toplayıp canavarı yendim ve Oliver'ı kurtardım! Ama ertesi gün tarama makinesi dehşet verici ikinci bir sembol buldu...\nHangi hikâye en iyisiydi? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "süper güç"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "süper güç"
+          ],
           "tiktok_caption": "Canavarı yendim ama gölgem artık benden habersiz hareket ediyor! 😱🖤 (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 345.0, "sfx": "boom", "text": "Kardeşimi almana izin vermem dedim ve elimi kaldırdım! Bütün makineler paramparça oldu, çocukların güçleri geri döndü!" },
-            { "raw_t": 356.0, "sfx": "slam", "text": "Binadaki bütün gölgeleri birleştirip dev bir siyah elle Koleksiyoncuyu yakaladım!" },
-            { "raw_t": 365.0, "sfx": "whoosh", "text": "Dünya çökerken Oliver'ı kapıp kapıdan atladım ve eve düştük! O günden sonra Oliver artık karanlıktan korkmadı." },
-            { "raw_t": 376.0, "sfx": "bell", "text": "Ama ertesi sabah görevliler gücümü taradığında makineyi dehşetle kapattılar!" },
-            { "raw_t": 385.0, "sfx": "boom", "text": "Gücümün sınırı yoktu ama altında ikinci bir sembol daha büyüyordu: Korku Koleksiyoncusunun sembolü!" },
-            { "raw_t": 396.0, "sfx": "slam", "text": "O gece odamda duvarıma baktım. Ben hiç kıpırdamadım... ama gölgem elini kaldırıp dolabı işaret etti!" },
-            { "raw_t": 408.0, "sfx": "", "text": "Bu haftanın 7 hikâyesinden en çok hangisi gerdi? Yorumlara yaz ve devamı için takip et!" }
+            {
+              "raw_t": 345.0,
+              "sfx": "boom",
+              "text": "Kardeşimi almana izin vermem dedim ve elimi kaldırdım! Bütün makineler paramparça oldu, çocukların güçleri geri döndü!"
+            },
+            {
+              "raw_t": 356.0,
+              "sfx": "slam",
+              "text": "Binadaki bütün gölgeleri birleştirip dev bir siyah elle Koleksiyoncuyu yakaladım!"
+            },
+            {
+              "raw_t": 365.0,
+              "sfx": "whoosh",
+              "text": "Dünya çökerken Oliver'ı kapıp kapıdan atladım ve eve düştük! O günden sonra Oliver artık karanlıktan korkmadı."
+            },
+            {
+              "raw_t": 376.0,
+              "sfx": "bell",
+              "text": "Ama ertesi sabah görevliler gücümü taradığında makineyi dehşetle kapattılar!"
+            },
+            {
+              "raw_t": 385.0,
+              "sfx": "boom",
+              "text": "Gücümün sınırı yoktu ama altında ikinci bir sembol daha büyüyordu: Korku Koleksiyoncusunun sembolü!"
+            },
+            {
+              "raw_t": 396.0,
+              "sfx": "slam",
+              "text": "O gece odamda duvarıma baktım. Ben hiç kıpırdamadım... ama gölgem elini kaldırıp dolabı işaret etti!"
+            },
+            {
+              "raw_t": 408.0,
+              "sfx": "",
+              "text": "Bu haftanın 7 hikâyesinden en çok hangisi gerdi? Yorumlara yaz ve devamı için takip et!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "word-limit-08",
@@ -510,16 +1531,52 @@
           "badge_text": "PART 1 | SADECE 100 KELİME HAKKIN VAR!",
           "yt_title": "Bu Kasabada Herkes Sadece 100 Kelimeyle Doğuyor! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Hayatın boyunca sadece 100 kelime konuşabilirsin, sıfıra inince sonsuza kadar susarsın! Ama 85 yaşındaki dedemin hâlâ 99 kelimesi vardı...\nPart 2 saat 20:00'de yayında, kaçırmamak için abone ol!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "duygusal hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "duygusal hikaye"
+          ],
           "tiktok_caption": "Bu kasabada herkes sadece 100 kelimeyle doğuyor! 85 yaşındaki dedemin hâlâ 99 kelimesi var 😱🗣️ (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu kasabada herkes hayatı boyunca sadece yüz kelime konuşabiliyor! Yüzüncü kelimeden sonra sesin sonsuza kadar gidiyor." },
-            { "raw_t": 10.0, "sfx": "", "text": "İnsanlar birbirine el işaretiyle ve defterlere yazarak anlaşıyor. Çoğu kişi yirmi yaşına gelmeden bütün kelimelerini bitiriyor." },
-            { "raw_t": 20.0, "sfx": "whoosh", "text": "Ama kasabanın köşesinde yaşayan seksen beş yaşındaki sessiz dedenin boynunda kimsenin inanamadığı bir sayı vardı: doksan dokuz!" },
-            { "raw_t": 31.0, "sfx": "", "text": "Seksen beş yıl boyunca sadece tek bir kelime kullanmıştı! Herkes o tek kelimenin ne olduğunu merak ediyordu." },
-            { "raw_t": 42.0, "sfx": "bell", "text": "Benim durumum ise herkesten daha garipti. Doğduğum gün bileğimdeki sayaç yüz değil, yüz bir gösteriyordu!" },
-            { "raw_t": 53.0, "sfx": "", "text": "Doktorlar buna hiç anlam veremedi. Annem bunu hep gizli tuttu, çünkü kasabada fazladan bir kelimeye sahip olmak imkânsızdı." },
-            { "raw_t": 64.0, "sfx": "slam", "text": "Bir akşam o yaşlı dede ağır hastalanıp hastaneye kaldırıldı ve doktorlara kâğıda sadece tek bir şey yazdı: O çocuğu getirin!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu kasabada herkes hayatı boyunca sadece yüz kelime konuşabiliyor! Yüzüncü kelimeden sonra sesin sonsuza kadar gidiyor."
+            },
+            {
+              "raw_t": 10.0,
+              "sfx": "",
+              "text": "İnsanlar birbirine el işaretiyle ve defterlere yazarak anlaşıyor. Çoğu kişi yirmi yaşına gelmeden bütün kelimelerini bitiriyor."
+            },
+            {
+              "raw_t": 20.0,
+              "sfx": "whoosh",
+              "text": "Ama kasabanın köşesinde yaşayan seksen beş yaşındaki sessiz dedenin boynunda kimsenin inanamadığı bir sayı vardı: doksan dokuz!"
+            },
+            {
+              "raw_t": 31.0,
+              "sfx": "",
+              "text": "Seksen beş yıl boyunca sadece tek bir kelime kullanmıştı! Herkes o tek kelimenin ne olduğunu merak ediyordu."
+            },
+            {
+              "raw_t": 42.0,
+              "sfx": "bell",
+              "text": "Benim durumum ise herkesten daha garipti. Doğduğum gün bileğimdeki sayaç yüz değil, yüz bir gösteriyordu!"
+            },
+            {
+              "raw_t": 53.0,
+              "sfx": "",
+              "text": "Doktorlar buna hiç anlam veremedi. Annem bunu hep gizli tuttu, çünkü kasabada fazladan bir kelimeye sahip olmak imkânsızdı."
+            },
+            {
+              "raw_t": 64.0,
+              "sfx": "slam",
+              "text": "Bir akşam o yaşlı dede ağır hastalanıp hastaneye kaldırıldı ve doktorlara kâğıda sadece tek bir şey yazdı: O çocuğu getirin!"
+            }
           ]
         },
         {
@@ -530,16 +1587,71 @@
           "badge_text": "PART 2 | 101. KELİMENİN BÜYÜK SIRRI!",
           "yt_title": "Yaşlı Dede Neden 85 Yıl Boyunca Hiç Konuşmadı?! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Hastane odasında dede 85 yıllık sırrını açıkladı: Doğduğum gece tek kelimesini feda edip bana vermiş! Peki ama neden?!\nPart 1 profilde! Final saat 22:00'de yayında!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "duygusal hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "duygusal hikaye"
+          ],
           "tiktok_caption": "Dede 85 yıl boyunca sadece 1 kelime kullanmıştı... Meğer o kelimeyi bana vermiş! 😭🗣️ (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet",
           "segments": [
-            { "raw_t": 81.0, "sfx": "whoosh", "text": "Hastane odasına girdiğimde yaşlı adamın elleri titriyordu. Boynundaki sayaç hâlâ doksan dokuzda parlıyordu." },
-            { "raw_t": 92.0, "sfx": "", "text": "Yanına oturdum ve defterime yazdım: Neden beni çağırdın? Yaşlı adam gülümsedi ve elimi tutup bileğimdeki yüz bire dokundu." },
-            { "raw_t": 103.0, "sfx": "boom", "text": "Sonra derin bir nefes aldı... ve seksen beş yıl sonra ilk kez konuştu! Sesi kısık ama sıcacıktı." },
-            { "raw_t": 114.0, "sfx": "", "text": "Doğduğun gece nefes alamıyordun dedi. Kelime sayacın sıfırdı. Bir insanın kelimesini başka birine vermesi yasaktı ama ben bir kelimemi sana verdim!" },
-            { "raw_t": 127.0, "sfx": "slam", "text": "Gözlerim fal taşı gibi açıldı! O tek kelime yüzünden hayattaydım! Ama bunu tanımadığı bir bebek için neden yapmıştı?!" },
-            { "raw_t": 139.0, "sfx": "bell", "text": "Yaşlı adam ağlayarak devam etti: Annen benim yıllar önce kaybettiğim kızımdı... Seni uzaktan izledim, hep gurur duydum!" },
-            { "raw_t": 150.0, "sfx": "", "text": "Boynundaki sayaç hızla düşüyordu: yirmi, on beş, on... Dede bütün kelimelerini benim için harcıyordu!" }
+            {
+              "raw_t": 81.0,
+              "sfx": "whoosh",
+              "text": "Hastane odasına girdiğimde yaşlı adamın elleri titriyordu. Boynundaki sayaç hâlâ doksan dokuzda parlıyordu."
+            },
+            {
+              "raw_t": 92.0,
+              "sfx": "",
+              "text": "Yanına oturdum ve defterime yazdım: Neden beni çağırdın? Yaşlı adam gülümsedi ve elimi tutup bileğimdeki yüz bire dokundu."
+            },
+            {
+              "raw_t": 103.0,
+              "sfx": "boom",
+              "text": "Sonra derin bir nefes aldı... ve seksen beş yıl sonra ilk kez konuştu! Sesi kısık ama sıcacıktı."
+            },
+            {
+              "raw_t": 114.0,
+              "sfx": "",
+              "text": "Doğduğun gece nefes alamıyordun. Kelime sayacın sıfırdı. Bir insanın kelimesini başka birine vermesi yasaktı ama ben bir kelimemi sana verdim!",
+              "lines": [
+                {
+                  "role": "elder_male",
+                  "mood": "emotional",
+                  "text": "Doğduğun gece nefes alamıyordun. Kelime sayacın sıfırdı. Bir insanın kelimesini başka birine vermesi yasaktı ama ben bir kelimemi sana verdim!"
+                }
+              ]
+            },
+            {
+              "raw_t": 127.0,
+              "sfx": "slam",
+              "text": "Gözlerim fal taşı gibi açıldı! O tek kelime yüzünden hayattaydım! Ama bunu tanımadığı bir bebek için neden yapmıştı?!"
+            },
+            {
+              "raw_t": 139.0,
+              "sfx": "bell",
+              "text": "Yaşlı adam ağlayarak devam etti: Annen benim yıllar önce kaybettiğim kızımdı... Seni uzaktan izledim, hep gurur duydum!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "emotional",
+                  "text": "Yaşlı adam ağlayarak devam etti:"
+                },
+                {
+                  "role": "elder_male",
+                  "mood": "emotional",
+                  "text": "Annen benim yıllar önce kaybettiğim kızımdı... Seni uzaktan izledim, hep gurur duydum!"
+                }
+              ]
+            },
+            {
+              "raw_t": 150.0,
+              "sfx": "",
+              "text": "Boynundaki sayaç hızla düşüyordu: yirmi, on beş, on... Dede bütün kelimelerini benim için harcıyordu!"
+            }
           ]
         },
         {
@@ -550,19 +1662,109 @@
           "badge_text": "PART 3 - FİNAL | SON KELİME AĞLATTI!",
           "yt_title": "Dedenin Son Kelimesi Herkesi Ağlattı! (Part 3 - FİNAL) #roblox #hikaye #shorts",
           "yt_description": "Dedem 85 yıl boyunca sakladığı 99 kelimenin tamamını son nefesinde benim için harcadı... Ben de bana verdiği o 101. kelimeyi kullandım!\nBu hikâye seni de duygulandırdı mı? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "duygusal hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "duygusal hikaye"
+          ],
           "tiktok_caption": "85 yıl boyunca kelimelerini tek bir an için saklamış... Sonu gözyaşlarını tutamayacaksın 😭❤️ (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 162.0, "sfx": "whoosh", "text": "Dur dede, konuşma diye işaret ettim ama gülümsedi. Bütün bu kelimeleri tek bir gün için sakladım dedi." },
-            { "raw_t": 173.0, "sfx": "", "text": "Sana adımı bile bilmeden önce ne kadar çok sevildiğini söyleyebilmek için... Sayacı üç, iki, bire düştü." },
-            { "raw_t": 185.0, "sfx": "bell", "text": "Son kelimesiyle fısıldadı: Torunum! Ve o an boynundaki sayaç sıfıra inip söndü, gözlerini huzurla kapattı." },
-            { "raw_t": 197.0, "sfx": "boom", "text": "Oda buz gibi sessizliğe gömüldü. Gözyaşlarım yanaklarımdan süzülürken bileğimdeki yüz bir sayısına baktım." },
-            { "raw_t": 209.0, "sfx": "", "text": "Hayatım boyunca hiç konuşmamıştım. Ama onun bana verdiği fazladan o tek kelimeyi kulağına eğilip fısıldadım:" },
-            { "raw_t": 221.0, "sfx": "slam", "text": "Sevgi! Sayacım yüze düştü ama o an anladım: Bazı kelimeler bütün bir ömürden daha değerlidir." },
-            { "raw_t": 232.0, "sfx": "", "text": "Senin sadece tek bir kelime hakkın kalsaydı kime ne söylerdin? Yorumlara yaz ve devamı için takip et!" }
+            {
+              "raw_t": 162.0,
+              "sfx": "whoosh",
+              "text": "Dur dede, konuşma diye işaret ettim ama gülümsedi: Bütün bu kelimeleri tek bir gün için sakladım.",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "hook",
+                  "text": "Dur dede, konuşma diye işaret ettim ama gülümsedi:"
+                },
+                {
+                  "role": "elder_male",
+                  "mood": "tender",
+                  "text": "Bütün bu kelimeleri tek bir gün için sakladım."
+                }
+              ]
+            },
+            {
+              "raw_t": 173.0,
+              "sfx": "",
+              "text": "Sana, adımı bile bilmeden önce ne kadar çok sevildiğini söyleyebilmek için... Sayacı üç, iki, bire düştü.",
+              "lines": [
+                {
+                  "role": "elder_male",
+                  "mood": "emotional",
+                  "text": "Sana, adımı bile bilmeden önce ne kadar çok sevildiğini söyleyebilmek için..."
+                },
+                {
+                  "role": "male",
+                  "mood": "suspense",
+                  "text": "Sayacı üç, iki, bire düştü."
+                }
+              ]
+            },
+            {
+              "raw_t": 185.0,
+              "sfx": "bell",
+              "text": "Son kelimesiyle fısıldadı: Torunum... Ve o an boynundaki sayaç sıfıra inip söndü, gözlerini huzurla kapattı.",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "whisper",
+                  "text": "Son kelimesiyle fısıldadı:"
+                },
+                {
+                  "role": "elder_male",
+                  "mood": "whisper",
+                  "text": "Torunum..."
+                },
+                {
+                  "role": "male",
+                  "mood": "emotional",
+                  "text": "Ve o an boynundaki sayaç sıfıra inip söndü, gözlerini huzurla kapattı."
+                }
+              ]
+            },
+            {
+              "raw_t": 197.0,
+              "sfx": "boom",
+              "text": "Oda buz gibi sessizliğe gömüldü. Gözyaşlarım yanaklarımdan süzülürken bileğimdeki yüz bir sayısına baktım."
+            },
+            {
+              "raw_t": 209.0,
+              "sfx": "",
+              "text": "Hayatım boyunca hiç konuşmamıştım. Ama onun bana verdiği fazladan o tek kelimeyi kulağına eğilip fısıldadım:"
+            },
+            {
+              "raw_t": 221.0,
+              "sfx": "slam",
+              "text": "Sevgi! Sayacım yüze düştü ama o an anladım: Bazı kelimeler bütün bir ömürden daha değerlidir.",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "tender",
+                  "text": "Sevgi!"
+                },
+                {
+                  "role": "male",
+                  "mood": "emotional",
+                  "text": "Sayacım yüze düştü ama o an anladım: Bazı kelimeler bütün bir ömürden daha değerlidir."
+                }
+              ]
+            },
+            {
+              "raw_t": 232.0,
+              "sfx": "",
+              "text": "Senin sadece tek bir kelime hakkın kalsaydı kime ne söylerdin? Yorumlara yaz ve devamı için takip et!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "unseen-power-09",
@@ -580,16 +1782,59 @@
           "badge_text": "PART 1 | KİMSE BAKMIYORKEN ÇALIŞAN GÜÇ!",
           "yt_title": "Süper Gücün Sadece Kimse Bakmıyorken Çalışıyor! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Bu kasabada herkesin süper gücü sadece kimse bakmıyorken çalışıyor! Ama benim odamda tek başımayken bile gücüm çalışmıyor... Neden?!\nPart 2 saat 20:00'de yayında, kaçırmamak için abone ol!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "süper güç"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "süper güç"
+          ],
           "tiktok_caption": "Süper gücün sadece kimse bakmıyorken çalışıyor! Ama odamda tek başımayken bile gücüm çalışmıyor?! 😱👁️ (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu kasabada herkesin bir süper gücü var ama tek bir kural var: Gücün sadece hiç kimse sana bakmıyorken çalışıyor!" },
-            { "raw_t": 11.0, "sfx": "", "text": "Biri göz ucuyla bile baksa gücün anında kapanıyor! Bu yüzden okulda herkes köşelere saklanıp ışınlanıyor ya da uçuyor." },
-            { "raw_t": 23.0, "sfx": "whoosh", "text": "Ama bende korkunç bir tuhaflık var: Kapıyı kilitleyip odamda tek başıma kalsam bile gücüm asla çalışmıyor!" },
-            { "raw_t": 35.0, "sfx": "", "text": "Yıllarca güçsüz doğduğumu sandım. Herkes benimle dalga geçti. Ta ki boş odamda hafif bir fısıltı duyana kadar!" },
-            { "raw_t": 47.0, "sfx": "slam", "text": "Işıkları kapatıp bekledim. Karşımdaki boş sandalyede biri nefes alıyordu! Bir anda havada bir kız belirdi!" },
-            { "raw_t": 59.0, "sfx": "bell", "text": "Ben senin görünmez ikiz kız kardeşinim dedi! Hayatın boyunca tek bir saniye bile gözümü senden ayırmadım!" },
-            { "raw_t": 72.0, "sfx": "boom", "text": "Meğer güçsüz değilmişim! Gücüm o kadar tehlikeliymiş ki, ablam onu kilitli tutmak için doğduğum günden beri beni izliyormuş!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu kasabada herkesin bir süper gücü var ama tek bir kural var: Gücün sadece hiç kimse sana bakmıyorken çalışıyor!"
+            },
+            {
+              "raw_t": 11.0,
+              "sfx": "",
+              "text": "Biri göz ucuyla bile baksa gücün anında kapanıyor! Bu yüzden okulda herkes köşelere saklanıp ışınlanıyor ya da uçuyor."
+            },
+            {
+              "raw_t": 23.0,
+              "sfx": "whoosh",
+              "text": "Ama bende korkunç bir tuhaflık var: Kapıyı kilitleyip odamda tek başıma kalsam bile gücüm asla çalışmıyor!"
+            },
+            {
+              "raw_t": 35.0,
+              "sfx": "",
+              "text": "Yıllarca güçsüz doğduğumu sandım. Herkes benimle dalga geçti. Ta ki boş odamda hafif bir fısıltı duyana kadar!"
+            },
+            {
+              "raw_t": 47.0,
+              "sfx": "slam",
+              "text": "Işıkları kapatıp bekledim. Karşımdaki boş sandalyede biri nefes alıyordu! Bir anda havada bir kız belirdi!"
+            },
+            {
+              "raw_t": 59.0,
+              "sfx": "bell",
+              "text": "Ben senin görünmez ikiz kız kardeşinim! Hayatın boyunca tek bir saniye bile gözümü senden ayırmadım!",
+              "lines": [
+                {
+                  "role": "girl",
+                  "mood": "suspense",
+                  "text": "Ben senin görünmez ikiz kız kardeşinim! Hayatın boyunca tek bir saniye bile gözümü senden ayırmadım!"
+                }
+              ]
+            },
+            {
+              "raw_t": 72.0,
+              "sfx": "boom",
+              "text": "Meğer güçsüz değilmişim! Gücüm o kadar tehlikeliymiş ki, ablam onu kilitli tutmak için doğduğum günden beri beni izliyormuş!"
+            }
           ]
         },
         {
@@ -600,16 +1845,83 @@
           "badge_text": "PART 2 | MUTLAK KONTROL GÜCÜ!",
           "yt_title": "Görünmez İkiz Kardeşim Beni Neden İzliyormuş?! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Ablam gözünü bir an kırpsa bütün kasabayı donduran 'Mutlak Kontrol' gücüm açığa çıkacak! Tam o sırada ayna gözlü bir kötü adam saldırdı!\nPart 1 profilde! Final saat 22:00'de yayında!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "süper güç"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "süper güç"
+          ],
           "tiktok_caption": "Meğer benim gücüm 'Mutlak Kontrol'müş! Ve okulda ayna gözlü bir canavar saldırdı! 😱⚡ (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet",
           "segments": [
-            { "raw_t": 88.0, "sfx": "whoosh", "text": "Ablam her şeyi anlattı: Senin gücün Mutlak Kontrol! Bir kez açılırsa zamanı, insanları, her şeyi tek düşüncenle yok edebilirsin!" },
-            { "raw_t": 100.0, "sfx": "", "text": "Bebekken ilk kez ağladığında evin duvarları erimiş! O günden beri seni korumak için hep gölgende bekledim dedi." },
-            { "raw_t": 112.0, "sfx": "slam", "text": "Ama ertesi gün kasabaya korkunç bir yabancı geldi! Her tarafı aynalarla kaplıydı, herkese aynı anda bakabiliyordu!" },
-            { "raw_t": 124.0, "sfx": "", "text": "Kimse ona karşı gücünü kullanamıyordu çünkü aynaları herkesi izliyordu! Bütün kasabayı bir anda esir aldı!" },
-            { "raw_t": 136.0, "sfx": "boom", "text": "Beni yakalayıp havaya kaldırdığında aynalarından biri ablamın görünmez gölgesini fark etti ve ona saldırdı!" },
-            { "raw_t": 148.0, "sfx": "whoosh", "text": "Ablam yere düştü! Bana bakıp gülümsedi: Sadece bir saniye gözlerimi kapatacağım, hazır ol kardeşim!" },
-            { "raw_t": 161.0, "sfx": "slam", "text": "Ablam bir anlığına ortadan kayboldu... Kötü adamın aynaları kırıldı ve hayatımda ilk kez bana kimse bakmıyordu!" }
+            {
+              "raw_t": 88.0,
+              "sfx": "whoosh",
+              "text": "Ablam her şeyi anlattı: Senin gücün Mutlak Kontrol! Bir kez açılırsa zamanı, insanları, her şeyi tek düşüncenle yok edebilirsin!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "hook",
+                  "text": "Ablam her şeyi anlattı:"
+                },
+                {
+                  "role": "girl",
+                  "mood": "shock",
+                  "text": "Senin gücün Mutlak Kontrol! Bir kez açılırsa zamanı, insanları, her şeyi tek düşüncenle yok edebilirsin!"
+                }
+              ]
+            },
+            {
+              "raw_t": 100.0,
+              "sfx": "",
+              "text": "Bebekken ilk kez ağladığında evin duvarları erimiş! O günden beri seni korumak için hep gölgende bekledim.",
+              "lines": [
+                {
+                  "role": "girl",
+                  "mood": "emotional",
+                  "text": "Bebekken ilk kez ağladığında evin duvarları erimiş! O günden beri seni korumak için hep gölgende bekledim."
+                }
+              ]
+            },
+            {
+              "raw_t": 112.0,
+              "sfx": "slam",
+              "text": "Ama ertesi gün kasabaya korkunç bir yabancı geldi! Her tarafı aynalarla kaplıydı, herkese aynı anda bakabiliyordu!"
+            },
+            {
+              "raw_t": 124.0,
+              "sfx": "",
+              "text": "Kimse ona karşı gücünü kullanamıyordu çünkü aynaları herkesi izliyordu! Bütün kasabayı bir anda esir aldı!"
+            },
+            {
+              "raw_t": 136.0,
+              "sfx": "boom",
+              "text": "Beni yakalayıp havaya kaldırdığında aynalarından biri ablamın görünmez gölgesini fark etti ve ona saldırdı!"
+            },
+            {
+              "raw_t": 148.0,
+              "sfx": "whoosh",
+              "text": "Ablam yere düştü! Bana bakıp gülümsedi: Sadece bir saniye gözlerimi kapatacağım, hazır ol kardeşim!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "shock",
+                  "text": "Ablam yere düştü! Bana bakıp gülümsedi:"
+                },
+                {
+                  "role": "girl",
+                  "mood": "emotional",
+                  "text": "Sadece bir saniye gözlerimi kapatacağım, hazır ol kardeşim!"
+                }
+              ]
+            },
+            {
+              "raw_t": 161.0,
+              "sfx": "slam",
+              "text": "Ablam bir anlığına ortadan kayboldu... Kötü adamın aynaları kırıldı ve hayatımda ilk kez bana kimse bakmıyordu!"
+            }
           ]
         },
         {
@@ -620,26 +1932,92 @@
           "badge_text": "PART 3 - FİNAL | İKİNCİ SANDALYEDEKİ NOT!",
           "yt_title": "Kimse Bakmıyorken Zamanı Dondurdum! (Part 3 - FİNAL) #roblox #hikaye #shorts",
           "yt_description": "Bir saniyeliğine gücüm açıldı ve bütün odayı dondurup canavarı yendim! Ama ertesi sabah ailem bana tek çocuk olduğumu söyledi...\nPeki masadaki ikinci sandalyede o notu kim bıraktı?!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "süper güç"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "süper güç"
+          ],
           "tiktok_caption": "Ailem tek çocuk olduğumu söylüyor ama ikinci sandalyede bir not var! 😭😱 (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 176.0, "sfx": "boom", "text": "Gözlerim altın renginde parladı! Tek bir nefesimle bütün meydandaki zaman dondu, ayna adam havada asılı kaldı!" },
-            { "raw_t": 188.0, "sfx": "slam", "text": "Elini indirdim, aynalarını toza çevirdim ve onu şehrin dışına fırlattım! Herkes şok içinde yere yığıldı." },
-            { "raw_t": 200.0, "sfx": "whoosh", "text": "Ertesi sabah uyandığımda kendimi garip hissettim. Koşup anneme ablamı sordum ama annem kaşlarını çattı:" },
-            { "raw_t": 212.0, "sfx": "", "text": "Ne ablası oğlum, sen tek çocuksun dedi! Bütün fotoğraflara baktım, ablam hiçbirinde yoktu!" },
-            { "raw_t": 224.0, "sfx": "bell", "text": "Tam hayal gördüğümü sanırken odama girdim ve çalışma masamın yanındaki ikinci boş sandalyeye baktım." },
-            { "raw_t": 236.0, "sfx": "boom", "text": "Üstünde taze mürekkeple yazılmış küçük bir not duruyordu: Seni her zaman koruyacağım. Ve gücüm hâlâ kapalıydı!" },
-            { "raw_t": 249.0, "sfx": "", "text": "Böyle bir ablan olsun ister miydin? Yorumlara yaz, yarınki efsane hikâyeyi kaçırmamak için takip et!" }
+            {
+              "raw_t": 176.0,
+              "sfx": "boom",
+              "text": "Gözlerim altın renginde parladı! Tek bir nefesimle bütün meydandaki zaman dondu, ayna adam havada asılı kaldı!"
+            },
+            {
+              "raw_t": 188.0,
+              "sfx": "slam",
+              "text": "Elini indirdim, aynalarını toza çevirdim ve onu şehrin dışına fırlattım! Herkes şok içinde yere yığıldı."
+            },
+            {
+              "raw_t": 200.0,
+              "sfx": "whoosh",
+              "text": "Ertesi sabah uyandığımda kendimi garip hissettim. Koşup anneme ablamı sordum ama annem kaşlarını çattı:"
+            },
+            {
+              "raw_t": 212.0,
+              "sfx": "",
+              "text": "Ne ablası oğlum? Sen tek çocuksun! Bütün fotoğraflara baktım, ablam hiçbirinde yoktu!",
+              "lines": [
+                {
+                  "role": "woman",
+                  "mood": "question",
+                  "text": "Ne ablası oğlum? Sen tek çocuksun!"
+                },
+                {
+                  "role": "male",
+                  "mood": "shock",
+                  "text": "Bütün fotoğraflara baktım, ablam hiçbirinde yoktu!"
+                }
+              ]
+            },
+            {
+              "raw_t": 224.0,
+              "sfx": "bell",
+              "text": "Tam hayal gördüğümü sanırken odama girdim ve çalışma masamın yanındaki ikinci boş sandalyeye baktım."
+            },
+            {
+              "raw_t": 236.0,
+              "sfx": "boom",
+              "text": "Üstünde taze mürekkeple yazılmış küçük bir not duruyordu: Seni her zaman koruyacağım. Ve gücüm hâlâ kapalıydı!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "suspense",
+                  "text": "Üstünde taze mürekkeple yazılmış küçük bir not duruyordu:"
+                },
+                {
+                  "role": "girl",
+                  "mood": "tender",
+                  "text": "Seni her zaman koruyacağım."
+                },
+                {
+                  "role": "male",
+                  "mood": "suspense",
+                  "text": "Ve gücüm hâlâ kapalıydı!"
+                }
+              ]
+            },
+            {
+              "raw_t": 249.0,
+              "sfx": "",
+              "text": "Böyle bir ablan olsun ister miydin? Yorumlara yaz, yarınki efsane hikâyeyi kaçırmamak için takip et!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "steal-number-10",
       "source_video_id": "9hYRNQY8qRc",
       "source_channel": "TeamDeam",
       "asset_name": "day10_src.mp4",
-      "caption_y": 1300,
+      "caption_y": 1265,
       "story_title_tr": "Bu Dünyada Birini Yenersen Güç Sayısını Alırsın",
       "parts": [
         {
@@ -650,14 +2028,54 @@
           "badge_text": "PART 1 | GÜÇ SAYISI 1 OLAN ÇOCUK!",
           "yt_title": "Bu Dünyada Birini Yenersen Güç Sayısını Alırsın! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Başının üstünde güç sayın yazıyor! Kimi yenersen sayısını alıyorsun! Okulun zorbası Bruno'nun sayısı 6200, benimki sadece 1...\nPart 2 saat 20:00'de yayında, abone olmayı unutma!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "aksiyon"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "aksiyon"
+          ],
           "tiktok_caption": "Birini yenersen güç sayısını alıyorsun! Zorbanın sayısı 6200, benimki sadece 1! 😱💪 (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu dünyada herkesin başının üstünde bir güç sayısı var! Herhangi bir oyunda birini yenersen onun sayısını alıyorsun!" },
-            { "raw_t": 9.0, "sfx": "", "text": "Okulun zorbası Bruno herkesi zorla bilek güreşine çekip sayısını altı bin iki yüze çıkardı. Kimse ona yaklaşamıyor." },
-            { "raw_t": 19.0, "sfx": "whoosh", "text": "Benim adım Theo ve sayım sadece bir! Bruno dün harçlığımı alıp haftaya seni de ezeceğim diye güldü!" },
-            { "raw_t": 29.0, "sfx": "bell", "text": "Ama o akşam kimsenin fark etmediği dev bir açık keşfettim: Kural sadece kazan diyor, rakibin bilerek kaybedemez demiyor!" },
-            { "raw_t": 40.0, "sfx": "slam", "text": "Ertesi sabah okul bahçesinde bütün öğrencilere döndüm: Taş kâğıt makas oynamaya var mısınız?!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu dünyada herkesin başının üstünde bir güç sayısı var! Herhangi bir oyunda birini yenersen onun sayısını alıyorsun!"
+            },
+            {
+              "raw_t": 9.0,
+              "sfx": "",
+              "text": "Okulun zorbası Bruno herkesi zorla bilek güreşine çekip sayısını altı bin iki yüze çıkardı. Kimse ona yaklaşamıyor."
+            },
+            {
+              "raw_t": 19.0,
+              "sfx": "whoosh",
+              "text": "Benim adım Theo ve sayım sadece bir! Bruno dün harçlığımı alıp haftaya seni de ezeceğim diye güldü!"
+            },
+            {
+              "raw_t": 29.0,
+              "sfx": "bell",
+              "text": "Ama o akşam kimsenin fark etmediği dev bir açık keşfettim: Kural sadece kazan diyor, rakibin bilerek kaybedemez demiyor!"
+            },
+            {
+              "raw_t": 40.0,
+              "sfx": "slam",
+              "text": "Ertesi sabah okul bahçesinde bütün öğrencilere döndüm: Taş kâğıt makas oynamaya var mısınız?!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Ertesi sabah okul bahçesinde bütün öğrencilere döndüm:"
+                },
+                {
+                  "role": "male",
+                  "mood": "shout",
+                  "text": "Taş kâğıt makas oynamaya var mısınız?!"
+                }
+              ]
+            }
           ]
         },
         {
@@ -668,14 +2086,42 @@
           "badge_text": "PART 2 | BÜTÜN KASABA BİLEREK KAYBETTİ!",
           "yt_title": "Bütün Kasaba Zorbayı Yenmem İçin Bana Kaybetti! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Öğrenciler, öğretmenler, hatta mahalledeki nineler bile sıraya girip taş kâğıt makasta bilerek kaybetti! Sayım 6200'e fırladı!\nPart 1 profilde! Final saat 22:00'de yayında!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "aksiyon"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "aksiyon"
+          ],
           "tiktok_caption": "Bütün kasaba sıraya girip bana bilerek kaybetti, sayım 6200 oldu! 🔥🤝 (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet",
           "segments": [
-            { "raw_t": 51.0, "sfx": "whoosh", "text": "İlk sıraya yakın arkadaşım Ivy girdi! Makas yaptı, ben taş yaptım ve sayım ikiye çıktı!" },
-            { "raw_t": 60.0, "sfx": "", "text": "Haber bir saatte yayıldı! Bruno'dan bıkan bütün öğrenciler, öğretmenler, fırıncı, hatta bastonlu nineler bile kuyruğa girdi!" },
-            { "raw_t": 71.0, "sfx": "boom", "text": "Herkes gülerek makas yaptı, ben taş yaptım! Üç günde başımın üstündeki sayı tam altı bin iki yüze fırladı!" },
-            { "raw_t": 81.0, "sfx": "", "text": "Ama sadece sayı yetmezdi! Ivy ile her akşam çiftlikte kaçan tavukları yakalayarak hız ve refleks çalıştım." },
-            { "raw_t": 91.0, "sfx": "slam", "text": "Cuma sabahı okul kapısında Bruno'nun karşısına dikildim! Sayımı görünce rengi attı: İkimiz de altı bin iki yüzdük!" }
+            {
+              "raw_t": 51.0,
+              "sfx": "whoosh",
+              "text": "İlk sıraya yakın arkadaşım Ivy girdi! Makas yaptı, ben taş yaptım ve sayım ikiye çıktı!"
+            },
+            {
+              "raw_t": 60.0,
+              "sfx": "",
+              "text": "Haber bir saatte yayıldı! Bruno'dan bıkan bütün öğrenciler, öğretmenler, fırıncı, hatta bastonlu nineler bile kuyruğa girdi!"
+            },
+            {
+              "raw_t": 71.0,
+              "sfx": "boom",
+              "text": "Herkes gülerek makas yaptı, ben taş yaptım! Üç günde başımın üstündeki sayı tam altı bin iki yüze fırladı!"
+            },
+            {
+              "raw_t": 81.0,
+              "sfx": "",
+              "text": "Ama sadece sayı yetmezdi! Ivy ile her akşam çiftlikte kaçan tavukları yakalayarak hız ve refleks çalıştım."
+            },
+            {
+              "raw_t": 91.0,
+              "sfx": "slam",
+              "text": "Cuma sabahı okul kapısında Bruno'nun karşısına dikildim! Sayımı görünce rengi attı: İkimiz de altı bin iki yüzdük!"
+            }
           ]
         },
         {
@@ -686,17 +2132,46 @@
           "badge_text": "PART 3 - FİNAL | ZORBA İLK KEZ GÜLDÜ!",
           "yt_title": "Zorba Bruno'yu Yendim Ama Gece Kapıma Geldi! (Part 3 - FİNAL) #roblox #hikaye #shorts",
           "yt_description": "Bruno'yu yendim ve sayım 12.400 oldu! Ama gece yarısı kapımı çalıp taş kâğıt makasta bilerek makas yaptı... Nedenini duyunca şaşıracaksın!\nSonu seni de mutlu etti mi? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "aksiyon"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "aksiyon"
+          ],
           "tiktok_caption": "Zorba Bruno gece yarısı kapıma gelip bilerek kaybetti ve 6 yıl sonra ilk kez güldü! 🥹💪 (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 102.0, "sfx": "boom", "text": "Bütün okul etrafımızı sardı! Bruno üstüme atıldı ama tavuk antrenmanı sayesinde bir hamlede sıyrılıp bileğini yere bastırdım!" },
-            { "raw_t": 112.0, "sfx": "slam", "text": "Büyük bir ışık patladı! Sayım on iki bin dört yüze fırladı, Bruno'nun sayısı ise bire düştü! Herkes çığlık attı!" },
-            { "raw_t": 122.0, "sfx": "whoosh", "text": "O gece yarısı kapım çaldı. Açtığımda karşımda Bruno vardı. Korkuyla geri çekildim ama o sadece elini uzattı." },
-            { "raw_t": 132.0, "sfx": "bell", "text": "Gülümseyerek bilerek makas yaptı! Sayım on iki bin dört yüz bir oldu! Meğer altı yıldır zirvede yapayalnızmış..." },
-            { "raw_t": 142.0, "sfx": "", "text": "Altı yıl sonra ilk kez kahkaha attı! Ertesi gün kahvaltıda yanımıza oturdu. Sen Bruno'yu affeder miydin? Yorumlara yaz!" }
+            {
+              "raw_t": 102.0,
+              "sfx": "boom",
+              "text": "Bütün okul etrafımızı sardı! Bruno üstüme atıldı ama tavuk antrenmanı sayesinde bir hamlede sıyrılıp bileğini yere bastırdım!"
+            },
+            {
+              "raw_t": 112.0,
+              "sfx": "slam",
+              "text": "Büyük bir ışık patladı! Sayım on iki bin dört yüze fırladı, Bruno'nun sayısı ise bire düştü! Herkes çığlık attı!"
+            },
+            {
+              "raw_t": 122.0,
+              "sfx": "whoosh",
+              "text": "O gece yarısı kapım çaldı. Açtığımda karşımda Bruno vardı. Korkuyla geri çekildim ama o sadece elini uzattı."
+            },
+            {
+              "raw_t": 132.0,
+              "sfx": "bell",
+              "text": "Gülümseyerek bilerek makas yaptı! Sayım on iki bin dört yüz bir oldu! Meğer altı yıldır zirvede yapayalnızmış..."
+            },
+            {
+              "raw_t": 142.0,
+              "sfx": "",
+              "text": "Altı yıl sonra ilk kez kahkaha attı! Ertesi gün kahvaltıda yanımıza oturdu. Sen Bruno'yu affeder miydin? Yorumlara yaz!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "glass-king-11",
@@ -714,14 +2189,54 @@
           "badge_text": "PART 1 | EN ZAYIF MADDE: CAM ÇOCUK!",
           "yt_title": "10 Yaşında Herkes Bir Maddeye Dönüşüyor! Ben Cam Oldum! (Part 1) #roblox #shorts",
           "yt_description": "Bu dünyada 10 yaşında vücudun tahta, taş, demir, altın ya da elmasa dönüşüyor! Kral 1000 güçle Elmas... Ben ise sadece 3 güçle Cam oldum!\nPart 2 saat 20:00'de yayında, kaçırmamak için abone ol!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "fantastik"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "fantastik"
+          ],
           "tiktok_caption": "10 yaşında vücudun bir maddeye dönüşüyor! Kral Elmas (1000), ben ise en zayıf madde CAM (3) oldum! 😱💎 (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu dünyada on yaşına girdiğin gün vücudun kalıcı olarak bir maddeye dönüşüyor: tahta, taş, demir, altın ya da elmas!" },
-            { "raw_t": 10.0, "sfx": "", "text": "Her maddenin bir dayanıklılık puanı var. Elmas Kral bin puanla herkesi eziyor, en zayıf maddeler ise sürgün ediliyor." },
-            { "raw_t": 21.0, "sfx": "slam", "text": "Doğum günümde meydanda bütün köy izlerken bedenim saydamlaştı! Güç puanım sadece üçtü: Cam! En kırılgan madde!" },
-            { "raw_t": 33.0, "sfx": "whoosh", "text": "Kral bana bakıp kahkaha attı: Bir yumrukta tuzla buz olursun, surların dışına atın şunu!" },
-            { "raw_t": 45.0, "sfx": "bell", "text": "Surların dışında sürgün edilmiş gizemli bir kadın buldum! O da camdı, çatlaklarını altınla onarmıştı ve bana korkunç bir sır verdi!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu dünyada on yaşına girdiğin gün vücudun kalıcı olarak bir maddeye dönüşüyor: tahta, taş, demir, altın ya da elmas!"
+            },
+            {
+              "raw_t": 10.0,
+              "sfx": "",
+              "text": "Her maddenin bir dayanıklılık puanı var. Elmas Kral bin puanla herkesi eziyor, en zayıf maddeler ise sürgün ediliyor."
+            },
+            {
+              "raw_t": 21.0,
+              "sfx": "slam",
+              "text": "Doğum günümde meydanda bütün köy izlerken bedenim saydamlaştı! Güç puanım sadece üçtü: Cam! En kırılgan madde!"
+            },
+            {
+              "raw_t": 33.0,
+              "sfx": "whoosh",
+              "text": "Kral bana bakıp kahkaha attı: Bir yumrukta tuzla buz olursun, surların dışına atın şunu!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Kral bana bakıp kahkaha attı:"
+                },
+                {
+                  "role": "villain",
+                  "mood": "shout",
+                  "text": "Bir yumrukta tuzla buz olursun, surların dışına atın şunu!"
+                }
+              ]
+            },
+            {
+              "raw_t": 45.0,
+              "sfx": "bell",
+              "text": "Surların dışında sürgün edilmiş gizemli bir kadın buldum! O da camdı, çatlaklarını altınla onarmıştı ve bana korkunç bir sır verdi!"
+            }
           ]
         },
         {
@@ -732,14 +2247,66 @@
           "badge_text": "PART 2 | CAMIN GİZLİ GÜCÜ: IŞIK!",
           "yt_title": "Cam Çocuğun Elması Kırabilecek Gizli Gücü! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Sürgündeki cam kadın bana sırrı öğretti: Cam darbe yemez ama ışığı büküp lazer gibi yakabilir! Ama Kral düelloyu gece yarısına aldı!\nPart 1 profilde! Final saat 22:00'de yayında!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "fantastik"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "fantastik"
+          ],
           "tiktok_caption": "Cam ışığı odaklayıp elması bile kırabilir! Ama Kral düelloyu güneşsiz gece yarısına aldı! 😱🔥 (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet",
           "segments": [
-            { "raw_t": 60.0, "sfx": "whoosh", "text": "Kadın bana gülümsedi: Herkes camı zayıf sanır ama camın yapabildiği şeyi elmas bile yapamaz! Cam ışığı toplar ve yakar!" },
-            { "raw_t": 72.0, "sfx": "", "text": "Aylarca güneşin altında çalıştım. Her antrenmanda camım daha da berraklaştı, parmaklarımdan güneş ışığını demir eriten bir ışına çevirdim!" },
-            { "raw_t": 84.0, "sfx": "boom", "text": "Şehre geri dönüp Elmas Krala meydan okudum! Ama Kral planımı anladı ve gülerek korkunç bir tuzak kurdu!" },
-            { "raw_t": 96.0, "sfx": "slam", "text": "Düello tam gece yarısı yapılacak dedi! Gökyüzünde güneş yoktu, zifiri karanlıkta hiçbir ışığım olmayacaktı!" },
-            { "raw_t": 107.0, "sfx": "bell", "text": "Tam arenada pes etmek üzereyken en yakın arkadaşım öne çıktı! Onun maddesi tahtaydı... ve benim için kendi kolunu ateşe verdi!" }
+            {
+              "raw_t": 60.0,
+              "sfx": "whoosh",
+              "text": "Kadın bana gülümsedi: Herkes camı zayıf sanır ama camın yapabildiği şeyi elmas bile yapamaz! Cam ışığı toplar ve yakar!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "hook",
+                  "text": "Kadın bana gülümsedi:"
+                },
+                {
+                  "role": "woman",
+                  "mood": "suspense",
+                  "text": "Herkes camı zayıf sanır ama camın yapabildiği şeyi elmas bile yapamaz! Cam ışığı toplar ve yakar!"
+                }
+              ]
+            },
+            {
+              "raw_t": 72.0,
+              "sfx": "",
+              "text": "Aylarca güneşin altında çalıştım. Her antrenmanda camım daha da berraklaştı, parmaklarımdan güneş ışığını demir eriten bir ışına çevirdim!"
+            },
+            {
+              "raw_t": 84.0,
+              "sfx": "boom",
+              "text": "Şehre geri dönüp Elmas Krala meydan okudum! Ama Kral planımı anladı ve gülerek korkunç bir tuzak kurdu!"
+            },
+            {
+              "raw_t": 96.0,
+              "sfx": "slam",
+              "text": "Düello tam gece yarısı yapılacak! Gökyüzünde güneş yoktu, zifiri karanlıkta hiçbir ışığım olmayacaktı!",
+              "lines": [
+                {
+                  "role": "villain",
+                  "mood": "shock",
+                  "text": "Düello tam gece yarısı yapılacak!"
+                },
+                {
+                  "role": "male",
+                  "mood": "suspense",
+                  "text": "Gökyüzünde güneş yoktu, zifiri karanlıkta hiçbir ışığım olmayacaktı!"
+                }
+              ]
+            },
+            {
+              "raw_t": 107.0,
+              "sfx": "bell",
+              "text": "Tam arenada pes etmek üzereyken en yakın arkadaşım öne çıktı! Onun maddesi tahtaydı... ve benim için kendi kolunu ateşe verdi!"
+            }
           ]
         },
         {
@@ -750,17 +2317,46 @@
           "badge_text": "PART 3 - FİNAL | GÜÇ PUANIM 1001 OLDU!",
           "yt_title": "Cam Çocuk Elmas Kralı Tek Işınla Parçaladı! (Part 3 - FİNAL) #roblox #shorts",
           "yt_description": "Arkadaşımın alevi ve Kral'ın altın muhafızlarının parıltısı bedenimde toplandı! Güç puanım 3'ten 1001'e fırladı!\nEn sevdiğin madde hangisi? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "fantastik"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "fantastik"
+          ],
           "tiktok_caption": "Kralın bütün ışığını emip güç puanımı 1001 yaptım! Elmas Kral tuzla buz oldu! 🔥💎 (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 119.0, "sfx": "boom", "text": "Arkadaşımın alevi arenayı aydınlattı! Kral panikleyip altın muhafızlarına bütün meşaleleri yakıp bana saldırmalarını emretti!" },
-            { "raw_t": 131.0, "sfx": "whoosh", "text": "Yaptığı en büyük hata buydu! Meşaleler, altın zırhların parıltısı ve ay ışığının tamamı saydam bedenimde toplandı!" },
-            { "raw_t": 143.0, "sfx": "slam", "text": "Başımın üstündeki üç sayısı bir anda çıldırdı: yüz, beş yüz, dokuz yüz... ve tam bin bire fırladı!" },
-            { "raw_t": 155.0, "sfx": "boom", "text": "Ellerimi uzattım! Kör edici bir ışık huzmesi fırladı ve Elmas Kralın zırhını tek hamlede çatlatıp yere serdi!" },
-            { "raw_t": 167.0, "sfx": "", "text": "O gece bütün sürgünler şehre geri döndü! Sen hangi madde olmak isterdin? Yorumlara yaz ve takip et!" }
+            {
+              "raw_t": 119.0,
+              "sfx": "boom",
+              "text": "Arkadaşımın alevi arenayı aydınlattı! Kral panikleyip altın muhafızlarına bütün meşaleleri yakıp bana saldırmalarını emretti!"
+            },
+            {
+              "raw_t": 131.0,
+              "sfx": "whoosh",
+              "text": "Yaptığı en büyük hata buydu! Meşaleler, altın zırhların parıltısı ve ay ışığının tamamı saydam bedenimde toplandı!"
+            },
+            {
+              "raw_t": 143.0,
+              "sfx": "slam",
+              "text": "Başımın üstündeki üç sayısı bir anda çıldırdı: yüz, beş yüz, dokuz yüz... ve tam bin bire fırladı!"
+            },
+            {
+              "raw_t": 155.0,
+              "sfx": "boom",
+              "text": "Ellerimi uzattım! Kör edici bir ışık huzmesi fırladı ve Elmas Kralın zırhını tek hamlede çatlatıp yere serdi!"
+            },
+            {
+              "raw_t": 167.0,
+              "sfx": "",
+              "text": "O gece bütün sürgünler şehre geri döndü! Sen hangi madde olmak isterdin? Yorumlara yaz ve takip et!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "lying-hair-12",
@@ -778,14 +2374,42 @@
           "badge_text": "PART 1 | YALAN SÖYLEYİNCE SAÇIN UZUYO!",
           "yt_title": "Bu Dünyada Her Yalan Söylediğinde Saçın Uzuyor! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Her yalan söylediğinde saçın uzuyor ve asla kesilmiyor! Annem kasabanın en dürüst insanıydı... Ta ki rüzgâr peruğunu uçurana kadar!\nPart 2 saat 20:00'de yayında, kaçırmamak için abone ol!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "duygusal hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "duygusal hikaye"
+          ],
           "tiktok_caption": "Her yalanda saçın uzuyor! Annem en dürüst insandı ama rüzgâr peruğunu uçurdu! 😱💇‍♀️ (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu dünyada her yalan söylediğinde saçın birkaç santim uzuyor ve hiçbir makas o saçı kesemiyor!" },
-            { "raw_t": 10.0, "sfx": "", "text": "Bu yüzden yalancıların saçı yerlerde sürünüyor! Ama annemin saçları her zaman kısacık ve dümdüzdü. Kasabanın en dürüst insanıydı!" },
-            { "raw_t": 21.0, "sfx": "whoosh", "text": "Onunla hep gurur duydum. Ta ki bir akşam parkta şiddetli bir fırtına çıkıp her şeyi değiştirene kadar!" },
-            { "raw_t": 33.0, "sfx": "slam", "text": "Sert bir rüzgâr esti ve annemin kısa saçları bir anda başından uçup gitti! O bir peruktu!" },
-            { "raw_t": 44.0, "sfx": "boom", "text": "Peruğun altından metrelerce uzunlukta sarılı dev bir saç yığını döküldü! Annem yıllarca bana binlerce yalan söylemiş!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu dünyada her yalan söylediğinde saçın birkaç santim uzuyor ve hiçbir makas o saçı kesemiyor!"
+            },
+            {
+              "raw_t": 10.0,
+              "sfx": "",
+              "text": "Bu yüzden yalancıların saçı yerlerde sürünüyor! Ama annemin saçları her zaman kısacık ve dümdüzdü. Kasabanın en dürüst insanıydı!"
+            },
+            {
+              "raw_t": 21.0,
+              "sfx": "whoosh",
+              "text": "Onunla hep gurur duydum. Ta ki bir akşam parkta şiddetli bir fırtına çıkıp her şeyi değiştirene kadar!"
+            },
+            {
+              "raw_t": 33.0,
+              "sfx": "slam",
+              "text": "Sert bir rüzgâr esti ve annemin kısa saçları bir anda başından uçup gitti! O bir peruktu!"
+            },
+            {
+              "raw_t": 44.0,
+              "sfx": "boom",
+              "text": "Peruğun altından metrelerce uzunlukta sarılı dev bir saç yığını döküldü! Annem yıllarca bana binlerce yalan söylemiş!"
+            }
           ]
         },
         {
@@ -796,14 +2420,42 @@
           "badge_text": "PART 2 | KİLİTLİ KUTUDAKİ GERÇEK!",
           "yt_title": "Annem Neden Yıllarca Bana Yalan Söylemiş?! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Annemle konuşmayı kestim... Ama dolabındaki kilitli kutuyu açınca babamdan gelen bütün doğum günü kartlarını gördüm ve yıkıldım!\nPart 1 profilde! Final saat 22:00'de yayında!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "duygusal hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "duygusal hikaye"
+          ],
           "tiktok_caption": "Dolaptaki kilitli kutuyu açınca annemin bütün yalanlarının sebebini öğrendim! 😭✉️ (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet",
           "segments": [
-            { "raw_t": 56.0, "sfx": "whoosh", "text": "Koşup eve kapandım! Annem kapımın arkasından ağlayarak açıklama yapmak istedi ama ona bir daha güvenemezdim." },
-            { "raw_t": 67.0, "sfx": "", "text": "Ertesi gün evde kimse yokken annemin odasına girdim. Yatağının altında her zaman kilitli duran eski bir kutu buldum." },
-            { "raw_t": 78.0, "sfx": "bell", "text": "Kutuyu açtığımda nefesim kesildi! İçinde yıllardır uzaklarda çalışan babamın gönderdiği doğum günü kartlarının kopyaları vardı!" },
-            { "raw_t": 89.0, "sfx": "boom", "text": "Ama hepsinin el yazısı aynıydı... annemin yazısı! Babam bizi yıllar önce terk etmiş ve tek bir kart bile göndermemiş!" },
-            { "raw_t": 100.0, "sfx": "slam", "text": "Annem üzülmemem için her doğum günümde, her gece baban seni çok seviyor diye yalan söylemiş! Saçı benim için uzamış!" }
+            {
+              "raw_t": 56.0,
+              "sfx": "whoosh",
+              "text": "Koşup eve kapandım! Annem kapımın arkasından ağlayarak açıklama yapmak istedi ama ona bir daha güvenemezdim."
+            },
+            {
+              "raw_t": 67.0,
+              "sfx": "",
+              "text": "Ertesi gün evde kimse yokken annemin odasına girdim. Yatağının altında her zaman kilitli duran eski bir kutu buldum."
+            },
+            {
+              "raw_t": 78.0,
+              "sfx": "bell",
+              "text": "Kutuyu açtığımda nefesim kesildi! İçinde yıllardır uzaklarda çalışan babamın gönderdiği doğum günü kartlarının kopyaları vardı!"
+            },
+            {
+              "raw_t": 89.0,
+              "sfx": "boom",
+              "text": "Ama hepsinin el yazısı aynıydı... annemin yazısı! Babam bizi yıllar önce terk etmiş ve tek bir kart bile göndermemiş!"
+            },
+            {
+              "raw_t": 100.0,
+              "sfx": "slam",
+              "text": "Annem üzülmemem için her doğum günümde, her gece baban seni çok seviyor diye yalan söylemiş! Saçı benim için uzamış!"
+            }
           ]
         },
         {
@@ -814,17 +2466,58 @@
           "badge_text": "PART 3 - FİNAL | İLK BEYAZ YALANIM!",
           "yt_title": "Annemi Güldürmek İçin İlk Yalanımı Söyledim! (Part 3 - FİNAL) #roblox #shorts",
           "yt_description": "Annemin beni üzmemek için binlerce kez yalan söylediğini öğrenince ona sarıldım ve hayatımın ilk yalanını söyledim...\nSen olsan ne yapardın? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "duygusal hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "duygusal hikaye"
+          ],
           "tiktok_caption": "Annem beni üzmemek için yıllarca yalan söylemiş... Sonunda ilk yalanımı ben söyledim! ❤️😭 (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 112.0, "sfx": "whoosh", "text": "Gözyaşlarımı silip salona koştum! Annem peruğunu çıkarmış, yerlere kadar uzanan saçlarıyla sessizce ağlıyordu." },
-            { "raw_t": 123.0, "sfx": "", "text": "Koşup boynuna sımsıkı sarıldım. Bütün o yalanlar beni kırmamak içinmiş... Dünyanın en fedakâr insanıymış!" },
-            { "raw_t": 134.0, "sfx": "bell", "text": "Yüzüne baktım, gülümsedim ve hayatımın ilk beyaz yalanını söyledim: Anne, bu yeni uzun saçın gerçekten çok yakışmış!" },
-            { "raw_t": 145.0, "sfx": "boom", "text": "Tam o an benim saçım da birkaç santim uzadı! Annem gözleri yaşlı kahkaha attı ve ikimiz de gülmeye başladık." },
-            { "raw_t": 156.0, "sfx": "", "text": "Bazen bir yalan, en büyük sevginin kanıtıdır! Bu hikâye seni de duygulandırdı mı? Yorumlara yaz!" }
+            {
+              "raw_t": 112.0,
+              "sfx": "whoosh",
+              "text": "Gözyaşlarımı silip salona koştum! Annem peruğunu çıkarmış, yerlere kadar uzanan saçlarıyla sessizce ağlıyordu."
+            },
+            {
+              "raw_t": 123.0,
+              "sfx": "",
+              "text": "Koşup boynuna sımsıkı sarıldım. Bütün o yalanlar beni kırmamak içinmiş... Dünyanın en fedakâr insanıymış!"
+            },
+            {
+              "raw_t": 134.0,
+              "sfx": "bell",
+              "text": "Yüzüne baktım, gülümsedim ve hayatımın ilk beyaz yalanını söyledim: Anne, bu yeni uzun saçın gerçekten çok yakışmış!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "tender",
+                  "text": "Yüzüne baktım, gülümsedim ve hayatımın ilk beyaz yalanını söyledim:"
+                },
+                {
+                  "role": "male",
+                  "mood": "happy",
+                  "text": "Anne, bu yeni uzun saçın gerçekten çok yakışmış!"
+                }
+              ]
+            },
+            {
+              "raw_t": 145.0,
+              "sfx": "boom",
+              "text": "Tam o an benim saçım da birkaç santim uzadı! Annem gözleri yaşlı kahkaha attı ve ikimiz de gülmeye başladık."
+            },
+            {
+              "raw_t": 156.0,
+              "sfx": "",
+              "text": "Bazen bir yalan, en büyük sevginin kanıtıdır! Bu hikâye seni de duygulandırdı mı? Yorumlara yaz!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "bless-you-13",
@@ -842,14 +2535,42 @@
           "badge_text": "PART 1 | RASTGELE ÇOK YAŞA BAĞIRIYORUM!",
           "yt_title": "Hoşlandığın Kişi Hapşırınca Bağırmak Zorundasın! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Bu kasabada hoşlandığın kişi nerede hapşırırsa hapşırsın anında 'Çok yaşa!' diye bağırmak zorundasın! Bütün okul benimle dalga geçiyor...\nPart 2 saat 20:00'de yayında, kaçırmamak için abone ol!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "komik hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "komik hikaye"
+          ],
           "tiktok_caption": "Hoşlandığın kişi nerede hapşırırsa hapşırsın 'ÇOK YAŞA!' diye bağırmak zorundasın! 😂🤧 (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu kasabada hoşlandığın kişi kasabanın öbür ucunda bile hapşırsa anında Çok Yaşa diye bağırmak zorundasın!" },
-            { "raw_t": 10.0, "sfx": "", "text": "Bunu asla tutamıyorsun! Sinemada, kütüphanede, hatta gecenin üçünde bile sesin bütün mahalleyi inletiyor." },
-            { "raw_t": 21.0, "sfx": "whoosh", "text": "Ben iki yıldır sınıfın en popüler kızı Maya'dan hoşlanıyorum ama kimse bilmiyor. Sadece rastgele anlarda bağırıp rezil oluyorum!" },
-            { "raw_t": 33.0, "sfx": "slam", "text": "Dün matematik dersinde çıt çıkmıyorken bir anda ÇOK YAŞA diye bağırdım! Bütün sınıf kahkahadan kırıldı!" },
-            { "raw_t": 44.0, "sfx": "bell", "text": "Ama asıl felaket cuma günüydü! Hem yılın en sessiz final sınavı vardı, hem de kasabada Çiçek Festivali başlıyordu!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu kasabada hoşlandığın kişi kasabanın öbür ucunda bile hapşırsa anında Çok Yaşa diye bağırmak zorundasın!"
+            },
+            {
+              "raw_t": 10.0,
+              "sfx": "",
+              "text": "Bunu asla tutamıyorsun! Sinemada, kütüphanede, hatta gecenin üçünde bile sesin bütün mahalleyi inletiyor."
+            },
+            {
+              "raw_t": 21.0,
+              "sfx": "whoosh",
+              "text": "Ben iki yıldır sınıfın en popüler kızı Maya'dan hoşlanıyorum ama kimse bilmiyor. Sadece rastgele anlarda bağırıp rezil oluyorum!"
+            },
+            {
+              "raw_t": 33.0,
+              "sfx": "slam",
+              "text": "Dün matematik dersinde çıt çıkmıyorken bir anda ÇOK YAŞA diye bağırdım! Bütün sınıf kahkahadan kırıldı!"
+            },
+            {
+              "raw_t": 44.0,
+              "sfx": "bell",
+              "text": "Ama asıl felaket cuma günüydü! Hem yılın en sessiz final sınavı vardı, hem de kasabada Çiçek Festivali başlıyordu!"
+            }
           ]
         },
         {
@@ -860,14 +2581,59 @@
           "badge_text": "PART 2 | SINAVDA 3 KEZ ÜST ÜSTE!",
           "yt_title": "Final Sınavında 3 Kez Çok Yaşa Diye Bağırdım! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Çiçek Festivali yüzünden polenler her yerde! Sınavda tek ses çıkarırsam kalacağım... Ve tam o an 3 kez üst üste bağırdım!\nPart 1 profilde! Final saat 22:00'de yayında!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "komik hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "komik hikaye"
+          ],
           "tiktok_caption": "En sessiz sınavda 3 kez üst üste ÇOK YAŞA diye bağırıp sınavdan atıldım! 😱🤧 (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet",
           "segments": [
-            { "raw_t": 57.0, "sfx": "whoosh", "text": "Sınav salonuna girdiğimde öğretmen uyardı: En ufak bir ses çıkaranı sınavdan atarım! Kalbim yerinden çıkacaktı." },
-            { "raw_t": 68.0, "sfx": "", "text": "İlk kırk dakika mükemmel geçti. Maya'nın polen alerjisi vardır diye dua ediyordum ki birden boğazım kasıldı!" },
-            { "raw_t": 79.0, "sfx": "slam", "text": "ÇOK YAŞA! Bütün salon bana döndü! Tam özür dileyecekken iki saniye sonra bir daha: ÇOK YAŞA! Ve bir daha: ÇOK YAŞA!" },
-            { "raw_t": 91.0, "sfx": "boom", "text": "Öğretmen kâğıdımı yırtıp beni dışarı attı! Koridorda başımı ellerimin arasına alıp oturdum. Hayatım bitmişti." },
-            { "raw_t": 102.0, "sfx": "bell", "text": "Tam o sırada arkamdan bir ayak sesi geldi! Kafamı kaldırdığımda karşımda Maya duruyordu... ve elinde bir demet çiçek vardı!" }
+            {
+              "raw_t": 57.0,
+              "sfx": "whoosh",
+              "text": "Sınav salonuna girdiğimde öğretmen uyardı: En ufak bir ses çıkaranı sınavdan atarım! Kalbim yerinden çıkacaktı.",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "hook",
+                  "text": "Sınav salonuna girdiğimde öğretmen uyardı:"
+                },
+                {
+                  "role": "villain",
+                  "mood": "shout",
+                  "text": "En ufak bir ses çıkaranı sınavdan atarım!"
+                },
+                {
+                  "role": "male",
+                  "mood": "suspense",
+                  "text": "Kalbim yerinden çıkacaktı."
+                }
+              ]
+            },
+            {
+              "raw_t": 68.0,
+              "sfx": "",
+              "text": "İlk kırk dakika mükemmel geçti. Maya'nın polen alerjisi vardır diye dua ediyordum ki birden boğazım kasıldı!"
+            },
+            {
+              "raw_t": 79.0,
+              "sfx": "slam",
+              "text": "ÇOK YAŞA! Bütün salon bana döndü! Tam özür dileyecekken iki saniye sonra bir daha: ÇOK YAŞA! Ve bir daha: ÇOK YAŞA!"
+            },
+            {
+              "raw_t": 91.0,
+              "sfx": "boom",
+              "text": "Öğretmen kâğıdımı yırtıp beni dışarı attı! Koridorda başımı ellerimin arasına alıp oturdum. Hayatım bitmişti."
+            },
+            {
+              "raw_t": 102.0,
+              "sfx": "bell",
+              "text": "Tam o sırada arkamdan bir ayak sesi geldi! Kafamı kaldırdığımda karşımda Maya duruyordu... ve elinde bir demet çiçek vardı!"
+            }
           ]
         },
         {
@@ -878,17 +2644,87 @@
           "badge_text": "PART 3 - FİNAL | MAYA'NIN ALERJİSİ YOKMUŞ!",
           "yt_title": "Maya'nın Hiç Alerjisi Yokmuş! Gerçek Şoke Etti! (Part 3 - FİNAL) #roblox #shorts",
           "yt_description": "Meğer Maya'nın polen alerjisi hiç yokmuş! İki yıldır sadece benim sesimi duymak için bilerek sahte hapşırıyormuş!\nBu ters köşeyi bekliyor muydun? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "komik hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "komik hikaye"
+          ],
           "tiktok_caption": "Meğer Maya'nın hiç alerjisi yokmuş, sadece beni duymak için bilerek hapşırıyormuş! 😂❤️ (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 114.0, "sfx": "whoosh", "text": "Maya gülümseyerek yanıma oturdu: Sınavın için özür dilerim, bu sefer biraz fazla abarttım sanırım dedi!" },
-            { "raw_t": 125.0, "sfx": "", "text": "Şaşkınlıkla baktım: Çiçek alerjin yüzünden senin suçun değil dedim. Maya kahkaha atıp burnunu çiçeklere gömdü!" },
-            { "raw_t": 136.0, "sfx": "boom", "text": "Benim hiç alerjim yok ki dedi! İki yıldır sadece sesini duymak için bilerek hapşırıyorum! Kulaklarım kıpkırmızı oldu!" },
-            { "raw_t": 148.0, "sfx": "bell", "text": "Sonra gözlerime bakıp bilerek küçük bir hapşırık yaptı: Hapşu! Ben de bu kez gülerek fısıldadım: Çok yaşa!" },
-            { "raw_t": 159.0, "sfx": "", "text": "Böyle tatlı bir ters köşeyi bekliyor muydun? Yorumlara yaz, yarınki dev final hikâyesini kaçırma!" }
+            {
+              "raw_t": 114.0,
+              "sfx": "whoosh",
+              "text": "Maya gülümseyerek yanıma oturdu: Sınavın için özür dilerim, bu sefer biraz fazla abarttım sanırım!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "hook",
+                  "text": "Maya gülümseyerek yanıma oturdu:"
+                },
+                {
+                  "role": "girl",
+                  "mood": "happy",
+                  "text": "Sınavın için özür dilerim, bu sefer biraz fazla abarttım sanırım!"
+                }
+              ]
+            },
+            {
+              "raw_t": 125.0,
+              "sfx": "",
+              "text": "Şaşkınlıkla baktım: Çiçek alerjin yüzünden senin suçun değil dedim. Maya kahkaha atıp burnunu çiçeklere gömdü!"
+            },
+            {
+              "raw_t": 136.0,
+              "sfx": "boom",
+              "text": "Benim hiç alerjim yok ki! İki yıldır sadece sesini duymak için bilerek hapşırıyorum! Kulaklarım kıpkırmızı oldu!",
+              "lines": [
+                {
+                  "role": "girl",
+                  "mood": "happy",
+                  "text": "Benim hiç alerjim yok ki! İki yıldır sadece sesini duymak için bilerek hapşırıyorum!"
+                },
+                {
+                  "role": "male",
+                  "mood": "emotional",
+                  "text": "Kulaklarım kıpkırmızı oldu!"
+                }
+              ]
+            },
+            {
+              "raw_t": 148.0,
+              "sfx": "bell",
+              "text": "Sonra gözlerime bakıp bilerek küçük bir hapşırık yaptı: Hapşu! Ben de bu kez gülerek fısıldadım: Çok yaşa!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "nar_a",
+                  "text": "Sonra gözlerime bakıp bilerek küçük bir hapşırık yaptı:"
+                },
+                {
+                  "role": "girl",
+                  "mood": "happy",
+                  "text": "Hapşu!"
+                },
+                {
+                  "role": "male",
+                  "mood": "tender",
+                  "text": "Ben de bu kez gülerek fısıldadım: Çok yaşa!"
+                }
+              ]
+            },
+            {
+              "raw_t": 159.0,
+              "sfx": "",
+              "text": "Böyle tatlı bir ters köşeyi bekliyor muydun? Yorumlara yaz, yarınki dev final hikâyesini kaçırma!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     },
     {
       "story_id": "million-blinks-14",
@@ -906,15 +2742,64 @@
           "badge_text": "PART 1 | SADECE 1 MİLYON GÖZ KIRPMA!",
           "yt_title": "Herkesin Sadece 1 Milyon Göz Kırpma Hakkı Var! (Part 1) #roblox #hikaye #shorts",
           "yt_description": "Göz kırpma sayacın sıfıra inince gözlerin sonsuza kadar kapanıyor! Babaannemin sadece 1 göz kırpması kalmıştı ve beni görmek için saklıyordu...\nPart 2 saat 20:00'de yayında, kaçırmamak için abone ol!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 1", "duygusal hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 1",
+            "duygusal hikaye"
+          ],
           "tiktok_caption": "Sadece 1 milyon göz kırpma hakkın var, sıfırda gözlerin sonsuza kadar kapanıyor! 😱👁️ (Part 1) Part 2 saat 20:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part1 #keşfet",
           "segments": [
-            { "raw_t": 0.0, "sfx": "boom", "text": "Bu dünyada herkes sadece bir milyon göz kırpma hakkıyla doğuyor! Sayacın sıfıra inince gözlerin sonsuza kadar kapanıyor!" },
-            { "raw_t": 11.0, "sfx": "", "text": "Zenginler göz kırpmamak için özel damlalar alıp hava atıyor, fakirler ise her göz kırpışında yaşlanıp karanlığa yaklaşıyor." },
-            { "raw_t": 23.0, "sfx": "whoosh", "text": "Benim henüz dokuz yüz bin hakkım vardı. Ama beni büyüten babaannemin alnındaki sayaç korkunç bir rakam gösteriyordu: sadece bir!" },
-            { "raw_t": 35.0, "sfx": "", "text": "Babaannem haftalardır gözlerini kapalı tutuyordu. O son bir kırpışını tek bir gün için saklıyordu: benim doğum günüm!" },
-            { "raw_t": 48.0, "sfx": "bell", "text": "Doğum günümde yanına oturdum. Gözlerini yavaşça açıp yüzüme baktı... ve benden çok garip bir şey istedi:" },
-            { "raw_t": 60.0, "sfx": "slam", "text": "Gülümsedi ve fısıldadı: Haydi oğlum, bana tek gözünü kırp! Ama bunun unutulmuş gizli bir kuralı tetikleyeceğini bilmiyordum!" }
+            {
+              "raw_t": 0.0,
+              "sfx": "boom",
+              "text": "Bu dünyada herkes sadece bir milyon göz kırpma hakkıyla doğuyor! Sayacın sıfıra inince gözlerin sonsuza kadar kapanıyor!"
+            },
+            {
+              "raw_t": 11.0,
+              "sfx": "",
+              "text": "Zenginler göz kırpmamak için özel damlalar alıp hava atıyor, fakirler ise her göz kırpışında yaşlanıp karanlığa yaklaşıyor."
+            },
+            {
+              "raw_t": 23.0,
+              "sfx": "whoosh",
+              "text": "Benim henüz dokuz yüz bin hakkım vardı. Ama beni büyüten babaannemin alnındaki sayaç korkunç bir rakam gösteriyordu: sadece bir!"
+            },
+            {
+              "raw_t": 35.0,
+              "sfx": "",
+              "text": "Babaannem haftalardır gözlerini kapalı tutuyordu. O son bir kırpışını tek bir gün için saklıyordu: benim doğum günüm!"
+            },
+            {
+              "raw_t": 48.0,
+              "sfx": "bell",
+              "text": "Doğum günümde yanına oturdum. Gözlerini yavaşça açıp yüzüme baktı... ve benden çok garip bir şey istedi:"
+            },
+            {
+              "raw_t": 60.0,
+              "sfx": "slam",
+              "text": "Gülümsedi ve fısıldadı: Haydi oğlum, bana tek gözünü kırp! Ama bunun unutulmuş gizli bir kuralı tetikleyeceğini bilmiyordum!",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "tender",
+                  "text": "Gülümsedi ve fısıldadı:"
+                },
+                {
+                  "role": "elder_female",
+                  "mood": "tender",
+                  "text": "Haydi oğlum, bana tek gözünü kırp!"
+                },
+                {
+                  "role": "male",
+                  "mood": "suspense",
+                  "text": "Ama bunun unutulmuş gizli bir kuralı tetikleyeceğini bilmiyordum!"
+                }
+              ]
+            }
           ]
         },
         {
@@ -925,15 +2810,59 @@
           "badge_text": "PART 2 | GİZLİ GÖZ KIRPMA TRANSFERİ!",
           "yt_title": "Babaanneme Göz Kırptım ve Mucize Gerçekleşti! (Part 2) #roblox #hikaye #shorts",
           "yt_description": "Tek göz kırpmak unutulmuş 'Göz Kırpma Paylaşımı' kuralını açtı! Haklarımın yarısı babaanneme geçti! Ama zenginler bunu yasaklamak istedi!\nPart 1 profilde! Final saat 22:00'de yayında!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "part 2", "duygusal hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "part 2",
+            "duygusal hikaye"
+          ],
           "tiktok_caption": "Göz kırpma paylaşımı sırrı ortaya çıktı! 500 bin hakkım babaanneme geçti ama zenginler öfkelendi! 😱✨ (Part 2) Final saat 22:00'de! Kaynak: TeamDeam #roblox #hikaye #inthistown #part2 #keşfet",
           "segments": [
-            { "raw_t": 73.0, "sfx": "boom", "text": "Babaanneme gülümseyip tek gözümü kırptım! O an odada parlak altın bir ışık patladı ve ikimizin de sayaçları değişti!" },
-            { "raw_t": 85.0, "sfx": "", "text": "Benim sayacım dört yüz elli bine indi, babaannemin sayacı ise bir anda dört yüz elli bine fırladı! İkimiz de ağlayarak sarıldık!" },
-            { "raw_t": 97.0, "sfx": "whoosh", "text": "Meğer yüz yıl önce birine sevgiyle tek göz kırparsan haklarının yarısını paylaşabiliyormuşsun! Ama zenginler bu sırrı silmiş!" },
-            { "raw_t": 110.0, "sfx": "slam", "text": "Ertesi gün haber kasabaya yayılınca göz damlası satan zenginler paniğe kapıldı! Meydana muhafızları gönderdiler!" },
-            { "raw_t": 122.0, "sfx": "", "text": "Tek göz kırpmak bugünden itibaren yasaktır diye bağırdılar! Babaannemle beni tutuklamak için etrafımızı sardılar!" },
-            { "raw_t": 134.0, "sfx": "bell", "text": "Ama babaannem geri adım atmadı! Bütün kasabanın önünde elini kaldırdı ve hayatının en cesur hareketini yaptı!" }
+            {
+              "raw_t": 73.0,
+              "sfx": "boom",
+              "text": "Babaanneme gülümseyip tek gözümü kırptım! O an odada parlak altın bir ışık patladı ve ikimizin de sayaçları değişti!"
+            },
+            {
+              "raw_t": 85.0,
+              "sfx": "",
+              "text": "Benim sayacım dört yüz elli bine indi, babaannemin sayacı ise bir anda dört yüz elli bine fırladı! İkimiz de ağlayarak sarıldık!"
+            },
+            {
+              "raw_t": 97.0,
+              "sfx": "whoosh",
+              "text": "Meğer yüz yıl önce birine sevgiyle tek göz kırparsan haklarının yarısını paylaşabiliyormuşsun! Ama zenginler bu sırrı silmiş!"
+            },
+            {
+              "raw_t": 110.0,
+              "sfx": "slam",
+              "text": "Ertesi gün haber kasabaya yayılınca göz damlası satan zenginler paniğe kapıldı! Meydana muhafızları gönderdiler!"
+            },
+            {
+              "raw_t": 122.0,
+              "sfx": "",
+              "text": "Tek göz kırpmak bugünden itibaren yasaktır! Babaannemle beni tutuklamak için etrafımızı sardılar!",
+              "lines": [
+                {
+                  "role": "villain",
+                  "mood": "shout",
+                  "text": "Tek göz kırpmak bugünden itibaren yasaktır!"
+                },
+                {
+                  "role": "male",
+                  "mood": "shock",
+                  "text": "Babaannemle beni tutuklamak için etrafımızı sardılar!"
+                }
+              ]
+            },
+            {
+              "raw_t": 134.0,
+              "sfx": "bell",
+              "text": "Ama babaannem geri adım atmadı! Bütün kasabanın önünde elini kaldırdı ve hayatının en cesur hareketini yaptı!"
+            }
           ]
         },
         {
@@ -944,18 +2873,68 @@
           "badge_text": "PART 3 - FİNAL | BÜTÜN KASABA GÖZ KIRPTI!",
           "yt_title": "Bütün Kasaba Göz Kırpıp Zenginleri Yendi! (Part 3 - FİNAL) #roblox #shorts",
           "yt_description": "Babaannem yaşlı bir adama tek göz kırptı, sonra bütün meydan birbirine göz kırpmaya başladı! Altın ışık bütün kasabayı sardı!\n2 haftalık seriden en çok hangisini sevdin? Yorumlara yaz!\n\nOrijinal hikâye: TeamDeam\n#roblox #inthistown #hikaye #türkçedublaj #shorts #keşfet",
-          "yt_tags": ["roblox", "in this town", "roblox hikaye", "türkçe dublaj", "shorts", "final", "duygusal hikaye"],
+          "yt_tags": [
+            "roblox",
+            "in this town",
+            "roblox hikaye",
+            "türkçe dublaj",
+            "shorts",
+            "final",
+            "duygusal hikaye"
+          ],
           "tiktok_caption": "Bütün kasaba birbirine tek göz kırpıp hakkını paylaştı! Zenginlerin düzeni çöktü! 🔥❤️ (Part 3 - FİNAL) Kaynak: TeamDeam #roblox #hikaye #inthistown #part3 #final #keşfet",
           "segments": [
-            { "raw_t": 146.0, "sfx": "whoosh", "text": "Babaannem hemen önündeki görme hakkı bitmek üzere olan yaşlı adama dönüp gülümsedi ve tek gözünü kırptı!" },
-            { "raw_t": 158.0, "sfx": "boom", "text": "Altın ışık meydanı aydınlattı! Adamın sayacı iki yüz binin üstüne çıktı! Bunu gören gençler hemen anne babalarına göz kırptı!" },
-            { "raw_t": 170.0, "sfx": "slam", "text": "Bir dakika içinde bütün kasaba birbirine göz kırpmaya başladı! Altın ışıklar gökyüzüne yükseldi, muhafızlar bile şaşkınlıkla izledi!" },
-            { "raw_t": 182.0, "sfx": "", "text": "Artık kimsenin zenginlerin pahalı damlalarına ihtiyacı kalmamıştı! Göz kırpma korkusu o gün sonsuza kadar bitti!" },
-            { "raw_t": 194.0, "sfx": "bell", "text": "Babaannem elimi sıktı: Gördün mü, paylaştıkça azalan tek şey korkudur dedi. O gece bütün kasaba rahatça uyudu." },
-            { "raw_t": 206.0, "sfx": "", "text": "Sen kiminle göz kırpma hakkını paylaşırdın? Yorumlara yaz ve yeni hikâyeler için takip etmeyi unutma!" }
+            {
+              "raw_t": 146.0,
+              "sfx": "whoosh",
+              "text": "Babaannem hemen önündeki görme hakkı bitmek üzere olan yaşlı adama dönüp gülümsedi ve tek gözünü kırptı!"
+            },
+            {
+              "raw_t": 158.0,
+              "sfx": "boom",
+              "text": "Altın ışık meydanı aydınlattı! Adamın sayacı iki yüz binin üstüne çıktı! Bunu gören gençler hemen anne babalarına göz kırptı!"
+            },
+            {
+              "raw_t": 170.0,
+              "sfx": "slam",
+              "text": "Bir dakika içinde bütün kasaba birbirine göz kırpmaya başladı! Altın ışıklar gökyüzüne yükseldi, muhafızlar bile şaşkınlıkla izledi!"
+            },
+            {
+              "raw_t": 182.0,
+              "sfx": "",
+              "text": "Artık kimsenin zenginlerin pahalı damlalarına ihtiyacı kalmamıştı! Göz kırpma korkusu o gün sonsuza kadar bitti!"
+            },
+            {
+              "raw_t": 194.0,
+              "sfx": "bell",
+              "text": "Babaannem elimi sıktı: Gördün mü, paylaştıkça azalan tek şey korkudur. O gece bütün kasaba rahatça uyudu.",
+              "lines": [
+                {
+                  "role": "male",
+                  "mood": "emotional",
+                  "text": "Babaannem elimi sıktı:"
+                },
+                {
+                  "role": "elder_female",
+                  "mood": "emotional",
+                  "text": "Gördün mü, paylaştıkça azalan tek şey korkudur."
+                },
+                {
+                  "role": "male",
+                  "mood": "tender",
+                  "text": "O gece bütün kasaba rahatça uyudu."
+                }
+              ]
+            },
+            {
+              "raw_t": 206.0,
+              "sfx": "",
+              "text": "Sen kiminle göz kırpma hakkını paylaşırdın? Yorumlara yaz ve yeni hikâyeler için takip etmeyi unutma!"
+            }
           ]
         }
-      ]
+      ],
+      "narrator_voice": "male"
     }
   ]
 }
