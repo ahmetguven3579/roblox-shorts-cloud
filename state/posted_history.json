@@ -7,7 +7,8 @@
     "story_id": "tuckaway-01",
     "video_id": "xUeKw0O1MVk",
     "posted_parts": [
-      1
+      1,
+      2
     ]
   },
   "history": [
@@ -29,6 +30,21 @@
           "attempt": "01a2bf25-4ee7-714a-f539-e8bce1de1e16",
           "id": "01a2bf25-4ee7-714a-f539-e8bce1de1e16",
           "request_id": "01a2bf25-4ee7-714a-f539-e8bce1de1e16",
+          "status": "success"
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "story_id": "tuckaway-01",
+      "part": 2,
+      "video_id": "xUeKw0O1MVk",
+      "title": "Kapıyı 3 Kez Kibar Kibar Çalan Canavar! (Part 2) #roblox #hikaye #shorts",
+      "results": {
+        "zapier_unified": {
+          "attempt": "01a2bf4e-b061-221c-206c-570c2517f2a0",
+          "id": "01a2bf4e-b061-221c-206c-570c2517f2a0",
+          "request_id": "01a2bf4e-b061-221c-206c-570c2517f2a0",
           "status": "success"
         }
       }
