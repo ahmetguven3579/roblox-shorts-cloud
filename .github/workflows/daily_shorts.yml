@@ -1,12 +1,6 @@
 name: Daily Roblox Shorts (TR Dub)
 
 on:
-  schedule:
-    # Europe/Istanbul is UTC+3 year-round (no DST); off-peak :43 avoids GitHub :00 cron backlog
-    - cron: '2 8 29 12 *' # One-time live test 29 Dec 11:02 TR -> Part 1
-    - cron: '43 14 * * *' # 17:43 TR -> publishes ~17:50-18:00 TR -> Part 1
-    - cron: '43 16 * * *' # 19:43 TR -> publishes ~19:50-20:00 TR -> Part 2
-    - cron: '43 18 * * *' # 21:43 TR -> publishes ~21:50-22:00 TR -> Part 3 (FİNAL)
   workflow_dispatch:
     inputs:
       part:
