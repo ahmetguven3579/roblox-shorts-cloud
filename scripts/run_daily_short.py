@@ -165,6 +165,7 @@ def determine_part() -> int:
         return int(override)
     sched = os.environ.get("GITHUB_EVENT_SCHEDULE", "").strip()
     sched_map = {
+        "2 8 29 12 *": 1,
         "43 14 * * *": 1,
         "43 16 * * *": 2,
         "43 18 * * *": 3,
@@ -709,10 +710,28 @@ def render_outputs(
 
 def main() -> None:
     BUILD_DIR.mkdir(parents=True, exist_ok=True)
+    (BUILD_DIR / "skip.txt").unlink(missing_ok=True)
     queue = load_json(QUEUE_FILE, {"stories": []})
     state = load_json(STATE_FILE, {"used_video_ids": [], "used_story_ids": [], "current_story": None, "history": []})
     part_num = determine_part()
     dry_run = os.environ.get("DRY_RUN", "false").strip().lower() == "true"
+
+    part_override = os.environ.get("PART_OVERRIDE", "auto").strip().lower()
+    sched = os.environ.get("GITHUB_EVENT_SCHEDULE", "").strip()
+    today_tr = dt.datetime.now(ZoneInfo("Europe/Istanbul")).strftime("%Y-%m-%d")
+    today_posted = [
+        h for h in state.get("history", [])
+        if h.get("date") == today_tr and h.get("story_id")
+    ]
+    if not dry_run and part_override not in {"1", "2", "3"}:
+        if len(today_posted) >= 3:
+            (BUILD_DIR / "skip.txt").write_text("already-posted-3-today\n", encoding="utf-8")
+            print(f"Skipping scheduled run: already posted {len(today_posted)} parts on {today_tr}.", flush=True)
+            return
+        if sched in {"2 8 29 12 *", "43 14 * * *", "0 15 * * *"} and len(today_posted) >= 1:
+            (BUILD_DIR / "skip.txt").write_text("part-1-already-posted-today\n", encoding="utf-8")
+            print(f"Skipping Part-1 scheduled slot: Part 1 already posted earlier on {today_tr}.", flush=True)
+            return
 
     story, part_plan = pick_story_and_part(queue, state, part_num)
     print(
