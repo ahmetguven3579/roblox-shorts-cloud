@@ -45,19 +45,35 @@ SESSION.headers.update({"User-Agent": "roblox-shorts-cloud-comic-builder/1.0"})
 
 
 def fetch_text(url: str, timeout: int = 25) -> str:
-    r = SESSION.get(url, timeout=timeout)
-    r.raise_for_status()
-    return r.text
+    last_err: Exception | None = None
+    for attempt in range(4):
+        try:
+            headers = {"Connection": "close"} if attempt > 0 else {}
+            r = SESSION.get(url, timeout=timeout, headers=headers)
+            r.raise_for_status()
+            return r.text
+        except Exception as exc:
+            last_err = exc
+            time.sleep(1.5 * (attempt + 1))
+    raise last_err  # type: ignore[misc]
 
 
 def download_file(url: str, dest: Path, timeout: int = 60) -> Path:
-    with SESSION.get(url, stream=True, timeout=timeout) as r:
-        r.raise_for_status()
-        with open(dest, "wb") as fh:
-            for chunk in r.iter_content(chunk_size=256 * 1024):
-                if chunk:
-                    fh.write(chunk)
-    return dest
+    last_err: Exception | None = None
+    for attempt in range(4):
+        try:
+            headers = {"Connection": "close"} if attempt > 0 else {}
+            with SESSION.get(url, stream=True, timeout=timeout, headers=headers) as r:
+                r.raise_for_status()
+                with open(dest, "wb") as fh:
+                    for chunk in r.iter_content(chunk_size=256 * 1024):
+                        if chunk:
+                            fh.write(chunk)
+            return dest
+        except Exception as exc:
+            last_err = exc
+            time.sleep(1.5 * (attempt + 1))
+    raise last_err  # type: ignore[misc]
 
 
 def list_all_episodes() -> list[str]:
