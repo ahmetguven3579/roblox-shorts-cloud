@@ -1,9 +1,16 @@
 {
   "used_video_ids": [
-    "CB2aoMPP2dU"
+    "CB2aoMPP2dU",
+    "xUeKw0O1MVk"
   ],
   "used_story_ids": [],
-  "current_story": null,
+  "current_story": {
+    "story_id": "tuckaway-01",
+    "video_id": "xUeKw0O1MVk",
+    "posted_parts": [
+      1
+    ]
+  },
   "history": [
     {
       "date": "2026-12-28",
@@ -11,6 +18,21 @@
       "title": "Bu Dünyada Noel Baba'yı Görürsen Elfe Dönüşürsün!",
       "youtube_url": "https://www.youtube.com/watch?v=YFhGxgKqvto",
       "buffer_post_id": "6b323f4d6efb08fe390c0d34"
+    },
+    {
+      "date": "2026-12-29",
+      "story_id": "tuckaway-01",
+      "part": 1,
+      "video_id": "xUeKw0O1MVk",
+      "title": "Bu Kasabada Kimsenin Dışarı Çıkmasına İzin Yok! (Part 1) #roblox #hikaye #shorts",
+      "results": {
+        "zapier_unified": {
+          "attempt": "01a2c0fd-671f-86f5-1d55-ff1848f5e0ef",
+          "id": "01a2c0fd-671f-86f5-1d55-ff1848f5e0ef",
+          "request_id": "01a2c0fd-671f-86f5-1d55-ff1848f5e0ef",
+          "status": "success"
+        }
+      }
     }
   ]
 }
