@@ -1,0 +1,47 @@
+name: Publish Midnight Comic Short (YouTube Direct API)
+
+on:
+  schedule:
+    # 20:45 UTC = 23:45 Europe/Istanbul (lands right around 00:00 TR midnight with zero Zapier tasks)
+    - cron: '45 20 * * *'
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'Optional Day number (1-14)'
+        required: false
+        default: ''
+        type: string
+      date_key:
+        description: 'Optional YYYY-MM-DD date override'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  publish-comic-youtube:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install YouTube API client
+        run: python -m pip install --quiet google-api-python-client google-auth requests
+
+      - name: Publish 9-page Turkish comic Short directly to YouTube
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          DAY_NUM: ${{ inputs.day }}
+          DATE_KEY: ${{ inputs.date_key }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/publish_comic_youtube.py
