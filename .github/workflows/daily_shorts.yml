@@ -2,10 +2,10 @@ name: Daily Roblox Shorts (TR Dub)
 
 on:
   schedule:
-    # Europe/Istanbul is UTC+3 year-round (no DST)
-    - cron: '0 15 * * *' # 18:00 TR -> Part 1
-    - cron: '0 17 * * *' # 20:00 TR -> Part 2
-    - cron: '0 19 * * *' # 22:00 TR -> Part 3 (FİNAL)
+    # Europe/Istanbul is UTC+3 year-round (no DST); off-peak :43 avoids GitHub :00 cron backlog
+    - cron: '43 14 * * *' # 17:43 TR -> publishes ~17:50-18:00 TR -> Part 1
+    - cron: '43 16 * * *' # 19:43 TR -> publishes ~19:50-20:00 TR -> Part 2
+    - cron: '43 18 * * *' # 21:43 TR -> publishes ~21:50-22:00 TR -> Part 3 (FİNAL)
   workflow_dispatch:
     inputs:
       part:
@@ -88,7 +88,7 @@ jobs:
           if ! gh release view "$TAG" >/dev/null 2>&1; then
             gh release create "$TAG" --title "Latest Short Media" --notes "Rolling release used by Zapier/Buffer automation." --latest=false
           fi
-          for old in $(gh release view "$TAG" --json assets --jq '.assets[].name' 2>/dev/null || true); do
+          for old in $(gh release view "$TAG" --json assets --jq '.assets | sort_by(.createdAt) | if length > 10 then .[:-10][].name else empty end' 2>/dev/null || true); do
             gh release delete-asset "$TAG" "$old" -y || true
           done
           TT_NAME="out_tiktok_${GITHUB_RUN_ID}.mp4"
