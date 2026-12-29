@@ -1,0 +1,47 @@
+name: Build 14-Day Turkish Comic Queue
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_day:
+        description: 'Start day (1-14)'
+        required: false
+        default: '1'
+        type: string
+      end_day:
+        description: 'End day (1-14)'
+        required: false
+        default: '14'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build-comics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install ffmpeg, rsvg-convert, and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg librsvg2-bin fonts-dejavu-core fontconfig curl
+          fc-cache -f || true
+
+      - name: Install Python dependencies
+        run: python -m pip install --quiet pillow requests deep-translator numpy
+
+      - name: Build 9-page Turkish comic packs and upload to comic-queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          START_DAY: ${{ inputs.start_day || '1' }}
+          END_DAY: ${{ inputs.end_day || '14' }}
+        run: python scripts/build_comic_queue.py
