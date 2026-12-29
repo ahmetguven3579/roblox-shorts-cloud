@@ -1,0 +1,41 @@
+name: Nightly Cloud Watchdog (Zero-Quota Check)
+
+on:
+  schedule:
+    # 21:35 UTC = 00:35 Europe/Istanbul (checks all 4 daily YouTube uploads with 0 API quota via RSS)
+    - cron: '35 21 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Check only without repairing missing videos'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  watchdog-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install YouTube API client
+        run: python -m pip install --quiet google-api-python-client google-auth requests
+
+      - name: Run zero-quota RSS watchdog check
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/cloud_watchdog.py
