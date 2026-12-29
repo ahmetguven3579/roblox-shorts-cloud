@@ -62,15 +62,18 @@ def download_file(url: str, dest: Path, timeout: int = 60) -> Path:
 
 def list_all_episodes() -> list[str]:
     html = fetch_text(f"{BASE_URL}/")
-    found = sorted(set(re.findall(r"ep\d+_[^/\"'<>]+", html)))
-    ordered: list[str] = []
-    for ep in PREFERRED_TR_EPISODES:
-        if ep in found and ep not in ordered:
-            ordered.append(ep)
+    found = set(re.findall(r"ep\d+_[^/\"'<>]+", html))
+    numbered: list[tuple[int, str]] = []
     for ep in found:
-        if ep not in ordered:
-            ordered.append(ep)
-    return ordered
+        m = re.match(r"^ep(\d+)_", ep)
+        if not m:
+            continue
+        num = int(m.group(1))
+        if num <= 0:
+            continue
+        numbered.append((num, ep))
+    numbered.sort(key=lambda x: (x[0], x[1]))
+    return [ep for _, ep in numbered]
 
 
 def discover_episode_pages(ep: str) -> list[dict]:
