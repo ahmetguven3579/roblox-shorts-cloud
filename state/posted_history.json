@@ -3,14 +3,7 @@
     "CB2aoMPP2dU",
     "xUeKw0O1MVk"
   ],
-  "current_story": {
-    "story_id": "tuckaway-01",
-    "video_id": "xUeKw0O1MVk",
-    "posted_parts": [
-      1,
-      2
-    ]
-  },
+  "current_story": null,
   "history": [
     {
       "date": "2026-12-28",
@@ -48,6 +41,24 @@
           "status": "success"
         }
       }
+    },
+    {
+      "date": "2026-12-29",
+      "story_id": "tuckaway-01",
+      "part": 3,
+      "video_id": "xUeKw0O1MVk",
+      "title": "Penceredeki Çizikten Gerçek Dünyayı Gördüm! (Part 3 - FİNAL) #roblox #hikaye #shorts",
+      "results": {
+        "zapier_unified": {
+          "attempt": "01a2bf9a-9b95-a41a-5f88-67e08a426579",
+          "id": "01a2bf9a-9b95-a41a-5f88-67e08a426579",
+          "request_id": "01a2bf9a-9b95-a41a-5f88-67e08a426579",
+          "status": "success"
+        }
+      }
     }
+  ],
+  "used_story_ids": [
+    "tuckaway-01"
   ]
 }
