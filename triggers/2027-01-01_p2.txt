@@ -1,0 +1,3 @@
+DATE_KEY=2027-01-01
+PART_NUM=2
+STORY_ID=doors-hotel-04
